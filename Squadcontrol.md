@@ -1,4 +1,4 @@
-Squadcontrol is a Sourcemod plugin by Mikleo that adds various utilities for Empires.
+Squadcontrol is a Sourcemod plugin by Mikleo, it adds various utilities for Empires.
 
 Commands:
 * assign
