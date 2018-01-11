@@ -1,2 +1,2 @@
-List of Admin Commands
-List of Client Commands
+* List of Admin Commands
+* List of Client Commands
