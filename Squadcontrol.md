@@ -1,0 +1,24 @@
+Squadcontrol is a Sourcemod plugin by Mikleo that adds various utilities for Empires.
+
+Commands:
+* assign
+* squadinfo
+* squadskills
+* sl
+* rsl
+* channel
+* commander
+
+Chat Tweaks:
+* Private Commander Chat
+* Public Commander Chat
+
+Voice Chat Tweaks:
+* Squad Voice
+* Commander Voice
+* All Voice
+
+Binds:
+* Request Menu
+* Squad Leader Vote Menu
+* Main Menu
