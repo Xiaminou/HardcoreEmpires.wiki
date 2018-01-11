@@ -1,0 +1,1 @@
+Type '.' before any message in team chat to send a message to the commander that is shown to the whole team. Only the commander sees the bright green text and hears the alert sound though. When the commander himself uses it the entire team sees the bright green text and hears the alert sound.
