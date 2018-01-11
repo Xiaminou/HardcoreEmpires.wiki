@@ -10,7 +10,7 @@ Commands:
 * commander
 
 Chat Tweaks:
-* Private Commander Chat
+* [Private Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Private-Commander-Chat)
 * Public Commander Chat
 
 Voice Chat Tweaks:
