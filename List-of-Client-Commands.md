@@ -25,7 +25,5 @@
 * !bindsquadvoice - Binds a key to use for Squad Voice (same as voice but only for your squad)
 * !bindcommvoice - Binds a key to use for Commander Voice, only your commander will hear you.
 * !commander <be|nf> - Shows the last person to have been in the Command Vehicle. If you're in a team you can't see the opposite side's commander, spectators can see both.
-* !LeagueNF - Join NF for Empires League 2017
-* !LeagueBE - Join BE for Empires League 2017
 * !Feedback - Give me your feedback!
 * !steamgroup - Join our steam group
