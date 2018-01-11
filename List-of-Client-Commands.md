@@ -1,5 +1,5 @@
 * [!us](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck) - Attempts to unstuck the player.
-* !unstuck - Attempts to unstuck the player.
+* [!unstuck](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck) - Attempts to unstuck the player.
 * !recwalls - Recycle all engineer placed walls for the person who entered it.
 * !fixsound - Restarts sound (snd_restart).
 * !kill - Commit Suicide.
