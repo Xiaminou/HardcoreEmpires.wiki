@@ -1,4 +1,4 @@
-Hardcore Empires features some major changes to Empires' economic balance such as, reduced wages, removed increased refinery income per player and persitent tank carcasses.
+Hardcore Empires features some major changes to Empires' economic balance such as, reduced wages, removed increased refinery income per player and persistent tank carcasses.
 
 Refineries income have been standardized accross all the maps to best fit the player counts each map was designed for.
 It also features many other balance changes which I felt were necessary to fit the new economy, removed Upgraded Grenadier RPG researches being one of the most important.
