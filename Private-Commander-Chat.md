@@ -1,0 +1,1 @@
+Type ',' before any message in team chat to send a message to the commander only along with an alert sound! When the commander himself uses it his message gets sent to anyone who has used comm chat in the last 30 seconds. Like a response line.
