@@ -4,6 +4,6 @@
 * [Plugins](https://github.com/Xiaminou/Empires-Server-Config/wiki/Plugins)
   * [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol)
   * [Draftpick](https://github.com/Xiaminou/Empires-Server-Config/wiki/Draftpick)
-  * [No Commander Extend Vote](https://github.com/Xiaminou/Empires-Server-Config/wiki/No-Commander-Extend-Vote)
+  * [NCEV](https://github.com/Xiaminou/Empires-Server-Config/wiki/No-Commander-Extend-Vote)
   * [Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)
 
