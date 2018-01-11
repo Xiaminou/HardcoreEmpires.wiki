@@ -37,7 +37,7 @@
 * sm_parachute.smx
 * sounds.smx
 * SpectatorTarget.smx
-* squadcontrol.smx
+* [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol)
 * superlogs-generic.smx
 * Surrender.smx
 * teamswitch.smx
