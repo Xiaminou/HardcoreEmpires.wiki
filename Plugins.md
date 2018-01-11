@@ -22,7 +22,7 @@
 * executeconfigs-empfix.smx
 * funvotes.smx
 * motd_cache_bypass.smx
-* NoCommExtendVote.smx
+* [No Commander Extend Vote](https://github.com/Xiaminou/Empires-Server-Config/wiki/No-Commander-Extend-Vote)
 * playercommands.smx
 * profile.smx
 * ratechecker.smx
@@ -39,7 +39,7 @@
 * SpectatorTarget.smx
 * [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol)
 * superlogs-generic.smx
-* Surrender.smx
+* [Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)
 * teamswitch.smx
 * triggers.smx
 * UMC
