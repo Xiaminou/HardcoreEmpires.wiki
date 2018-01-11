@@ -1,0 +1,1 @@
+Draftpick is a plugin by Mikleo, it adds commands to help run organized events.
