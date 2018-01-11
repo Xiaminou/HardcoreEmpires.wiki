@@ -12,7 +12,7 @@
 * chat_logger_redux.smx
 * clientprefs.smx
 * disabled
-* draftpick.smx
+* [Draftpick](https://github.com/Xiaminou/Empires-Server-Config/wiki/Draftpick)
 * empirestarget.smx
 * empstats.smx
 * emputils.smx
