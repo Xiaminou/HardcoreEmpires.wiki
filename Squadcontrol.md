@@ -3,7 +3,7 @@ Squadcontrol is a Sourcemod plugin by Mikleo, it adds various utilities for Empi
 Commands:
 * [assign](https://github.com/Xiaminou/HardcoreEmpires/wiki/Assign)
 * [squadinfo](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadinfo)
-* squadskills
+* [squadskills](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadskills)
 * sl
 * rsl
 * channel
