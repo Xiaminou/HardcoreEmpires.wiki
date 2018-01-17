@@ -1,0 +1,1 @@
+!squadinfo or /squadinfo lists all of the squads, their points and their members. It is most commonly used by Commanders to know how many points each squad has.
