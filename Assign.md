@@ -1,4 +1,4 @@
-As commander you can use !assign or /assign to put a player in a squad.
+As commander you can use `!assign` or `/assign` in the chat or teamchat to put a player in a squad.
 
 Syntax: `/assign "player" "squad"`
 
