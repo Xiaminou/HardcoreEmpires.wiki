@@ -3,8 +3,8 @@ This is a list of all maps that have been modified to fit Hardcore Empires.
 * con_urbanchaos_comm_b2.bsp
 * con_urbanchaos_comm_b2.res
 * con_urbanchaos_fix
-* emp_arid_fix
-* emp_blackmountain_fix
+* [emp_arid_fix](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_arid_fix)
+* [emp_blackmountain_fix](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_blackmountain_fix)
 * emp_crossroads.bsp
 * emp_crossroads_lowmid.bsp
 * emp_crossroads_lowmid.res
