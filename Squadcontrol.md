@@ -19,6 +19,6 @@ Voice Chat Tweaks:
 * All Voice
 
 Binds:
-* Request Menu
+* [Request Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Request-Menu)
 * Squad Leader Vote Menu
 * Main Menu
