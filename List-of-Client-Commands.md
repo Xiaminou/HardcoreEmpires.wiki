@@ -24,8 +24,8 @@
 * [rsl](https://github.com/Xiaminou/HardcoreEmpires/wiki/rsl)
 * [channel](https://github.com/Xiaminou/HardcoreEmpires/wiki/channel)
 * [commander](https://github.com/Xiaminou/HardcoreEmpires/wiki/commander)
-* ; - Open teamchat and type ";" (semicolon) before your message to talk to your squad only.
-* , - Open teamchat and type "," (comma) before your message to communicate with your commander privately.
-* . - Open teamchat and type "." (dot) before your message to communicate with your commander publicly.
+* [Private Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Private-Commander-Chat)
+* [Public Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Public-Commander-Chat)
+* [Squad Chat](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squad-Chat)
 * !Feedback - Give me your feedback!
 * !steamgroup - Join our steam group
