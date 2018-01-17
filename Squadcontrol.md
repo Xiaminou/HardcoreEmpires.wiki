@@ -7,7 +7,7 @@ Commands:
 * [sl](https://github.com/Xiaminou/HardcoreEmpires/wiki/sl)
 * [rsl](https://github.com/Xiaminou/HardcoreEmpires/wiki/rsl)
 * [channel](https://github.com/Xiaminou/HardcoreEmpires/wiki/channel)
-* commander
+* [commander](https://github.com/Xiaminou/HardcoreEmpires/wiki/commander)
 
 Chat Tweaks:
 * [Private Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Private-Commander-Chat)
