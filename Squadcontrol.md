@@ -12,6 +12,7 @@ Commands:
 Chat Tweaks:
 * [Private Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Private-Commander-Chat)
 * [Public Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Public-Commander-Chat)
+* Squad Chat
 
 Voice Chat Tweaks:
 * Squad Voice
