@@ -2,10 +2,10 @@ This is a list of all maps that have been modified to fit Hardcore Empires.
 
 * con_urbanchaos_comm_b2
 * con_urbanchaos_fix
-* [emp_arid_fix](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_arid_fix)
-* [emp_blackmountain_fix](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_blackmountain_fix)
+* [emp_arid](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_arid_fix)
+* [emp_blackmountain](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_blackmountain_fix)
 * [emp_crossroads](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_crossroads)
-* emp_duststorm_fix2
+* [emp_duststorm](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_duststorm)
 * emp_flat_fix
 * emp_fogtown_cl2_fix
 * emp_forest_ob_2013_fix
