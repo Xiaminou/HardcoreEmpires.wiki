@@ -15,7 +15,7 @@ Chat Tweaks:
 * [Squad Chat](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squad-Chat)
 
 Voice Chat Tweaks:   
-* Squad Voice
+* [Squad Voice](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squad-Voice)
 * Commander Voice
 * All Voice
 
