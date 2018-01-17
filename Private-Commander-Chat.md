@@ -1,4 +1,4 @@
 Private Commander Chat is a Chat Tweak added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol), it allows you to send a message to your Commander and everyone who used this command in the last 30 seconds along with an alter sound. Your commander can then reply by using the same command.
 
-Syntax: `"," in front of a teamchat message`
+Syntax: `"," in front of a teamchat message`   
 Example: `,We need to research, drop a radar!`
