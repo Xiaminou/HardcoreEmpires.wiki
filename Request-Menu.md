@@ -1,4 +1,4 @@
-The Request Menu is a sourcemod menu added by Squadcontrol, it contains automated messages to send requests to your Commander.
+The Request Menu is a sourcemod menu added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol), it contains automated messages to send requests to your Commander.
 
 ![](https://i.imgur.com/cTp3SUb.png)
 
