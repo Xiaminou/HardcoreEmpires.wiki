@@ -1,6 +1,6 @@
 Squadcontrol is a Sourcemod plugin by Mikleo, it adds various utilities for Empires.
 
-Chat Commands:
+Chat Commands:   
 * [assign](https://github.com/Xiaminou/HardcoreEmpires/wiki/Assign)
 * [squadinfo](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadinfo)
 * [squadskills](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadskills)
@@ -9,17 +9,17 @@ Chat Commands:
 * [channel](https://github.com/Xiaminou/HardcoreEmpires/wiki/channel)
 * [commander](https://github.com/Xiaminou/HardcoreEmpires/wiki/commander)
 
-Chat Tweaks:
+Chat Tweaks:  
 * [Private Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Private-Commander-Chat)
 * [Public Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Public-Commander-Chat)
 * Squad Chat
 
-Voice Chat Tweaks:
+Voice Chat Tweaks:   
 * Squad Voice
 * Commander Voice
 * All Voice
 
-Binds:
+Binds:   
 * [Request Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Request-Menu)
 * Squad Leader Vote Menu
 * Main Menu
