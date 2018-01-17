@@ -1,0 +1,1 @@
+Type ';' before any message in team chat to send it just for your squad along with an alert sound.
