@@ -1,6 +1,6 @@
 Squadcontrol is a Sourcemod plugin by Mikleo, it adds various utilities for Empires.
 
-Commands:
+Chat Commands:
 * [assign](https://github.com/Xiaminou/HardcoreEmpires/wiki/Assign)
 * [squadinfo](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadinfo)
 * [squadskills](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadskills)
