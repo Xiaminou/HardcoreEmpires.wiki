@@ -4,7 +4,7 @@ This is a list of all maps that have been modified to fit Hardcore Empires.
 * con_urbanchaos_fix
 * [emp_arid_fix](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_arid_fix)
 * [emp_blackmountain_fix](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_blackmountain_fix)
-* emp_crossroads
+* [emp_crossroads](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_crossroads)
 * emp_duststorm_fix2
 * emp_flat_fix
 * emp_fogtown_cl2_fix
