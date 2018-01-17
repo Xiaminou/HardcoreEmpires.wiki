@@ -8,15 +8,6 @@
 * Nominate - Nominate a map.
 * rtv - RockTheVote triggers a vote to change the map if 55% of the players enter rtv.
 * !revote - Re-opens the vote menu if you've already voted or closed it.
-* !google - Opens Google's website in Steam's Browser.
-* !steam - Opens Steam in Steam's Browser.
-* !sourcemod - Opens Sourcemod in Steam's Browser.
-* !empires - Opens Empires  in Steam's Browser.
-* !league - Opens Empires League 2017  in Steam's Browser.
-* !wiki - Opens Empires' Wiki in Steam's Browser.
-* !rtfm - Opens Empires' Quick-Start Guide in Steam's Browser.
-* !mapinfo - Opens The Spreadsheet I use for my server's maps in Steam's Browser.
-* !commandlist - Opens the list of available commands in Steam's Browser.
 * [assign](https://github.com/Xiaminou/HardcoreEmpires/wiki/Assign)
 * [squadinfo](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadinfo)
 * [squadskills](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadskills)
@@ -27,5 +18,15 @@
 * [Private Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Private-Commander-Chat)
 * [Public Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Public-Commander-Chat)
 * [Squad Chat](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squad-Chat)
-* !Feedback - Give me your feedback!
-* !steamgroup - Join our steam group
+* `!rtfm` [Read The Fucking Manual](https://www.empiresmod.com/docs/quickstart/quick_start.html).
+* `!empires` [Empires' website home page](https://www.empiresmod.com/).
+* `!empireswiki` [Empires Wiki](https://wiki.empiresmod.com/Main_Page).
+* `!wiki` [This wiki](https://github.com/Xiaminou/HardcoreEmpires/wiki).
+* `!commandlist` [Client Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/List-of-Client-Commands).
+* `!feedback` [Issues](https://github.com/Xiaminou/HardcoreEmpires/issues)
+* `!sourcebans` [Sourcebans](http://xiaminou.ddns.net/sourcebans/index.php)
+* `!report` [Sourcebans report](http://xiaminou.ddns.net/sourcebans/index.php?p=submit)
+* `!appeal` [Sourcebans appeal](http://xiaminou.ddns.net/sourcebans/index.php?p=submit)
+* `!maplist` [Maplist spreadsheet](https://docs.google.com/spreadsheets/d/1-sbanVK8hyhrwoRQU59XP6JsDpTIxRvHsB7lQufiW_8/edit#gid=1072128516)
+* `!discord` [Discord Server](https://discordapp.com/invite/dCtKTVf)
+* `!steamgroup` [Steam Group](http://steamcommunity.com/groups/hardcoreempires)
