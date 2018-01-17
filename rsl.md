@@ -1,0 +1,1 @@
+`!rsl` or `/rsl` is a chat command that sends a message informing your Commander that you are requesting leadership of your squad.
