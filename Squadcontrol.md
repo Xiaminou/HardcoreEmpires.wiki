@@ -17,7 +17,7 @@ Chat Tweaks:
 Voice Chat Tweaks:   
 * [Squad Voice](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squad-Voice)
 * [Commander Voice](https://github.com/Xiaminou/HardcoreEmpires/wiki/Commander-Voice)
-* All Voice
+* [All Voice](https://github.com/Xiaminou/HardcoreEmpires/wiki/All-Voice)
 
 Binds:   
 * [Request Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Request-Menu)
