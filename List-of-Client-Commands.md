@@ -17,13 +17,15 @@
 * !rtfm - Opens Empires' Quick-Start Guide in Steam's Browser.
 * !mapinfo - Opens The Spreadsheet I use for my server's maps in Steam's Browser.
 * !commandlist - Opens the list of available commands in Steam's Browser.
-* !squadinfo - Lists members and points for each squad.
-* !sl - Vote for a new squadleader, 3 votes required.
+* [assign](https://github.com/Xiaminou/HardcoreEmpires/wiki/Assign)
+* [squadinfo](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadinfo)
+* [squadskills](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadskills)
+* [sl](https://github.com/Xiaminou/HardcoreEmpires/wiki/sl)
+* [rsl](https://github.com/Xiaminou/HardcoreEmpires/wiki/rsl)
+* [channel](https://github.com/Xiaminou/HardcoreEmpires/wiki/channel)
+* [commander](https://github.com/Xiaminou/HardcoreEmpires/wiki/commander)
 * ; - Open teamchat and type ";" (semicolon) before your message to talk to your squad only.
 * , - Open teamchat and type "," (comma) before your message to communicate with your commander privately.
 * . - Open teamchat and type "." (dot) before your message to communicate with your commander publicly.
-* !bindsquadvoice - Binds a key to use for Squad Voice (same as voice but only for your squad)
-* !bindcommvoice - Binds a key to use for Commander Voice, only your commander will hear you.
-* !commander <be|nf> - Shows the last person to have been in the Command Vehicle. If you're in a team you can't see the opposite side's commander, spectators can see both.
 * !Feedback - Give me your feedback!
 * !steamgroup - Join our steam group
