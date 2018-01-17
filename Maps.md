@@ -6,16 +6,16 @@ This is a list of all maps that have been modified to fit Hardcore Empires.
 * [emp_blackmountain](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_blackmountain_fix)
 * [emp_crossroads](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_crossroads)
 * [emp_duststorm](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_duststorm)
-* emp_flat_fix
-* emp_fogtown_cl2_fix
-* emp_forest_ob_2013_fix
-* emp_frozensummit_b2_2013_fix2
-* emp_fuel_a3_2013_fix
-* emp_havoc_b1_fix
-* emp_mvalley_fix
-* emp_nuclear_b8u_xfix
-* emp_palmbay_fix
+* [emp_flat](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_flat)
+* [emp_fogtown](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_fogtown)
+* [emp_forest](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_forest)
+* [emp_frozensummit](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_frozensummit)
+* [emp_fuel](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_fuel)
+* [emp_havoc](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_havoc)
+* [emp_mvalley](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_mvalley)
+* [emp_nuclear](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_nuclear)
+* [emp_palmbay](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_palmbay)
 * emp_shadows_attacks_fix
-* emp_silo_rc5_fix
-* emp_streetsoffire_fix
+* [emp_silo](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_silo)
+* [emp_streetsoffire](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_streetsoffire)
 
