@@ -5,8 +5,8 @@ Commands:
 * [squadinfo](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadinfo)
 * [squadskills](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadskills)
 * [sl](https://github.com/Xiaminou/HardcoreEmpires/wiki/sl)
-* rsl
-* channel
+* [rsl](https://github.com/Xiaminou/HardcoreEmpires/wiki/rsl)
+* [channel](https://github.com/Xiaminou/HardcoreEmpires/wiki/channel)
 * commander
 
 Chat Tweaks:
