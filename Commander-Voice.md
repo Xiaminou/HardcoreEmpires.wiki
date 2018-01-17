@@ -1,4 +1,4 @@
-Squad Voice is a special voice that is only transmitted to your Commander.
+Commander Voice is a special voice that is only transmitted to your Commander.
 
 In order to use this feature you have to bind a key to it. Navigate to your empires folder and to the cfg folder and edit autoexec.cfg with this:
 
