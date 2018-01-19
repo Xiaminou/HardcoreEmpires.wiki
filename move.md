@@ -3,7 +3,7 @@ As commander you can use `!move` or `/move` in the chat or teamchat to give a mo
 Commander Syntax: `/assign @"squad" "coordinate"-"digit"`  
 Squadleader Syntax: `/assign "coordinate"-"digit"`
 Where "squad" is a letter, a for alpha, b for bravo etc... "coordinate" is map coordinate and "digit" is 1 through 9.  
-Each map square is divided in 9 areas corresponding to the digit after the coordinate like so:
+Each map square is divided in 9 areas corresponding to the digit after the coordinate like so:  
 1-2-3   
 4-5-6   
 7-8-9   
