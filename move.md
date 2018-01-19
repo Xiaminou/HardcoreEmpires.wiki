@@ -1,7 +1,7 @@
 As commander you can use `!move` or `/move` in the chat or teamchat to give a move order to a squad. Additionally as a Squad Leader you can use this same command to give a move order to your squad.
 
 Commander Syntax: `/assign @"squad" "coordinate"-"digit"`  
-Squadleader Syntax: `/assign "coordinate"-"digit"`
+Squadleader Syntax: `/assign "coordinate"-"digit"`   
 Where "squad" is a letter, a for alpha, b for bravo etc... "coordinate" is map coordinate and "digit" is 1 through 9.  
 Each map square is divided in 9 areas corresponding to the digit after the coordinate like so:  
 1-2-3   
