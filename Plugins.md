@@ -45,4 +45,4 @@
 * UMC
 * updater.smx
 * votetime.smx
-* WebShortcuts.smx
+* [Webshortcuts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Webshortcuts)
