@@ -1,0 +1,3 @@
+`!speclisten` or `/speclisten` is a chat command added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol), it allows spectators to listen to both teams' voice communication.
+
+It is currently bugged and disables your ability to use voice.
