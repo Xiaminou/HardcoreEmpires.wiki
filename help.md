@@ -1,6 +1,6 @@
 What are you looking for?
 
-* [Empires Quick-Start Guide](https://www.empiresmod.com/docs/quickstart/en/quick_start.html)
+* [Empires Quick-Start Guide](https://www.empiresmod.com/docs/quickstart/quick_start.html)
 * [Empires Guide](https://www.empiresmod.com/docs/index.htm)
 * [Tutorial by Destroyer](https://www.youtube.com/playlist?list=PLmWyPcs9Lxap31kU04JwkVEB3dBWp38jQ)
 * [Empires Wiki](https://wiki.empiresmod.com/Main_Page)
