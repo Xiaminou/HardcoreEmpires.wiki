@@ -1,4 +1,4 @@
-`!move` or `/move`is a chat command added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol), it allows commanders to give a move order to a squad. Additionally as a Squad Leader you can use this same command to give a move order to your squad.
+`!move` or `/move` is a chat command added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol), it allows commanders to give a move order to a squad. Additionally as a Squad Leader you can use this same command to give a move order to your squad.
 
 Commander Syntax: `/assign @"squad" "coordinate"-"digit"`  
 Squadleader Syntax: `/assign "coordinate"-"digit"`   
