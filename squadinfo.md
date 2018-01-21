@@ -1,1 +1,1 @@
-`!squadinfo` or `/squadinfo` is a chat command added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol) that lists all of the squads, their points and their members. It is most commonly used by Commanders to know how many points each squad has.
+`!squadinfo` or `/squadinfo` is a chat command added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol), it lists all of the squads, their points and their members. It is most commonly used by Commanders to know how many points each squad has.
