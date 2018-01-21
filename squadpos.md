@@ -1,1 +1,1 @@
-`!squadpos` or `/squadpos` is a chat command added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol) that lists each squad member and their respective position.
+`!squadpos` or `/squadpos` is a chat command added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol), it lists each squad member and their respective position.
