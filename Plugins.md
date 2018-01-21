@@ -29,7 +29,7 @@
 * reservedslots.smx
 * rg_ungrief.smx
 * saysounds.smx
-* Sourcebans
+* [Sourcebans](https://github.com/Xiaminou/HardcoreEmpires/wiki/Sourcebans)
 * security_entity_limit.smx
 * sm_cvarlist.smx
 * sm_fexec.smx
