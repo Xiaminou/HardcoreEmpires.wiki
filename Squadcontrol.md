@@ -27,3 +27,6 @@ Binds:
 * [Request Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Request-Menu)
 * [Squad Leader Vote Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squad-Leader-Vote-Menu)
 * [Main Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Main-Menu)
+
+Other:
+* [Commander Orders](https://github.com/Xiaminou/HardcoreEmpires/wiki/Commander-Orders)
