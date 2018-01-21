@@ -8,6 +8,7 @@
   * [Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)
   * [Webshortcuts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Webshortcuts)
   * [Votetime](https://github.com/Xiaminou/HardcoreEmpires/wiki/Votetime)
+  * [Sourcebans](https://github.com/Xiaminou/HardcoreEmpires/wiki/Sourcebans)
 ***
 * [Maps](https://github.com/Xiaminou/HardcoreEmpires/wiki/Maps)
 
