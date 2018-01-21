@@ -7,6 +7,7 @@
   * [NCEV](https://github.com/Xiaminou/Empires-Server-Config/wiki/No-Commander-Extend-Vote)
   * [Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)
   * [Webshortcuts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Webshortcuts)
+  * [Votetime](https://github.com/Xiaminou/HardcoreEmpires/wiki/Votetime)
 ***
 * [Maps](https://github.com/Xiaminou/HardcoreEmpires/wiki/Maps)
 
