@@ -44,5 +44,5 @@
 * triggers.smx
 * UMC
 * updater.smx
-* votetime.smx
+* [Votetime](https://github.com/Xiaminou/HardcoreEmpires/wiki/Votetime)
 * [Webshortcuts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Webshortcuts)
