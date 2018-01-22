@@ -1,8 +1,11 @@
-* [us](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck) - Attempts to unstuck the player.
-* [unstuck](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck) - Attempts to unstuck the player.
+* [us](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck)
+* [unstuck](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck)
 * [recwalls](https://github.com/Xiaminou/HardcoreEmpires/wiki/recwalls)
-* !fixsound - Restarts sound (snd_restart).
-* !kill - Commit Suicide.
+* [fixsound](https://github.com/Xiaminou/HardcoreEmpires/wiki/fixsound)
+* [kill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
+* [suicide](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
+* [forcekill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
+* [fkill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
 * nextmap - Displays the nextmap
 * currentmap - Displays the currentmap.
 * Nominate - Nominate a map.
