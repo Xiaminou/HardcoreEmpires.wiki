@@ -14,7 +14,7 @@
 * disabled
 * [Draftpick](https://github.com/Xiaminou/Empires-Server-Config/wiki/Draftpick)
 * empirestarget.smx
-* empstats.smx
+* [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
 * emputils.smx
 * end-of-round-alltalk.smx
 * entitylogger.smx
