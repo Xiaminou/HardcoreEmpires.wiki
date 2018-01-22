@@ -4,7 +4,7 @@ Chat Commands:
 * [empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/empstats-(command))
 * [commstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/commstats)
 * [emprank](https://github.com/Xiaminou/HardcoreEmpires/wiki/emprank)
-* commrank
+* [commrank](https://github.com/Xiaminou/HardcoreEmpires/wiki/commrank)
 * top
 * comminfo
 * upvotecomm
