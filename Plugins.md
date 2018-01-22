@@ -1,5 +1,4 @@
 * admin-flatfile.smx
-* adminhelp.smx
 * AdminList.smx
 * adminmenu.smx
 * advertisements.smx
@@ -11,7 +10,6 @@
 * basevotes.smx
 * chat_logger_redux.smx
 * clientprefs.smx
-* disabled
 * [Draftpick](https://github.com/Xiaminou/Empires-Server-Config/wiki/Draftpick)
 * empirestarget.smx
 * [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
@@ -29,7 +27,6 @@
 * saysounds.smx
 * [Sourcebans](https://github.com/Xiaminou/HardcoreEmpires/wiki/Sourcebans)
 * security_entity_limit.smx
-* sm_cvarlist.smx
 * sm_fexec.smx
 * sm_goto.smx
 * sm_parachute.smx
