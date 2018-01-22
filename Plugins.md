@@ -20,8 +20,6 @@
 * entitylogger.smx
 * EventTimeleftHostname.smx
 * executeconfigs-empfix.smx
-* funvotes.smx
-* motd_cache_bypass.smx
 * [No Commander Extend Vote](https://github.com/Xiaminou/Empires-Server-Config/wiki/No-Commander-Extend-Vote)
 * playercommands.smx
 * profile.smx
