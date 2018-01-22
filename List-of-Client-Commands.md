@@ -8,6 +8,7 @@
   * [forcekill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
   * [fkill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
 
+
 * UMC
   * [currentmap](https://github.com/Xiaminou/HardcoreEmpires/wiki/currentmap)
   * [nominate](https://github.com/Xiaminou/HardcoreEmpires/wiki/nominate)
@@ -15,8 +16,10 @@
   * [rtv](https://github.com/Xiaminou/HardcoreEmpires/wiki/rockthevote)
   * [revote](https://github.com/Xiaminou/HardcoreEmpires/wiki/revote)
 
+
 * [Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)  
   * [surrender](https://github.com/Xiaminou/HardcoreEmpires/wiki/Surrender-(command))
+
 
 * [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol)
   * [assign](https://github.com/Xiaminou/HardcoreEmpires/wiki/Assign)
