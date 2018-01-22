@@ -7,8 +7,7 @@
   * [suicide](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
   * [forcekill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
   * [fkill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
-  
-
+***
 * UMC
   * [currentmap](https://github.com/Xiaminou/HardcoreEmpires/wiki/currentmap)
   * [nominate](https://github.com/Xiaminou/HardcoreEmpires/wiki/nominate)
