@@ -11,6 +11,7 @@
 * [rockthevote](https://github.com/Xiaminou/HardcoreEmpires/wiki/rockthevote)
 * [rtv](https://github.com/Xiaminou/HardcoreEmpires/wiki/rockthevote)
 * [revote](https://github.com/Xiaminou/HardcoreEmpires/wiki/revote)
+* [surrender](https://github.com/Xiaminou/HardcoreEmpires/wiki/Surrender-(command))
 * [assign](https://github.com/Xiaminou/HardcoreEmpires/wiki/Assign)
 * [move](https://github.com/Xiaminou/HardcoreEmpires/wiki/move)
 * [squadpos](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadpos)
