@@ -1,19 +1,19 @@
-  * Vanilla
-* [us](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck)
-* [unstuck](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck)
-* [recwalls](https://github.com/Xiaminou/HardcoreEmpires/wiki/recwalls)
-* [fixsound](https://github.com/Xiaminou/HardcoreEmpires/wiki/fixsound)
-* [kill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
-* [suicide](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
-* [forcekill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
-* [fkill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
+* Vanilla
+  * [us](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck)
+  * [unstuck](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck)
+  * [recwalls](https://github.com/Xiaminou/HardcoreEmpires/wiki/recwalls)
+  * [fixsound](https://github.com/Xiaminou/HardcoreEmpires/wiki/fixsound)
+  * [kill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
+  * [suicide](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
+  * [forcekill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
+  * [fkill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
 
-  * UMC
-* [currentmap](https://github.com/Xiaminou/HardcoreEmpires/wiki/currentmap)
-* [nominate](https://github.com/Xiaminou/HardcoreEmpires/wiki/nominate)
-* [rockthevote](https://github.com/Xiaminou/HardcoreEmpires/wiki/rockthevote)
-* [rtv](https://github.com/Xiaminou/HardcoreEmpires/wiki/rockthevote)
-* [revote](https://github.com/Xiaminou/HardcoreEmpires/wiki/revote)
+* UMC
+  * [currentmap](https://github.com/Xiaminou/HardcoreEmpires/wiki/currentmap)
+  * [nominate](https://github.com/Xiaminou/HardcoreEmpires/wiki/nominate)
+  * [rockthevote](https://github.com/Xiaminou/HardcoreEmpires/wiki/rockthevote)
+  * [rtv](https://github.com/Xiaminou/HardcoreEmpires/wiki/rockthevote)
+  * [revote](https://github.com/Xiaminou/HardcoreEmpires/wiki/revote)
 
 * [Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)
   * [surrender](https://github.com/Xiaminou/HardcoreEmpires/wiki/Surrender-(command))
