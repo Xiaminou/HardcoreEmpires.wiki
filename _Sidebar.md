@@ -9,6 +9,7 @@
   * [Webshortcuts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Webshortcuts)
   * [Votetime](https://github.com/Xiaminou/HardcoreEmpires/wiki/Votetime)
   * [Sourcebans](https://github.com/Xiaminou/HardcoreEmpires/wiki/Sourcebans)
+  * [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
 ***
 * [Maps](https://github.com/Xiaminou/HardcoreEmpires/wiki/Maps)
 
