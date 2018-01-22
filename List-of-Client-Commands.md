@@ -6,11 +6,11 @@
 * [suicide](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
 * [forcekill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
 * [fkill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
-* nextmap - Displays the nextmap
-* currentmap - Displays the currentmap.
-* Nominate - Nominate a map.
-* rtv - RockTheVote triggers a vote to change the map if 55% of the players enter rtv.
-* !revote - Re-opens the vote menu if you've already voted or closed it.
+* [currentmap](https://github.com/Xiaminou/HardcoreEmpires/wiki/currentmap)
+* [nominate](https://github.com/Xiaminou/HardcoreEmpires/wiki/nominate)
+* [rockthevote](https://github.com/Xiaminou/HardcoreEmpires/wiki/rockthevote)
+* [rtv](https://github.com/Xiaminou/HardcoreEmpires/wiki/rockthevote)
+* [revote](https://github.com/Xiaminou/HardcoreEmpires/wiki/revote)
 * [assign](https://github.com/Xiaminou/HardcoreEmpires/wiki/Assign)
 * [squadinfo](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadinfo)
 * [squadskills](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadskills)
