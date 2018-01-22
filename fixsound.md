@@ -1,0 +1,1 @@
+If your sound isn't working properly try entering `!fixsound` in the chat or `snd_restart` in the console.
