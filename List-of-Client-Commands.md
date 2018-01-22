@@ -15,7 +15,7 @@
   * [rtv](https://github.com/Xiaminou/HardcoreEmpires/wiki/rockthevote)
   * [revote](https://github.com/Xiaminou/HardcoreEmpires/wiki/revote)
 
-* [Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)
+* [Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)  
   * [surrender](https://github.com/Xiaminou/HardcoreEmpires/wiki/Surrender-(command))
 
 * [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol)
