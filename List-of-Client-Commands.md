@@ -8,6 +8,16 @@
   * [forcekill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
   * [fkill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
 ***
+* [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
+  * [empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/empstats-(command))
+  * [commstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/commstats)
+  * [emprank](https://github.com/Xiaminou/HardcoreEmpires/wiki/emprank)
+  * [commrank](https://github.com/Xiaminou/HardcoreEmpires/wiki/commrank)
+  * top
+  * [comminfo](https://github.com/Xiaminou/HardcoreEmpires/wiki/comminfo)
+  * [upvotecomm](https://github.com/Xiaminou/HardcoreEmpires/wiki/upvotecomm)
+  * predict
+***
 * UMC
   * [currentmap](https://github.com/Xiaminou/HardcoreEmpires/wiki/currentmap)
   * [nominate](https://github.com/Xiaminou/HardcoreEmpires/wiki/nominate)
