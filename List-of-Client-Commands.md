@@ -21,15 +21,19 @@
 * [Private Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Private-Commander-Chat)
 * [Public Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Public-Commander-Chat)
 * [Squad Chat](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squad-Chat)
-* `!rtfm` [Read The Fucking Manual](https://www.empiresmod.com/docs/quickstart/quick_start.html).
-* `!empires` [Empires' website home page](https://www.empiresmod.com/).
-* `!empireswiki` [Empires Wiki](https://wiki.empiresmod.com/Main_Page).
-* `!wiki` [This wiki](https://github.com/Xiaminou/HardcoreEmpires/wiki).
-* `!commandlist` [Client Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/List-of-Client-Commands).
+
+* `!rtfm` [Read The Fucking Manual](https://www.empiresmod.com/docs/quickstart/quick_start.html)
+* `!empires` [Empires' Website Home Page](https://www.empiresmod.com/)
+* `!empireswiki` [Empires Wiki](https://wiki.empiresmod.com/Main_Page)
+* `!wiki` [This Wiki](https://github.com/Xiaminou/HardcoreEmpires/wiki)
+* `!commandlist` [Client Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/List-of-Client-Commands)
 * `!feedback` [Issues](https://github.com/Xiaminou/HardcoreEmpires/issues)
 * `!sourcebans` [Sourcebans](http://xiaminou.ddns.net/sourcebans/index.php)
-* `!report` [Sourcebans report](http://xiaminou.ddns.net/sourcebans/index.php?p=submit)
-* `!appeal` [Sourcebans appeal](http://xiaminou.ddns.net/sourcebans/index.php?p=submit)
-* `!maplist` [Maplist spreadsheet](https://docs.google.com/spreadsheets/d/1-sbanVK8hyhrwoRQU59XP6JsDpTIxRvHsB7lQufiW_8/edit#gid=1072128516)
+* `!report` [Sourcebans Report](http://xiaminou.ddns.net/sourcebans/index.php?p=submit)
+* `!appeal` [Sourcebans Appeal](http://xiaminou.ddns.net/sourcebans/index.php?p=submit)
+* `!maplist` [Maplist Spreadsheet](https://docs.google.com/spreadsheets/d/1-sbanVK8hyhrwoRQU59XP6JsDpTIxRvHsB7lQufiW_8/edit#gid=1072128516)
 * `!discord` [Discord Server](https://discordapp.com/invite/dCtKTVf)
 * `!steamgroup` [Steam Group](http://steamcommunity.com/groups/hardcoreempires)
+* `!help` [This Wiki's Help Page](https://github.com/Xiaminou/HardcoreEmpires/wiki/hel)
+* `!tutorial` [Destroyer's Video Tutorial](https://www.youtube.com/playlist?list=PLmWyPcs9Lxap31kU04JwkVEB3dBWp38jQ)
+* `!guide` [Empires Guide](https://www.empiresmod.com/docs/index.htm)
