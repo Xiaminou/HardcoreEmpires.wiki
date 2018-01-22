@@ -21,7 +21,6 @@
 * [Private Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Private-Commander-Chat)
 * [Public Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Public-Commander-Chat)
 * [Squad Chat](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squad-Chat)
-
 * `!rtfm` [Read The Fucking Manual](https://www.empiresmod.com/docs/quickstart/quick_start.html)
 * `!empires` [Empires' Website Home Page](https://www.empiresmod.com/)
 * `!empireswiki` [Empires Wiki](https://wiki.empiresmod.com/Main_Page)
