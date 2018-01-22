@@ -1,0 +1,1 @@
+As an engineer enter `!recwalls` in the chat or `emp_eng_recycle_walls` in the console to recycle all your walls.
