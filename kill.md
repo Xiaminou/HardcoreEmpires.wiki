@@ -1,0 +1,1 @@
+If you want to commit suicide enter `!kill` or `!suicide` in the chat, press `delete` or enter `kill` in the console. Alternatively you can also enter `!forcekill` or `!fkill` in the chat or `emp_force_kill` in the console to prevent engineers from reviving you.
