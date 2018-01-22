@@ -34,6 +34,7 @@
   * [Request Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Request-Menu)
   * [Squad Leader Vote Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squad-Leader-Vote-Menu)
   * [Main Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Main-Menu)
+
 * [Webshortcuts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Webshortcuts)
   * `!rtfm` [Read The Fucking Manual](https://www.empiresmod.com/docs/quickstart/quick_start.html)
   * `!empires` [Empires' Website Home Page](https://www.empiresmod.com/)
