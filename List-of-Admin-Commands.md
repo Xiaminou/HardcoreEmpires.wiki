@@ -27,6 +27,18 @@ Admin Commands:
 
 ***
 
+* [NCEV](https://github.com/Xiaminou/Empires-Server-Config/wiki/No-Commander-Extend-Vote)
+  * nce
+  * ncd
+
+***
+
+* [Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)
+  * sre
+  * srd
+
+***
+
 * Goto
   * goto
   * bring
