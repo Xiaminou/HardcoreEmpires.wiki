@@ -1,5 +1,4 @@
 * Vanilla
-  * [us](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck)
   * [unstuck](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck)
   * [recwalls](https://github.com/Xiaminou/HardcoreEmpires/wiki/recwalls)
   * [fixsound](https://github.com/Xiaminou/HardcoreEmpires/wiki/fixsound)
