@@ -3,9 +3,7 @@
   * [recwalls](https://github.com/Xiaminou/HardcoreEmpires/wiki/recwalls)
   * [fixsound](https://github.com/Xiaminou/HardcoreEmpires/wiki/fixsound)
   * [kill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
-  * [suicide](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
   * [forcekill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
-  * [fkill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
 ***
 * [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
   * [empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/empstats-(command))
