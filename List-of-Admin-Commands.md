@@ -13,6 +13,7 @@ Admin Commands:
   * buildinglimit
   * turretlimit
   * walllimit
+  * tips
 
 ***
 
