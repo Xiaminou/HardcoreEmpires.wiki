@@ -11,8 +11,8 @@ Chat Commands:
 * sm_saveteams
 * sm_autopick
 * sm_autobalance
-* sm_draft
-* sm_squaddraft
+* [draft](https://github.com/Xiaminou/HardcoreEmpires/wiki/draft-(command))
+* [squaddraft](https://github.com/Xiaminou/HardcoreEmpires/wiki/squaddraft)
 * sm_autodraft
 * sm_autosquaddraft
 * sm_rankedmatch
