@@ -13,8 +13,8 @@ Chat Commands:
 * sm_autobalance
 * [draft](https://github.com/Xiaminou/HardcoreEmpires/wiki/draft)
 * [squaddraft](https://github.com/Xiaminou/HardcoreEmpires/wiki/squaddraft)
-* sm_autodraft
-* sm_autosquaddraft
+* [autodraft](https://github.com/Xiaminou/HardcoreEmpires/wiki/autodraft)
+* [autosquaddraft](https://github.com/Xiaminou/HardcoreEmpires/wiki/autosquaddraft)
 * sm_rankedmatch
 * sm_squadlimit
 * sm_restartdraft
