@@ -2,6 +2,6 @@
 
 Syntax: `/setteam "player" "team"`  
 _Where "player" can be partial or full name._  
-_And "Team" can be NF, BE, spec, or unassigned._
+_And "team" can be NF, BE, spec, or unassigned._
 
 Example: `/setteam Mr. NF` will move Mr. X. to Northern Faction.
