@@ -5,7 +5,7 @@ Chat Commands:
 * [commstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/commstats)
 * [emprank](https://github.com/Xiaminou/HardcoreEmpires/wiki/emprank)
 * [commrank](https://github.com/Xiaminou/HardcoreEmpires/wiki/commrank)
-* top
+* [top](https://github.com/Xiaminou/HardcoreEmpires/wiki/top)
 * [comminfo](https://github.com/Xiaminou/HardcoreEmpires/wiki/comminfo)
 * [upvotecomm](https://github.com/Xiaminou/HardcoreEmpires/wiki/upvotecomm)
-* predict
+* [predict](https://github.com/Xiaminou/HardcoreEmpires/wiki/predict)
