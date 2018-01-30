@@ -3,6 +3,6 @@
 Syntax: `/votetime "time"`  
 _Where "time" is any number in seconds._
 
-Permission Level: [Custom2 (p)](https://github.com/Xiaminou/HardcoreEmpires/wiki/Custom2-(p))
-
 Example: `/votetime 60`
+
+Permission Level: [Custom2 (p)](https://github.com/Xiaminou/HardcoreEmpires/wiki/Custom2-(p))
