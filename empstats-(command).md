@@ -1,7 +1,7 @@
 `!empstats` or `/empstats` is a chat command added by [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats), it displays statistics. 
 
 Syntax: `/empstats "player"`  
-Where "player" can be partial or full name.   
+_Where "player" can be partial or full name._
 
 Example: `/empstats Mr.` will display Mr. X.'s statistics.
 
