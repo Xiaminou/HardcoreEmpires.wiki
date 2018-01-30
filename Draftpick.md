@@ -3,7 +3,7 @@ Draftpick is a Sourcemod plugin by Mikleo, it adds commands to help run organize
 Chat Commands:
 * [setcaptain](https://github.com/Xiaminou/HardcoreEmpires/wiki/setcaptain)
 * [removecaptain](https://github.com/Xiaminou/HardcoreEmpires/wiki/removecaptain)
-* sm_leavecaptain
+* [leavecaptain](https://github.com/Xiaminou/HardcoreEmpires/wiki/leavecaptain)
 * setteam
 * reloadteams
 * swapteams
