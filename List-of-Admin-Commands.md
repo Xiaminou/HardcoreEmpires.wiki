@@ -26,6 +26,32 @@ Admin Commands:
 
 ***
 
+* [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
+  * [setcaptain](https://github.com/Xiaminou/HardcoreEmpires/wiki/setcaptain)
+  * [removecaptain](https://github.com/Xiaminou/HardcoreEmpires/wiki/removecaptain)
+  * [leavecaptain](https://github.com/Xiaminou/HardcoreEmpires/wiki/leavecaptain)
+  * [setteam](https://github.com/Xiaminou/HardcoreEmpires/wiki/setteam)
+  * reloadteams
+  * swapteams
+  * sm_loadteams
+  * sm_saveteams
+  * sm_autopick
+  * sm_autobalance
+  * [draft](https://github.com/Xiaminou/HardcoreEmpires/wiki/draft)
+  * [squaddraft](https://github.com/Xiaminou/HardcoreEmpires/wiki/squaddraft)
+  * [autodraft](https://github.com/Xiaminou/HardcoreEmpires/wiki/autodraft)
+  * [autosquaddraft](https://github.com/Xiaminou/HardcoreEmpires/wiki/autosquaddraft)
+  * [rankedmatch](https://github.com/Xiaminou/HardcoreEmpires/wiki/rankedmatch)
+  * [squadlimit](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadlimit)
+  * sm_restartdraft
+  * [pausedraft](https://github.com/Xiaminou/HardcoreEmpires/wiki/pausedraft)
+  * [resumedraft](https://github.com/Xiaminou/HardcoreEmpires/wiki/resumedraft)
+  * [drafttime](https://github.com/Xiaminou/HardcoreEmpires/wiki/drafttime)
+  * sm_rmi
+  * sm_pick
+
+***
+
 * [NCEV](https://github.com/Xiaminou/Empires-Server-Config/wiki/No-Commander-Extend-Vote)
   * nce
   * ncd
