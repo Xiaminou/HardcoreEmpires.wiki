@@ -1,7 +1,7 @@
 Admin Commands:
 
 * Vanilla
-  * alltalk
+  * [alltalk](https://github.com/Xiaminou/HardcoreEmpires/wiki/alltalk)
   * waittime
   * timelimit
   * spec
