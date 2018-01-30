@@ -3,4 +3,4 @@
 Syntax: `/squadlimit "number"`  
 _Where "number" is a number between 1 and 5._
 
-Example `/squadlimit 3` will limit squads to 3 players during Drafts.
+Example: `/squadlimit 3` will limit squads to 3 players during Drafts.
