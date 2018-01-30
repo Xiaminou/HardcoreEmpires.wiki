@@ -15,11 +15,11 @@ Chat Commands:
 * [squaddraft](https://github.com/Xiaminou/HardcoreEmpires/wiki/squaddraft)
 * [autodraft](https://github.com/Xiaminou/HardcoreEmpires/wiki/autodraft)
 * [autosquaddraft](https://github.com/Xiaminou/HardcoreEmpires/wiki/autosquaddraft)
-* sm_rankedmatch
-* sm_squadlimit
+* [rankedmatch](https://github.com/Xiaminou/HardcoreEmpires/wiki/rankedmatch)
+* [squadlimit](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadlimit)
 * sm_restartdraft
-* sm_pausedraft
-* sm_resumedraft
-* sm_drafttime
+* [pausedraft](https://github.com/Xiaminou/HardcoreEmpires/wiki/pausedraft)
+* [resumedraft](https://github.com/Xiaminou/HardcoreEmpires/wiki/resumedraft)
+* [drafttime](https://github.com/Xiaminou/HardcoreEmpires/wiki/drafttime)
 * sm_rmi
 * sm_pick
