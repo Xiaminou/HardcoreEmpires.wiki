@@ -4,7 +4,7 @@ Chat Commands:
 * [setcaptain](https://github.com/Xiaminou/HardcoreEmpires/wiki/setcaptain)
 * [removecaptain](https://github.com/Xiaminou/HardcoreEmpires/wiki/removecaptain)
 * [leavecaptain](https://github.com/Xiaminou/HardcoreEmpires/wiki/leavecaptain)
-* setteam
+* [setteam](https://github.com/Xiaminou/HardcoreEmpires/wiki/setteam)
 * reloadteams
 * swapteams
 * sm_loadteams
