@@ -3,7 +3,7 @@ Admin Commands:
 * Vanilla
   * [alltalk](https://github.com/Xiaminou/HardcoreEmpires/wiki/alltalk)
   * [timelimit](https://github.com/Xiaminou/HardcoreEmpires/wiki/timelimit)
-  * spec
+  * [spec](https://github.com/Xiaminou/HardcoreEmpires/wiki/spec)
   * instantbuild
   * debugvehicles
   * refinerymultiplier
