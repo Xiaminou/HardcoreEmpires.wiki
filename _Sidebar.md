@@ -10,6 +10,14 @@
   * [Votetime](https://github.com/Xiaminou/HardcoreEmpires/wiki/Votetime)
   * [Sourcebans](https://github.com/Xiaminou/HardcoreEmpires/wiki/Sourcebans)
   * [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
+  * [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
 ***
 * [Maps](https://github.com/Xiaminou/HardcoreEmpires/wiki/Maps)
+***
+* [Drafts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Drafts)
+  * [Manual Draft](https://github.com/Xiaminou/HardcoreEmpires/wiki/Manual-Draft)
+  * [Manual Squad Draft](https://github.com/Xiaminou/HardcoreEmpires/wiki/Manual-Squad-Draft)
+  * [Auto Draft](https://github.com/Xiaminou/HardcoreEmpires/wiki/Auto-Draft)
+  * [Auto Squad Draft](https://github.com/Xiaminou/HardcoreEmpires/wiki/Auto-Squad-Draft)
+  * [Ranked Match](https://github.com/Xiaminou/HardcoreEmpires/wiki/Ranked-Match)
 
