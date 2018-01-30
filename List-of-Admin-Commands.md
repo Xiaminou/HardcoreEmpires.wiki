@@ -16,6 +16,11 @@ Admin Commands:
 
 ***
 
+* [Ungrief](https://github.com/Xiaminou/HardcoreEmpires/wiki/Ungrief)
+  * [ungrief](https://github.com/Xiaminou/HardcoreEmpires/wiki/ungrief-(command))
+
+***
+
 * [Votetime](https://github.com/Xiaminou/HardcoreEmpires/wiki/Votetime)
   * [votetime](https://github.com/Xiaminou/HardcoreEmpires/wiki/votetime-(command))
   * [pausevote](https://github.com/Xiaminou/HardcoreEmpires/wiki/pausevote)
