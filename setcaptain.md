@@ -1,0 +1,6 @@
+`!setcaptain` or `/setcaptain` is a chat command added by [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick), it allows admins to manually pick a captain during a Manual Draft.
+
+Syntax: `/setcaptain "player"`  
+_Where "player" can be partial or full name._
+
+Example: `/setcaptain Mr.` will make Mr. X.'s captain.
