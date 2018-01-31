@@ -2,7 +2,7 @@
 To disable draft mode use `!draft 0` or `/draft 0`.  
 To automatically start drafts for the next maps use `!draft 1` or `/draft 1`. 
 
-Syntax: `/draft "option"`
+Syntax: `/draft "option"`  
 _Where option can be 0, 1 or empty._
 
 Examples:
