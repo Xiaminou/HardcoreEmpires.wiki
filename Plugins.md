@@ -23,7 +23,7 @@
 * profile.smx
 * ratechecker.smx
 * reservedslots.smx
-* rg_ungrief.smx
+* [Ungrief](https://github.com/Xiaminou/HardcoreEmpires/wiki/Ungrief)
 * saysounds.smx
 * [Sourcebans](https://github.com/Xiaminou/HardcoreEmpires/wiki/Sourcebans)
 * security_entity_limit.smx
