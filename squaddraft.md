@@ -3,7 +3,7 @@ To disable draft mode use `!squaddraft 0` or `/squaddraft 0`.
 To automatically start drafts for the next maps use `!squaddraft 1` or `/squaddraft 1`.  
 Alternatively you can use `!draft 0` or `/draft 0` to disable any type of draft.
 
-Syntax: `/squaddraft`  
+Syntax: `/squaddraft "option"`   
 _Where option can be 0, 1 or empty._
 
 Examples:
