@@ -6,9 +6,9 @@ Chat Commands:
 * [leavecaptain](https://github.com/Xiaminou/HardcoreEmpires/wiki/leavecaptain)
 * [setteam](https://github.com/Xiaminou/HardcoreEmpires/wiki/setteam)
 * [reloadteams](https://github.com/Xiaminou/HardcoreEmpires/wiki/reloadteams)
-* swapteams
-* sm_loadteams
-* sm_saveteams
+* [swapteams](https://github.com/Xiaminou/HardcoreEmpires/wiki/swapteams)
+* [loadteams](https://github.com/Xiaminou/HardcoreEmpires/wiki/loadteams)
+* [saveteams](https://github.com/Xiaminou/HardcoreEmpires/wiki/saveteams)
 * [autopick](https://github.com/Xiaminou/HardcoreEmpires/wiki/autopick)
 * sm_autobalance
 * [draft](https://github.com/Xiaminou/HardcoreEmpires/wiki/draft)
