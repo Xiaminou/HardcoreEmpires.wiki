@@ -2,4 +2,4 @@ Auto Draft is one of five types of [drafts](https://github.com/Xiaminou/Hardcore
 
 **Pick:**  
 During this phase players join in and are automatically assigned to a team at the end of the draft timer.  
-Teams are assigned based on players' MMR using statistics collected by [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats).
+Teams are assigned based on players' [MMR](https://github.com/Xiaminou/HardcoreEmpires/wiki/MMR) using statistics collected by [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats).
