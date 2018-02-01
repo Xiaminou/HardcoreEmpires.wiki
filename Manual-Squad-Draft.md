@@ -2,12 +2,14 @@ Manual Draft is one of five types of [drafts](https://github.com/Xiaminou/Hardco
 In a Manual Squad Draft players can join squads to be picked together with their friends.
 
 **Captain Vote:**  
+_Players can join squads during this phase to be picked together with their friends._  
 During the [captain](https://github.com/Xiaminou/HardcoreEmpires/wiki/captain) vote players can enter the commander vote, the top two players in the vote will be elected to be [captains](https://github.com/Xiaminou/HardcoreEmpires/wiki/captain) at the end of the vote. Additionally admins can pick captains themselves using [setcaptain](https://github.com/Xiaminou/HardcoreEmpires/wiki/setcaptain).  
-_Players can join squads during this phase to be picked together with their friends._
+
 
 **Pick Wait:**  
+_Players can join squads during this phase to be picked together with their friends._  
 A short wait before the pick phase, players are warned that they must join in to be eligible to be picked.  
-_Players can join squads during this phase to be picked together with their friends._
+
 
 **Pick:**  
 _Players can no longer join squads during this phase._  
