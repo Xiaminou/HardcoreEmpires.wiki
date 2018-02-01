@@ -1,1 +1,1 @@
-captain
+Captains are responsible for picking players during [Manual Drafts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Manual-Draft) and [Manual Squad Drafts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Manual-Squad-Draft), they are elected in the Captain Vote phase of these drafts.
