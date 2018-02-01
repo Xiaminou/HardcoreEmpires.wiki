@@ -10,6 +10,6 @@ A short wait before the pick phase, players are warned that they must join in to
 This is the actual draft part, [captains](https://github.com/Xiaminou/HardcoreEmpires/wiki/captain) must pick players for their team, they each have a small amount of time and gain time every pick similar to a chess clock.  
 To pick a player [captains](https://github.com/Xiaminou/HardcoreEmpires/wiki/captain) use the commander vote menu, simply click the name of the player you want in your team, they will be put in your team and removed from the commander vote menu.  
 The number of picks each commander gets is equal to the number of players in the opposite team + 1. The default scenario is 1-2-2-2-2 etc... However, if a player leaves, or one is teamswitched you will one more, or one fewer picks.  
-Alternatively admins can use [autopick](https://github.com/Xiaminou/HardcoreEmpires/wiki/autopick) to automatically assign the remaining players to teams. Teams are assigned based on players' MMR using statistics collected by [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats).  
+Alternatively admins can use [autopick](https://github.com/Xiaminou/HardcoreEmpires/wiki/autopick) to automatically assign the remaining players to teams. Teams are assigned based on players' [MMR](https://github.com/Xiaminou/HardcoreEmpires/wiki/MMR) using statistics collected by [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats).  
 Once all the players have been drafted the players are put in the correct teams and normal Empires operations resume.
 
