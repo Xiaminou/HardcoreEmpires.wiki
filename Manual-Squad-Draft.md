@@ -1,4 +1,4 @@
-Manual Draft is one of five types of [drafts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Drafts), in a Manual Squad Draft players elect 2 [captains](https://github.com/Xiaminou/HardcoreEmpires/wiki/captain) that will then pick players for their team. It is divided into 3 phases: Captain Vote, Pick Wait and Pick.  
+Manual Squad Draft is one of five types of [drafts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Drafts), in a Manual Squad Draft players elect 2 [captains](https://github.com/Xiaminou/HardcoreEmpires/wiki/captain) that will then pick players for their team. It is divided into 3 phases: Captain Vote, Pick Wait and Pick.  
 In a Manual Squad Draft players can join squads to be picked together with their friends.
 
 **Captain Vote:**  
