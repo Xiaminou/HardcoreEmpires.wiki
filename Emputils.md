@@ -1,0 +1,1 @@
+Emputils is a sourcemod plugin by Mikleo, it is a library for other sourcemods.
