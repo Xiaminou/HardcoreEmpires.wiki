@@ -1,7 +1,7 @@
 * admin-flatfile.smx
 * AdminList.smx
 * adminmenu.smx
-* advertisements.smx
+* [Advertisements](https://github.com/Xiaminou/HardcoreEmpires/wiki/Advertisements)
 * antiflood.smx
 * basechat.smx
 * basecomm.smx
