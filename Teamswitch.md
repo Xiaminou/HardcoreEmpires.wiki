@@ -1,0 +1,1 @@
+Teamswitch is a sourcemod plugin, it allows admins to switch players between teams.
