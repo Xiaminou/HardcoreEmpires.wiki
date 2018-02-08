@@ -1,6 +1,6 @@
 * [Admin Flatfile](https://github.com/Xiaminou/HardcoreEmpires/wiki/Admin-Flatfile)
-* [Admin-List](https://github.com/Xiaminou/HardcoreEmpires/wiki/Admin-List)
-* [Admin-Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Admin-Menu)
+* [Admin List](https://github.com/Xiaminou/HardcoreEmpires/wiki/Admin-List)
+* [Admin Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Admin-Menu)
 * [Advertisements](https://github.com/Xiaminou/HardcoreEmpires/wiki/Advertisements)
 * [Antiflood](https://github.com/Xiaminou/HardcoreEmpires/wiki/Antiflood)
 * [Basechat](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basechat)
