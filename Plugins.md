@@ -5,7 +5,7 @@
 * [Antiflood](https://github.com/Xiaminou/HardcoreEmpires/wiki/Antiflood)
 * [Basechat](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basechat)
 * [Basecomm](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basecomm)
-* basecommands.smx
+* [Basecommands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basecommands)
 * basetriggers.smx
 * basevotes.smx
 * chat_logger_redux.smx
