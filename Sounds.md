@@ -1,0 +1,1 @@
+Sounds is a sourcemod plugin, it allows admins to trigger sounds.
