@@ -1,0 +1,1 @@
+Superlogs Generic is a sourcemod plugin.
