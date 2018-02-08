@@ -1,0 +1,1 @@
+Event Timeleft Hostname is a sourcemod plugin, it allows admins to display a countdown timer in the server title.
