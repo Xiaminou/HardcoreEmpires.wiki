@@ -14,7 +14,7 @@
 * [Empires Target](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empires-Target)
 * [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
 * [Emputils](https://github.com/Xiaminou/HardcoreEmpires/wiki/Emputils)
-* end-of-round-alltalk.smx
+* [End of Round Alltalk](https://github.com/Xiaminou/HardcoreEmpires/wiki/End-of-Round-Alltalk)
 * entitylogger.smx
 * EventTimeleftHostname.smx
 * executeconfigs-empfix.smx
