@@ -1,0 +1,9 @@
+Empires Target is a sourcemod plugin by Mr. X., it gives admins additional targeting options specific to Empires.
+
+Targeting Options:
+* @Be
+* @NF
+* @Playing
+* @NFcomm
+* @BEcomm
+* @Commanders
