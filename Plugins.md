@@ -3,8 +3,8 @@
 * adminmenu.smx
 * [Advertisements](https://github.com/Xiaminou/HardcoreEmpires/wiki/Advertisements)
 * [Antiflood](https://github.com/Xiaminou/HardcoreEmpires/wiki/Antiflood)
-* basechat.smx
-* basecomm.smx
+* [Basechat](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basechat)
+* [Basecomm](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basecomm)
 * basecommands.smx
 * basetriggers.smx
 * basevotes.smx
