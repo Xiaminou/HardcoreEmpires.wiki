@@ -1,0 +1,1 @@
+Execute Configs is a sourcemod plugin, it allows admins to execute config files when certain events occur.
