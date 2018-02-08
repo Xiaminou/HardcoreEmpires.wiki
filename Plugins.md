@@ -1,6 +1,6 @@
-* admin-flatfile.smx
-* AdminList.smx
-* adminmenu.smx
+* [Admin Flatfile](https://github.com/Xiaminou/HardcoreEmpires/wiki/Admin-Flatfile)
+* [Admin-List](https://github.com/Xiaminou/HardcoreEmpires/wiki/Admin-List)
+* [Admin-Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Admin-Menu)
 * [Advertisements](https://github.com/Xiaminou/HardcoreEmpires/wiki/Advertisements)
 * [Antiflood](https://github.com/Xiaminou/HardcoreEmpires/wiki/Antiflood)
 * [Basechat](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basechat)
@@ -15,29 +15,28 @@
 * [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
 * [Emputils](https://github.com/Xiaminou/HardcoreEmpires/wiki/Emputils)
 * [End of Round Alltalk](https://github.com/Xiaminou/HardcoreEmpires/wiki/End-of-Round-Alltalk)
-* entitylogger.smx
-* EventTimeleftHostname.smx
-* executeconfigs-empfix.smx
+* [Entity Logger](https://github.com/Xiaminou/HardcoreEmpires/wiki/Entity-Logger)
+* [Event Timeleft Hostname](https://github.com/Xiaminou/HardcoreEmpires/wiki/Event-Timeleft-Hostname)
+* [Execute Configs](https://github.com/Xiaminou/HardcoreEmpires/wiki/Execute-Configs)
 * [No Commander Extend Vote](https://github.com/Xiaminou/Empires-Server-Config/wiki/No-Commander-Extend-Vote)
-* playercommands.smx
-* profile.smx
-* ratechecker.smx
-* reservedslots.smx
+* [Players Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Players-Commands)
+* [Profile](https://github.com/Xiaminou/HardcoreEmpires/wiki/Profile)
+* [Rate Checker](https://github.com/Xiaminou/HardcoreEmpires/wiki/Rate-Checker)
 * [Ungrief](https://github.com/Xiaminou/HardcoreEmpires/wiki/Ungrief)
 * [Saysounds](https://github.com/Xiaminou/HardcoreEmpires/wiki/Saysounds)
 * [Sourcebans](https://github.com/Xiaminou/HardcoreEmpires/wiki/Sourcebans)
-* security_entity_limit.smx
-* sm_fexec.smx
-* sm_goto.smx
-* sm_parachute.smx
-* sounds.smx
-* SpectatorTarget.smx
+* [Secure Entity Limit](https://github.com/Xiaminou/HardcoreEmpires/wiki/Secure-Entity-Limit)
+* [fexec](https://github.com/Xiaminou/HardcoreEmpires/wiki/fexec)
+* [Go To](https://github.com/Xiaminou/HardcoreEmpires/wiki/Go-To)
+* [Parachute](https://github.com/Xiaminou/HardcoreEmpires/wiki/Parachute)
+* [Sounds](https://github.com/Xiaminou/HardcoreEmpires/wiki/Sounds)
+* [Spectator Target](https://github.com/Xiaminou/HardcoreEmpires/wiki/Spectator-Target)
 * [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol)
-* superlogs-generic.smx
+* [Superlogs Generic](https://github.com/Xiaminou/HardcoreEmpires/wiki/Superlogs-Generic)
 * [Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)
-* teamswitch.smx
-* triggers.smx
-* UMC
-* updater.smx
+* [Teamswitch](https://github.com/Xiaminou/HardcoreEmpires/wiki/Teamswitch)
+* [Triggers](https://github.com/Xiaminou/HardcoreEmpires/wiki/Triggers)
+* [UMC](https://github.com/Xiaminou/HardcoreEmpires/wiki/UMC)
+* [Updater](https://github.com/Xiaminou/HardcoreEmpires/wiki/Updater)
 * [Votetime](https://github.com/Xiaminou/HardcoreEmpires/wiki/Votetime)
 * [Webshortcuts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Webshortcuts)
