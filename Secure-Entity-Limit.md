@@ -1,0 +1,1 @@
+Secure Entity Limit is a sourcemod plugin, it prevents the server from going over 2048 entities by deleting old entities.
