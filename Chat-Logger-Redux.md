@@ -1,0 +1,1 @@
+Chat Logger Redux is a sourcemod plugin, it logs chat messages.
