@@ -7,11 +7,11 @@
 * [Basecomm](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basecomm)
 * [Basecommands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basecommands)
 * [Basetriggers](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basetriggers)
-* basevotes.smx
-* chat_logger_redux.smx
-* clientprefs.smx
+* [Basevotes](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basevotes)
+* [Chat Logger Redux](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Logger-Redux)
+* [Clientprefs](https://github.com/Xiaminou/HardcoreEmpires/wiki/Clientprefs)
 * [Draftpick](https://github.com/Xiaminou/Empires-Server-Config/wiki/Draftpick)
-* empirestarget.smx
+* [Empires Target](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empires-Target)
 * [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
 * emputils.smx
 * end-of-round-alltalk.smx
