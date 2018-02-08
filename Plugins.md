@@ -24,7 +24,7 @@
 * ratechecker.smx
 * reservedslots.smx
 * [Ungrief](https://github.com/Xiaminou/HardcoreEmpires/wiki/Ungrief)
-* saysounds.smx
+* [Saysounds](https://github.com/Xiaminou/HardcoreEmpires/wiki/Saysounds)
 * [Sourcebans](https://github.com/Xiaminou/HardcoreEmpires/wiki/Sourcebans)
 * security_entity_limit.smx
 * sm_fexec.smx
