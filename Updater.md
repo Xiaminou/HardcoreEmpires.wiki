@@ -1,0 +1,1 @@
+Updater is a sourcemod plugin, it auto-updates plugins.
