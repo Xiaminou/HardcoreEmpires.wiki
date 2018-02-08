@@ -1,0 +1,1 @@
+Rate Checker is a sourcemod plugin.
