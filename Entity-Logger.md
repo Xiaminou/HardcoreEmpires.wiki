@@ -1,0 +1,1 @@
+Entity Logger is a sourcemod plugin.
