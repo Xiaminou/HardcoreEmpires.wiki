@@ -6,7 +6,7 @@
 * [Basechat](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basechat)
 * [Basecomm](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basecomm)
 * [Basecommands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basecommands)
-* basetriggers.smx
+* [Basetriggers](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basetriggers)
 * basevotes.smx
 * chat_logger_redux.smx
 * clientprefs.smx
