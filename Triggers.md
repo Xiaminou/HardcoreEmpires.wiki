@@ -1,0 +1,1 @@
+Triggers is a sourcemod plugin, it allows admins to add chat commands via a config file.
