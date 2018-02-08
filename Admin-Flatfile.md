@@ -1,0 +1,1 @@
+Admin Flatfile is a sourcemod plugin, it lets the owner add admins via a config file.
