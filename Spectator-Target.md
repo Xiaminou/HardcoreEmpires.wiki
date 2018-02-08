@@ -1,0 +1,1 @@
+Spectator Target is a sourcemod plugin, it provides additional targeting options for admins to target spectators and unassigned.
