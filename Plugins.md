@@ -13,7 +13,7 @@
 * [Draftpick](https://github.com/Xiaminou/Empires-Server-Config/wiki/Draftpick)
 * [Empires Target](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empires-Target)
 * [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
-* emputils.smx
+* [Emputils](https://github.com/Xiaminou/HardcoreEmpires/wiki/Emputils)
 * end-of-round-alltalk.smx
 * entitylogger.smx
 * EventTimeleftHostname.smx
