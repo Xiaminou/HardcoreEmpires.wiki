@@ -1,0 +1,1 @@
+Research cost has been re-implemented, for now the cost is `"research time" * 4`.
