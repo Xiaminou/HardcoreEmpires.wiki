@@ -4,5 +4,5 @@ In order to use this feature you have to bind a key to it. Navigate to your empi
 
 `alias +voicerecord_squad "+voicerecord;+sc_voicerecord_squad"`   
 `alias -voicerecord_squad "-voicerecord;-sc_voicerecord_squad"`   
-`bind "KEY" +voicerecord_squad`   
+`bind "KEY" "+voicerecord_squad"`   
 Where "KEY" is a key on your keyboard, for special keys look [here](https://developer.valvesoftware.com/wiki/Bind).
