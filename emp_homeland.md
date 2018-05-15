@@ -1,6 +1,10 @@
+[Homeland on Empires Wiki](https://wiki.empiresmod.com/Map:emp_homeland)
+
+Starting Resources: 500
 Resource Nodes: 8  
 Total Amount of Resource: 8  
 Refinery Multiplier: 2  
+Tickets: 241
 
 Versions:
  * HCE
