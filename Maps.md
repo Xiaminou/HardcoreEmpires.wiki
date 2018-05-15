@@ -13,6 +13,7 @@ This is a list of all maps that have been modified to fit Hardcore Empires:
 * [emp_frozensummit](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_frozensummit)
 * [emp_fuel](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_fuel)
 * [emp_havoc](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_havoc)
+* [emp_homeland](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_homeland)
 * [emp_midbridge](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_midbridge)
 * [emp_mvalley](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_mvalley)
 * [emp_nuclear](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_nuclear)
