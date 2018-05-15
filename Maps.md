@@ -3,8 +3,8 @@ For a detailed list of all the maps available on Hardcore Empires consult [this 
 This is a list of all maps that have been modified to fit Hardcore Empires:
 * con_urbanchaos_comm_b2
 * con_urbanchaos_fix
-* [emp_arid](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_arid_fix)
-* [emp_blackmountain](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_blackmountain_fix)
+* [emp_arid](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_arid)
+* [emp_blackmountain](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_blackmountain)
 * [emp_crossroads](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_crossroads)
 * [emp_duststorm](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_duststorm)
 * [emp_flat](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_flat)
@@ -13,6 +13,7 @@ This is a list of all maps that have been modified to fit Hardcore Empires:
 * [emp_frozensummit](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_frozensummit)
 * [emp_fuel](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_fuel)
 * [emp_havoc](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_havoc)
+* [emp_midbridge](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_midbridge)
 * [emp_mvalley](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_mvalley)
 * [emp_nuclear](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_nuclear)
 * [emp_palmbay](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_palmbay)
