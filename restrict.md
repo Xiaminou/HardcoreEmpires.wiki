@@ -1,7 +1,7 @@
-`!restrict` or `/restrict` is a chat command added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol), it allows commanders to restrict chassis to be use alongside [`/pl`](. 
+`!restrict` or `/restrict` is a chat command added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol), it allows commanders to restrict chassis to be use alongside [`/pl`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pl). 
 
-Syntax: `/restrict "player" "privilege level"`  
-_Where "player" can be partial or full name and "squad" is a letter, a for alpha, b for bravo etc..._  
+Syntax: `/restrict "chassis" "privilege level"`  
+_Where "chassis" is the name of a chassis._  
 _And "privilege level" is any number._
 
-Example: `/assign Mr. 5` will give **Mr. X.** a privilege level of 5.
+Example: `/restrict Artillery 5` will restrict **Artillery** to a privilege level of **5**.
