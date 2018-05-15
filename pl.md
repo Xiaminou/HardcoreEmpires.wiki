@@ -5,5 +5,6 @@ Syntax: `/pl "player" "privilege level"`
 _Where "player" can be partial or full name and "squad" is a letter, a for alpha, b for bravo etc..._  
 _And "privilege level" is any number._
 
-Example: `/pl Mr. 5` will give **Mr. X.** a privilege level of **5**.  
-         `/pl Mr. 0` will prevent **Mr. X.** from building vehicles.
+Examples:
+ *`/pl Mr. 5` will give **Mr. X.** a privilege level of **5**.  
+ *`/pl Mr. 0` will prevent **Mr. X.** from building vehicles.
