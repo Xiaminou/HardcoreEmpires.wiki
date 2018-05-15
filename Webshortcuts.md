@@ -12,6 +12,6 @@ Webshortcuts is a sourcemod plugin that adds chat hooks to direct players to web
 * `!maplist` [Maplist Spreadsheet](https://docs.google.com/spreadsheets/d/1-sbanVK8hyhrwoRQU59XP6JsDpTIxRvHsB7lQufiW_8/edit#gid=1072128516)
 * `!discord` [Discord Server](https://discordapp.com/invite/dCtKTVf)
 * `!steamgroup` [Steam Group](http://steamcommunity.com/groups/hardcoreempires)
-* `!help` [This Wiki's Help Page](https://github.com/Xiaminou/HardcoreEmpires/wiki/hel)
+* `!help` [This Wiki's Help Page](https://github.com/Xiaminou/HardcoreEmpires/wiki/help)
 * `!tutorial` [Destroyer's Video Tutorial](https://www.youtube.com/playlist?list=PLmWyPcs9Lxap31kU04JwkVEB3dBWp38jQ)
 * `!guide` [Empires Guide](https://www.empiresmod.com/docs/index.htm)
