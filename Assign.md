@@ -3,4 +3,4 @@
 Syntax: `/assign "player" "squad"`  
 _Where "player" can be partial or full name and "squad" is a letter, a for alpha, b for bravo etc..._  
 
-Example: `/assign Mr. B` will assign Mr. X. to Bravo Squad.
+Example: `/assign Mr. B` will assign **Mr. X.** to **Bravo Squad**.
