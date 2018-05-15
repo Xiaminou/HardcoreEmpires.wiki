@@ -1,6 +1,6 @@
-Resource Nodes: 12
-Total Amount of Resource: 16
-Refinery Multiplier: 2
+Resource Nodes: 12  
+Total Amount of Resource: 16  
+Refinery Multiplier: 2  
 
 
 Versions:
