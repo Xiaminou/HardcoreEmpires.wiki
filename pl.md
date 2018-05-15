@@ -6,5 +6,5 @@ _Where "player" can be partial or full name and "squad" is a letter, a for alpha
 _And "privilege level" is any number._
 
 Examples:  
- *`/pl Mr. 5` will give **Mr. X.** a privilege level of **5**.  
- *`/pl Mr. 0` will prevent **Mr. X.** from building vehicles.
+ * `/pl Mr. 5` will give **Mr. X.** a privilege level of **5**.  
+ * `/pl Mr. 0` will prevent **Mr. X.** from building vehicles.
