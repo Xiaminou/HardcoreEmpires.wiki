@@ -8,6 +8,7 @@
 **Total Amount of Resource:** 8    
 **Refinery Multiplier:** 2  
 **Flag:** 6    
+**Total Resource Income:** 22
 
 Changes:
 * Fix:
