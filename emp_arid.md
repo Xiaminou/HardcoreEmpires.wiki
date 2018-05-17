@@ -2,4 +2,4 @@
 
 Changes:
 * fix:
-  * middle flag gives 2 resources per second.
+  * Changed the middle flag from 0 to 2 resources per second.
