@@ -2,6 +2,7 @@ For a detailed list of all the maps available on Hardcore Empires consult [this 
 
 This is a list of all maps that have been modified to fit Hardcore Empires:
 * con_urbanchaos
+* con_shadows_attacks
 * [emp_arid](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_arid)
 * [emp_blackmountain](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_blackmountain)
 * [emp_crossroads](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_crossroads)
@@ -18,7 +19,6 @@ This is a list of all maps that have been modified to fit Hardcore Empires:
 * [emp_mvalley](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_mvalley)
 * [emp_nuclear](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_nuclear)
 * [emp_palmbay](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_palmbay)
-* emp_shadows_attacks_fix
 * [emp_silo](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_silo)
 * [emp_streetsoffire](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_streetsoffire)
 
