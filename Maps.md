@@ -5,9 +5,7 @@ This is a list of all maps that have been modified to fit Hardcore Empires:
 * [con_havoc](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_havoc)
 * con_shadows_attacks
 * con_urbanchaos  
-
 * [as_nuclear](https://github.com/Xiaminou/HardcoreEmpires/wiki/as_nuclear)  
-
 * [emp_arid](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_arid)
 * [emp_blackmountain](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_blackmountain)
 * [emp_crossroads](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_crossroads)
