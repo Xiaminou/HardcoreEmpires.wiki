@@ -6,6 +6,7 @@ This is a list of all maps that have been modified to fit Hardcore Empires:
 * [emp_arid](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_arid)
 * [emp_blackmountain](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_blackmountain)
 * [emp_crossroads](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_crossroads)
+* [emp_drygulch](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_drygulch)
 * [emp_duststorm](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_duststorm)
 * [emp_flat](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_flat)
 * [emp_fogtown](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_fogtown)
