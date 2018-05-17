@@ -1,8 +1,7 @@
 For a detailed list of all the maps available on Hardcore Empires consult [this spreadsheet](https://docs.google.com/spreadsheets/d/1-sbanVK8hyhrwoRQU59XP6JsDpTIxRvHsB7lQufiW_8/edit#gid=1072128516).
 
 This is a list of all maps that have been modified to fit Hardcore Empires:
-* con_urbanchaos_comm_b2
-* con_urbanchaos_fix
+* con_urbanchaos
 * [emp_arid](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_arid)
 * [emp_blackmountain](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_blackmountain)
 * [emp_crossroads](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_crossroads)
