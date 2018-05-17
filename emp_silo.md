@@ -1,5 +1,7 @@
 [Empires Wiki](https://wiki.empiresmod.com/Map:emp_silo)
 
+![](https://wiki.empiresmod.com/images/a/a2/Emp_silo_minimap.jpg)
+
 **Min_Players:** 20  
 **Max_Players:** 42  
 **Tickets:** 241  
