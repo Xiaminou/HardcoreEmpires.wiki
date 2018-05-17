@@ -17,3 +17,4 @@ Changes:
    * Added multiple ladders to climb to cliffs.
    * Replaced some of the rock entities by terrain displacements.
    * Added terrain displacements to climb to cliffs.
+   * Updated mini-map.
