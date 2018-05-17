@@ -15,5 +15,5 @@ Changes:
  * [a7](https://github.com/Xiaminou/HardcoreEmpires/issues/10#issuecomment-389335476)
    * Removed a total of four resource nodes, two on each side closest to the main base.
    * Added multiple ladders to climb to cliffs.
-  * Replaced some of the rock entities by terrain displacements.
-  * Added terrain displacements to climb to cliffs.
+   * Replaced some of the rock entities by terrain displacements.
+   * Added terrain displacements to climb to cliffs.
