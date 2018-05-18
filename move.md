@@ -3,8 +3,8 @@ Alternatively you can use [freelook](https://github.com/Xiaminou/HardcoreEmpires
 
 Commander Syntax: `/assign @"squad" "coordinates"-"digit"`  
 Squadleader Syntax: `/assign "coordinate"-"digit"`   
-* "squad" is a letter, a for alpha, b for bravo etc... 
-* "coordinates" is map coordinates and "digit" is 1 through 9._  
+* `"squad"` is a letter, a for alpha, b for bravo etc... 
+* `"coordinates"` is map coordinates and "digit" is 1 to 9._  
 
 Each map square is divided in 9 areas corresponding to the digit after the coordinate like so:  
 1-2-3   
