@@ -5,7 +5,7 @@ Commander Syntax: `/assign @"squad" "coordinates"-"digit"`
 Squadleader Syntax: `/assign "coordinate"-"digit"`   
 * `"squad"` is a letter, a for alpha, b for bravo etc... 
 * `"coordinates"` is map coordinates and "digit" is 1 to 9.  
-  * Each map square is divided in 9 areas corresponding to the digit after the coordinate like so:  
+  * each map square is divided in 9 areas corresponding to the digit after the coordinate like so:  
     * 1-2-3   
     * 4-5-6   
     * 7-8-9   
