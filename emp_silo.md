@@ -2,8 +2,9 @@
 
 ![](https://wiki.empiresmod.com/images/a/a2/Emp_silo_minimap.jpg)
 
-|**Min_Players:** | 20 |
-**Max_Players:** 42  
+| **Min_Players:** | 20   
+| **Max_Players:** | 42  
+
 **Tickets:** 241  
 **Starting Resources:** 500  
 **Resource Nodes:** 10    
