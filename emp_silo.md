@@ -2,17 +2,17 @@
 
 ![](https://wiki.empiresmod.com/images/a/a2/Emp_silo_minimap.jpg)
 
-| Test | Test |
+|  |  |
 | --- | --- |
-| **Min_Players:** | 20   
-| **Max_Players:** | 42  
-| **Tickets:** | 241  
-| **Starting Resources:** | 500  
-| **Resource Nodes:** | 10    
-| **Total Amount of Resource:** | 10    
-| **Refinery Multiplier:** | 2  
-| **Flags:** | 4    
-| **Total Resource Income:** | 24
+| **Min_Players** | 20   
+| **Max_Players** | 42  
+| **Tickets** | 241  
+| **Starting Resources** | 500  
+| **Resource Nodes** | 10    
+| **Total Amount of Resource** | 10    
+| **Refinery Multiplier** | 2  
+| **Flags** | 4    
+| **Total Resource Income** | 24
 
 Changes:
 * Fix:
