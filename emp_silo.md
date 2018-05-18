@@ -11,7 +11,7 @@
 | **Resource Nodes** | 10    
 | **Total Amount of Resource** | 10    
 | **Refinery Multiplier** | 2  
-| **Flags** | 4    
+| **Flag Resources** | 4    
 | **Total Resource Income** | 24
 
 Changes:
