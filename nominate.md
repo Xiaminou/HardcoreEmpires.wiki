@@ -11,5 +11,5 @@ Syntax: `/nominate "map"`
 
 Examples:
 * `/nominate` will display a menu with all the available maps.
-* `/nominate` emp_isle
-* `/nominate` emp_forest_ob_2013_hce
+* `/nominate emp_isle`
+* `/nominate emp_forest_ob_2013_hce`
