@@ -4,5 +4,5 @@ Syntax: `/empstats "player"`
  * `"player"` can be partial or full name.
 
 Examples: 
- * `/empstats Mr.` will display Mr. X.'s statistics.
- * `/empstats` will display your own statistics.
+ * `/empstats Mr.` will display **Mr. X.'**s statistics.
+ * `/empstats` will display **your own** statistics.
