@@ -2,8 +2,8 @@
 Giving a player a privilege level of 0 will prevent them from building vehicles.
 
 Syntax: `/pl "player" "privilege level"`  
- * _`"player"` can be partial or full name._  
- * _`"privilege level"` is any number._
+ * `"player"` can be partial or full name.  
+ * `"privilege level"` is any number.
 
 Examples:  
  * `/pl Mr. 5` will give **Mr. X.** a privilege level of **5**.  
