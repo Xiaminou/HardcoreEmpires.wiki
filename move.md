@@ -6,7 +6,7 @@ Squadleader Syntax: `/assign "coordinate"-"digit"`
 * `"squad"` is a letter, a for alpha, b for bravo etc... 
 * `"coordinates"` is map coordinates and "digit" is 1 to 9.  
   * each map square is divided in 9 areas corresponding to the digit after the coordinate:  
-    *  ![](https://i.imgur.com/HilkfzV.png)
+    * ![](https://i.imgur.com/HilkfzV.png)
 
 Examples:
 * `/move @a A1-3` will send alpha squad a move order to the top right corner of the A1 square.  
