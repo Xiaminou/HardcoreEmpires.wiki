@@ -1,1 +1,2 @@
-If you are stuck you can type `!us`, `!unstuck`, `!stuck`, `/us`, `/unstuck` or `/stuck` in the chat or use `emp_unstuck` in the console.
+If you are stuck you can type `!us`, `!unstuck`, `!stuck`, `/us`, `/unstuck` or `/stuck` in the chat or use `emp_unstuck` in the console.  
+Note that this only works for infantry, it will not unstuck your tank.
