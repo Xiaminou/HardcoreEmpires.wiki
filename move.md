@@ -12,5 +12,6 @@ Each map square is divided in 9 areas corresponding to the digit after the coord
 
 Examples:
 * `/move @a A1-3` will send alpha squad a move order to the top right corner of the A1 square.  
-* `/move A1-3` will send your squad a move order to the top right corner of the A1 square.  
+* `/move A1-3` will send your squad a move order to the top right corner of the A1 square. 
+ 
 ![](https://i.imgur.com/R0GcFYn.png)
