@@ -3,6 +3,6 @@
 Syntax: `/commstats "player"`  
  * `"player"` can be partial or full name.   
 
-Example: 
+Examples: 
  * `/commstats Mr.` will display Mr. X.'s commander statistics.
  * `/commstats ` will display your own commander statistics.
