@@ -9,6 +9,8 @@ For example, if you nominated an infantry map and someone nominates another one 
 Syntax: `/nominate "map"`
 * `"map"` must be the exact name of the map.
 
+
+
 Examples:
 * `/nominate` will display a menu with all the available maps.
 * `/nominate emp_isle`
