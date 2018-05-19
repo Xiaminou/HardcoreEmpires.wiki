@@ -12,5 +12,5 @@ Syntax: `/restrict "chassis" "privilege level"`
 
 Examples: 
 * `/restrict Arty 5` will restrict [**Artillery**](https://wiki.empiresmod.com/Artillery) to a privilege level of **5**.
-* `/restrict all 1` will restrict **all chassis** to a privilege level of **2**.
+* `/restrict all 2` will restrict **all chassis** to a privilege level of **2**.
 * `/restrict all 1` will restrict **all chassis** to a privilege level of **1**. It will effectively reset the restriction levels and allow everyone without a priority of 0 to build all vehicles.
