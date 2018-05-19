@@ -9,6 +9,7 @@ Syntax: `/restrict "chassis" "privilege level"`
   * heavy
   * All  
 * "privilege level" is any number.
+  * By default everyone has a privilege level of 1.
 
 Examples: 
 * `/restrict Arty 5` will restrict [**Artillery**](https://wiki.empiresmod.com/Artillery) to a privilege level of **5**.
