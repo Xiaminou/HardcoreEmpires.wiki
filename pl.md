@@ -12,4 +12,4 @@ Syntax: `/pl "player" "privilege level"`
 
 Examples:  
 * `/pl Mr. 5` will give **Mr. X.** a privilege level of **5**.  
-* `/pl Mr. 0` will prevent **Mr. X.** from building vehicles (by default).
+* `/pl Mr. 0` will prevent **Mr. X.** from building any vehicle (by default).
