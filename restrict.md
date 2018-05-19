@@ -1,7 +1,7 @@
 `!restrict` or `/restrict` is a chat command added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol), it allows commanders to restrict chassis to be use alongside [`/pl`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pl).
 
 Notes:
-* As long as you are the acting Commander you will ignore privilege level restrictions. You can leave Command View and go build a vehicle as long as no one enters the Command Vehicle.
+* As long as you are the acting Commander you will ignore privilege level restrictions. You can leave the Command Vehicle to build a vehicle in the Vehicle Factory as long as no one enters the Command Vehicle.
 * If someone else enters the Command Vehicle and becomes Commander the chassis restrictions will be reset.
 * Restrictions are not saved. If someone else becomes acting Commander and you then become acting Commander again your will have to re-apply the restrictions.
 
