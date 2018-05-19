@@ -7,7 +7,7 @@ Notes:
 
 Syntax: `/restrict "chassis" "privilege level"`  
 * `"chassis"` is the name of a chassis.
-  * `APC` for [Armored Personnel Carrier](https://wiki.empiresmod.com/APC).
+  * `APC` for the [Armored Personnel Carrier](https://wiki.empiresmod.com/APC).
   * `LT` for both the [Brenodi Empires' AFV](https://wiki.empiresmod.com/AFV) and the [Northern Faction's Light Tank](https://wiki.empiresmod.com/Light_Tank).
   * `med` for both [Brenodi Empires' Imperial Tank](https://wiki.empiresmod.com/Imperial_Tank) and [Northern Faction's Medium Tank](https://wiki.empiresmod.com/Medium_Tank).
   * `arty` for [Artillery](https://wiki.empiresmod.com/Artillery).
