@@ -3,7 +3,7 @@
 Notes:
 * As long as you are the acting Commander you will ignore chassis restrictions. You can leave the Command Vehicle to build a vehicle in the Vehicle Factory as long as no one else enters the Command Vehicle.
 * If someone else enters the Command Vehicle and becomes Commander the chassis restrictions will be reset.
-* Restrictions are not saved. If someone else becomes acting Commander and you then become acting Commander again your will have to re-apply the restrictions.
+* Restrictions are not saved. If someone else becomes acting Commander and you then become acting Commander again you will have to re-apply the restrictions.
 
 Syntax: `/restrict "chassis" "privilege level"`  
 * `"chassis"` is the name of a chassis.
