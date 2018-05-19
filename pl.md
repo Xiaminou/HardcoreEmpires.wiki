@@ -2,7 +2,7 @@
 
 Notes:
 * As long as you are the acting Commander you will ignore chassis restrictions. You can leave the Command Vehicle to build a vehicle in the Vehicle Factory as long as no one else enters the Command Vehicle.
-* Privilege levels are not (yet) reset when the acting Commander changes. They will remain the same as long as they are not changed by the command.
+* Privilege levels are not (yet) reset when the acting Commander changes. They will remain the same as long as they are not changed by the chat command.
 
 Syntax: `/pl "player" "privilege level"`  
 * `"player"` can be partial or full name.  
