@@ -1,5 +1,9 @@
 `!pl` or `/pl` is a chat command added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol), it allows commanders to give players a privilege level to be used alongside [`/restrict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/restrict).  
 
+Notes:
+* As long as you are the acting Commander you will ignore privilege level restrictions. You can leave Command View and go build a vehicle as long as no one enters the Command Vehicle.
+* Privilege levels are not (yet) reset when the acting Commander changes. They will remain the same as long as they are not changed by the command.
+
 Syntax: `/pl "player" "privilege level"`  
 * `"player"` can be partial or full name.  
 * `"privilege level"` is any number.
