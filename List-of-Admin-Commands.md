@@ -114,10 +114,10 @@ To learn more about sourcemod's default admin commands you should visit sourcemo
 
 ***
 
-**Teamswitch**
-* `teamswitch`
-* `teamswitch_death`
-* `teamswitch_spec`
+**[Teamswitch](https://github.com/Xiaminou/HardcoreEmpires/wiki/Teamswitch)**
+* [`teamswitch`](https://github.com/Xiaminou/HardcoreEmpires/wiki/Teamswitch_(command))
+* [`teamswitch_death`](https://github.com/Xiaminou/HardcoreEmpires/wiki/Teamswitch)
+* [`teamswitch_spec`](https://github.com/Xiaminou/HardcoreEmpires/wiki/Teamswitch)
 
 ***
 
