@@ -3,6 +3,6 @@ NCEV is also responsible for disabling spectators during the commander vote and 
 And finally it also manages alltalk during the commander vote, alltalk is ON until both teams have a commander.  
 
 
-Commands
+Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
 * `nce`
 * `ncd`
