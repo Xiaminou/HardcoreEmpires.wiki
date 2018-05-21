@@ -1,8 +1,8 @@
-[Squadcontrol](https://git.empiresmod.com/sourcemod/SquadControl) is a Sourcemod plugin by Mikleo, it adds various utilities for Empires.
+**[Squadcontrol](https://git.empiresmod.com/sourcemod/SquadControl)** is a [Sourcemod](https://www.sourcemod.net/) plugin by **Mikleo**, it adds various utilities for Empires.
 
 ***
 
-Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
+**Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
 * [`assign`](https://github.com/Xiaminou/HardcoreEmpires/wiki/Assign)
 * [`move`](https://github.com/Xiaminou/HardcoreEmpires/wiki/move)
 * [`squadpos`](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadpos)
@@ -17,7 +17,7 @@ Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Com
 * [`pl`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pl)
 * [`restrict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/restrict)
 
-Chat Tweaks:  
+**Chat Tweaks:  **
 * [Private Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Private-Commander-Chat)
 * [Public Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Public-Commander-Chat)
 * [Squad Chat](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squad-Chat)
