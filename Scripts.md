@@ -66,4 +66,39 @@ All scripts changes can be found [on this github](https://github.com/Xiaminou/Ha
   * `emp_increase_rank`
     * `"wages"` from `0` to `5`.
 
+***
+
+**[research_items.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/research_items.txt)**
+* February 9th 2018
+  * `"Physics"`
+    * `"cost"` from `0` to `240`.
+  * `"Superheated Material Physics"`
+    * `"cost"` from `0` to `240`.
+  * `"Plasma Cannon Projectile"`
+    * `"cost"` from `0` to `240`.
+  * `"Plasma-Resistant Shell Coating"`
+    * `"cost"` from `0` to `120`.
+  * `"Dedicated Plasma Cannon"`
+    * `"cost"` from `0` to `240`.
+  * `"Plasma Bullet Projectile"`
+    * `"cost"` from `0` to `240`.
+  * `"Projectile Physics"`
+    * `"cost"` from `0` to `240`.
+  * `"Extended Range Cannon"`
+    * `"cost"` from `0` to `240`.
+  * `"Aerodynamic Shells"`
+    * `"cost"` from `0` to `180`.
+  * `"Heavy-Duty Ranged Cannon"`
+    * `"cost"` from `0` to `240`.
+  * `"Heavy Caliber Machine Gun"`
+    * `"cost"` from `0` to `360`.
+  * `"Nuclear Fission"`
+    * `"cost"` from `0` to `240`.
+  * `"HIT Warhead"`
+    * `"cost"` from `0` to `720`.
+  * `"Deflective Armor"`
+    * `"cost"` from `0` to `360`.
+  *...
+
+
 
