@@ -1,13 +1,13 @@
 [Triggers](https://forums.alliedmods.net/showthread.php?p=585758) is a sourcemod plugin, it allows admins to add chat commands via a config file.
 
+Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
 * [`unstuck`](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck)
 * [`recwalls`](https://github.com/Xiaminou/HardcoreEmpires/wiki/recwalls)
 * [`fixsound`](https://github.com/Xiaminou/HardcoreEmpires/wiki/fixsound)
 * [`kill`](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
 * [`forcekill`](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
 
-
-
+Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
 * [`alltalk`](https://github.com/Xiaminou/HardcoreEmpires/wiki/alltalk)
 * [`timelimit`](https://github.com/Xiaminou/HardcoreEmpires/wiki/timelimit)
 * [`spec`](https://github.com/Xiaminou/HardcoreEmpires/wiki/spec)
