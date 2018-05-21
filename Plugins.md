@@ -30,7 +30,7 @@
 * [Go To](https://github.com/Xiaminou/HardcoreEmpires/wiki/Go-To)
 * [Parachute](https://github.com/Xiaminou/HardcoreEmpires/wiki/Parachute)
 * [Sounds](https://github.com/Xiaminou/HardcoreEmpires/wiki/Sounds)
-* [Spectator Target](https://github.com/Xiaminou/HardcoreEmpires/wiki/Spectator-Target)
+* [Spectator Target](https://github.com/Xiaminou/HardcoreEmpires/wiki/Spectator-Group-Targeting)
 * [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol)
 * [Superlogs Generic](https://github.com/Xiaminou/HardcoreEmpires/wiki/Superlogs-Generic)
 * [Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)
