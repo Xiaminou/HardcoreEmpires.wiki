@@ -8,29 +8,29 @@ Examples:
 ***
 
 
-* Vanilla
-  * [`unstuck`](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck)
-  * [`recwalls`](https://github.com/Xiaminou/HardcoreEmpires/wiki/recwalls)
-  * [`fixsound`](https://github.com/Xiaminou/HardcoreEmpires/wiki/fixsound)
-  * [`kill`](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
-  * [`forcekill`](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
+Vanilla
+* [`unstuck`](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck)
+* [`recwalls`](https://github.com/Xiaminou/HardcoreEmpires/wiki/recwalls)
+* [`fixsound`](https://github.com/Xiaminou/HardcoreEmpires/wiki/fixsound)
+* [`kill`](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
+* [`forcekill`](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
 ***
-* [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
-  * [`empstats`](https://github.com/Xiaminou/HardcoreEmpires/wiki/empstats-(command))
-  * [`commstats`](https://github.com/Xiaminou/HardcoreEmpires/wiki/commstats)
-  * [`emprank`](https://github.com/Xiaminou/HardcoreEmpires/wiki/emprank)
-  * [`commrank`](https://github.com/Xiaminou/HardcoreEmpires/wiki/commrank)
-  * [`top`](https://github.com/Xiaminou/HardcoreEmpires/wiki/top)
-  * [`comminfo`](https://github.com/Xiaminou/HardcoreEmpires/wiki/comminfo)
-  * [`upvotecomm`](https://github.com/Xiaminou/HardcoreEmpires/wiki/upvotecomm)
-  * [`predict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/predict)
+[Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
+* [`empstats`](https://github.com/Xiaminou/HardcoreEmpires/wiki/empstats-(command))
+* [`commstats`](https://github.com/Xiaminou/HardcoreEmpires/wiki/commstats)
+* [`emprank`](https://github.com/Xiaminou/HardcoreEmpires/wiki/emprank)
+* [`commrank`](https://github.com/Xiaminou/HardcoreEmpires/wiki/commrank)
+* [`top`](https://github.com/Xiaminou/HardcoreEmpires/wiki/top)
+* [`comminfo`](https://github.com/Xiaminou/HardcoreEmpires/wiki/comminfo)
+* [`upvotecomm`](https://github.com/Xiaminou/HardcoreEmpires/wiki/upvotecomm)
+* [`predict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/predict)
 ***
-* UMC
-  * [`currentmap`](https://github.com/Xiaminou/HardcoreEmpires/wiki/currentmap)
-  * [`nominate`](https://github.com/Xiaminou/HardcoreEmpires/wiki/nominate)
-  * [`rockthevote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/rockthevote)
-  * [`rtv`](https://github.com/Xiaminou/HardcoreEmpires/wiki/rockthevote)
-  * [`revote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/revote)
+UMC
+* [`currentmap`](https://github.com/Xiaminou/HardcoreEmpires/wiki/currentmap)
+* [`nominate`](https://github.com/Xiaminou/HardcoreEmpires/wiki/nominate)
+* [`rockthevote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/rockthevote)
+* [`rtv`](https://github.com/Xiaminou/HardcoreEmpires/wiki/rockthevote)
+* [`revote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/revote)
 ***
 * [Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)  
   * [`surrender`](https://github.com/Xiaminou/HardcoreEmpires/wiki/Surrender-(command))
