@@ -28,20 +28,20 @@ Admin Commands:
 ***
 
 * [Votetime](https://github.com/Xiaminou/HardcoreEmpires/wiki/Votetime)
-  * [votetime](https://github.com/Xiaminou/HardcoreEmpires/wiki/votetime-(command))
-  * [pausevote](https://github.com/Xiaminou/HardcoreEmpires/wiki/pausevote)
-  * [resumevote](https://github.com/Xiaminou/HardcoreEmpires/wiki/resumevote)
-  * forceresumevote
-  * [resettime](https://github.com/Xiaminou/HardcoreEmpires/wiki/resettime)
-  * [endvote](https://github.com/Xiaminou/HardcoreEmpires/wiki/endvote)  
+  * [`votetime`](https://github.com/Xiaminou/HardcoreEmpires/wiki/votetime-(command))
+  * [`pausevote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pausevote)
+  * [`resumevote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/resumevote)
+  * `forceresumevote`
+  * [`resettime`](https://github.com/Xiaminou/HardcoreEmpires/wiki/resettime)
+  * [`endvote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/endvote)  
 
 ***
 
 * [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
-  * [setcaptain](https://github.com/Xiaminou/HardcoreEmpires/wiki/setcaptain)
-  * [removecaptain](https://github.com/Xiaminou/HardcoreEmpires/wiki/removecaptain)
-  * [leavecaptain](https://github.com/Xiaminou/HardcoreEmpires/wiki/leavecaptain)
-  * [setteam](https://github.com/Xiaminou/HardcoreEmpires/wiki/setteam)
+  * [`setcaptain`](https://github.com/Xiaminou/HardcoreEmpires/wiki/setcaptain)
+  * [`removecaptain`](https://github.com/Xiaminou/HardcoreEmpires/wiki/removecaptain)
+  * [`leavecaptain`](https://github.com/Xiaminou/HardcoreEmpires/wiki/leavecaptain)
+  * [`setteam`](https://github.com/Xiaminou/HardcoreEmpires/wiki/setteam)
   * reloadteams
   * swapteams
   * sm_loadteams
