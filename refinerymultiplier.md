@@ -1,7 +1,7 @@
 `!refinerymultiplier` or `/refinerymultiplier` is a [chat command](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands) added by [Triggers](https://github.com/Xiaminou/HardcoreEmpires/wiki/Triggers), it allows admins to change the refinery multiplier.
 
 Syntax: `/refinerymultiplier "number"`
-* `"number"` is any number.
+* `"number"` is any rational number.
 
 Example: `/refinerymultiplier 2` will change the refinery multiplier to 2.
 
