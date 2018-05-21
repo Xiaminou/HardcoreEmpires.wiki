@@ -1,1 +1,1 @@
-Triggers is a sourcemod plugin, it allows admins to add chat commands via a config file.
+[Triggers](https://forums.alliedmods.net/showthread.php?p=585758) is a sourcemod plugin, it allows admins to add chat commands via a config file.
