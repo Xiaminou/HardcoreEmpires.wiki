@@ -1,5 +1,7 @@
-Go To is a sourcemod plugin, it provides admins with commands to teleport players to them or to teleport to players.
+**Go To** is a [SourceMod](https://www.sourcemod.net/) plugin, it provides admins with commands to teleport players to them or to teleport to players.
 
-Commands:
-* bring
-* goto
+***
+
+**Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
+* [`bring`](https://github.com/Xiaminou/HardcoreEmpires/wiki/bring)
+* [`goto`](https://github.com/Xiaminou/HardcoreEmpires/wiki/goto)
