@@ -5,6 +5,7 @@ Syntax: `/alltalk "binary"`
 
 Example: `/alltalk 1`
 
-Permission Level: Custom2 (p)
 
 Cvar: `sv_alltalk`
+
+Permission Level: Custom2 (p)
