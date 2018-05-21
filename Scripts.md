@@ -1,3 +1,3 @@
 Scripts are what determine certain attributes of Empires such as weapons damage, projectile speed, engine cooling, building health etc...  
-Hardore Empires modifies a few of these value to better fit its gameplay.
+Hardore Empires modifies a few of these value to better fit its gameplay.  
 All scripts changes can be found [on this github](https://github.com/Xiaminou/HardcoreEmpires/tree/master/empires/scripts).
