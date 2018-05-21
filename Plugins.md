@@ -15,7 +15,6 @@
 * [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
 * [Emputils](https://github.com/Xiaminou/HardcoreEmpires/wiki/Emputils)
 * [End of Round Alltalk](https://github.com/Xiaminou/HardcoreEmpires/wiki/End-of-Round-Alltalk)
-* [Entity Logger](https://github.com/Xiaminou/HardcoreEmpires/wiki/Entity-Logger)
 * [Event Timeleft Hostname](https://github.com/Xiaminou/HardcoreEmpires/wiki/Event-Timeleft-Hostname)
 * [Execute Configs](https://github.com/Xiaminou/HardcoreEmpires/wiki/Execute-Configs)
 * [No Commander Extend Vote](https://github.com/Xiaminou/Empires-Server-Config/wiki/No-Commander-Extend-Vote)
