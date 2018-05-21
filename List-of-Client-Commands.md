@@ -36,7 +36,7 @@ Examples:
   * [`surrender`](https://github.com/Xiaminou/HardcoreEmpires/wiki/Surrender-(command))
 ***
 * [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol)
-  * Chat Commands:   
+  * [Chat Commands:](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands) 
     * [`assign`](https://github.com/Xiaminou/HardcoreEmpires/wiki/Assign)
     * [`move`](https://github.com/Xiaminou/HardcoreEmpires/wiki/move)
     * [`squadpos`](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadpos)
