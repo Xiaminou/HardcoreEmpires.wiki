@@ -6,4 +6,4 @@ Example: `/spec 1`
 
 Permission Level: Custom2 (p)
 
-Cvar: emp_allowspectators
+Cvar: `emp_allowspectators`
