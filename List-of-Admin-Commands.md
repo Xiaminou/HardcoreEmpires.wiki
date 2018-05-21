@@ -117,3 +117,13 @@ UMC
   * [`chat`](https://github.com/Xiaminou/HardcoreEmpires/wiki/chat)
   * [`psay`](https://github.com/Xiaminou/HardcoreEmpires/wiki/psay)
   * [`msay`](https://github.com/Xiaminou/HardcoreEmpires/wiki/msay)
+
+***
+[Basecomm](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basecomm)
+* [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
+  * [`mute`](https://github.com/Xiaminou/HardcoreEmpires/wiki/mute)
+  * [`gag`](https://github.com/Xiaminou/HardcoreEmpires/wiki/gag)
+  * [`silence`](https://github.com/Xiaminou/HardcoreEmpires/wiki/silence)
+  * [`unmute`](https://github.com/Xiaminou/HardcoreEmpires/wiki/unmute)
+  * [`ungag`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ungag)
+  * [`unsilence`](https://github.com/Xiaminou/HardcoreEmpires/wiki/unsilence)
