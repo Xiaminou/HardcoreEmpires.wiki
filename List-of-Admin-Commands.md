@@ -5,7 +5,9 @@ Examples:
 * `/recwalls` will not display in chat and recycle all your engineer walls.
 
 
-Admin Commands:
+
+***
+
 
 * Vanilla
   * [`alltalk`](https://github.com/Xiaminou/HardcoreEmpires/wiki/alltalk)
