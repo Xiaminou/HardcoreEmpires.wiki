@@ -7,4 +7,6 @@ Examples:
 * `/timelimit 30` will change the current infantry map's timelimit to 30 minutes.
 * `/timelimit 0` disable time limitation on the current infantry map.
 
+Cvar: `mp_timelimit`
+
 Permission Level: [Cvars (h)](https://github.com/Xiaminou/HardcoreEmpires/wiki/Cvars-(h))
