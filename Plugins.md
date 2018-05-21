@@ -11,7 +11,7 @@
 * [Chat Logger Redux](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Logger-Redux)
 * [Clientprefs](https://github.com/Xiaminou/HardcoreEmpires/wiki/Clientprefs)
 * [Draftpick](https://github.com/Xiaminou/Empires-Server-Config/wiki/Draftpick)
-* [Empires Target](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empires-Target)
+* [Empires Target](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empires-Group-Targeting)
 * [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
 * [Emputils](https://github.com/Xiaminou/HardcoreEmpires/wiki/Emputils)
 * [End of Round Alltalk](https://github.com/Xiaminou/HardcoreEmpires/wiki/End-of-Round-Alltalk)
