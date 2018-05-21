@@ -1,1 +1,1 @@
-Advertisements is a sourcemod plugin, it allows admins to have chat messages periodically displayed. It is currently used for tips.
+Advertisements is a [SourceMod](https://www.sourcemod.net/) plugin, it allows admins to have chat messages periodically displayed. It is currently used for tips.
