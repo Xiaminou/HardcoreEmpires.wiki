@@ -63,33 +63,33 @@ Admin Commands:
 ***
 
 * [NCEV](https://github.com/Xiaminou/Empires-Server-Config/wiki/No-Commander-Extend-Vote)
-  * nce
-  * ncd
+  * `nce`
+  * `ncd`
 
 ***
 
 * [Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)
-  * sre
-  * srd
+  * `sre`
+  * `srd`
 
 ***
 
 * Goto
-  * goto
-  * bring
+  * `goto`
+  * `bring`
 
 ***
 
 * Teamswitch
-  * teamswitch
-  * teamswitch_death
-  * teamswitch_spec
+  * `teamswitch`
+  * `teamswitch_death`
+  * `teamswitch_spec`
 
 ***
 
 * UMC
-  * umc_mapvote
-  * umc_reload_mapcycles
-  * umc_randcycle_picknextmapnow
-  * setnextmap
-  * map
+  * `umc_mapvote`
+  * `umc_reload_mapcycles`
+  * `umc_randcycle_picknextmapnow`
+  * `setnextmap`
+  * `map`
