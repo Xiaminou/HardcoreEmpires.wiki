@@ -7,23 +7,23 @@ Examples:
 Admin Commands:
 
 * Vanilla
-  * [alltalk](https://github.com/Xiaminou/HardcoreEmpires/wiki/alltalk)
-  * [timelimit](https://github.com/Xiaminou/HardcoreEmpires/wiki/timelimit)
-  * [spec](https://github.com/Xiaminou/HardcoreEmpires/wiki/spec)
-  * instantbuild
-  * debugvehicles
-  * refinerymultiplier
-  * researchmultiplier
-  * vehiclelimit
-  * buildinglimit
-  * turretlimit
-  * walllimit
-  * tips
+  * [`alltalk`](https://github.com/Xiaminou/HardcoreEmpires/wiki/alltalk)
+  * [`timelimit`](https://github.com/Xiaminou/HardcoreEmpires/wiki/timelimit)
+  * [`spec`](https://github.com/Xiaminou/HardcoreEmpires/wiki/spec)
+  * `instantbuild`
+  * `debugvehicles`
+  * `refinerymultiplier`
+  * `researchmultiplier`
+  * `vehiclelimit`
+  * `buildinglimit`
+  * `turretlimit`
+  * `walllimit`
+  * `tips`
 
 ***
 
 * [Ungrief](https://github.com/Xiaminou/HardcoreEmpires/wiki/Ungrief)
-  * [ungrief](https://github.com/Xiaminou/HardcoreEmpires/wiki/ungrief-(command))
+  * [`ungrief`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ungrief-(command))
 
 ***
 
