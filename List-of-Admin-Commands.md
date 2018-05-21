@@ -25,77 +25,77 @@ Vanilla
 
 ***
 
-* [Ungrief](https://github.com/Xiaminou/HardcoreEmpires/wiki/Ungrief)
-  * [`ungrief`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ungrief-(command))
+[Ungrief](https://github.com/Xiaminou/HardcoreEmpires/wiki/Ungrief)
+* [`ungrief`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ungrief-(command))
 
 ***
 
-* [Votetime](https://github.com/Xiaminou/HardcoreEmpires/wiki/Votetime)
-  * [`votetime`](https://github.com/Xiaminou/HardcoreEmpires/wiki/votetime-(command))
-  * [`pausevote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pausevote)
-  * [`resumevote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/resumevote)
-  * `forceresumevote`
-  * [`resettime`](https://github.com/Xiaminou/HardcoreEmpires/wiki/resettime)
-  * [`endvote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/endvote)  
+[Votetime](https://github.com/Xiaminou/HardcoreEmpires/wiki/Votetime)
+* [`votetime`](https://github.com/Xiaminou/HardcoreEmpires/wiki/votetime-(command))
+* [`pausevote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pausevote)
+* [`resumevote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/resumevote)
+* `forceresumevote`
+* [`resettime`](https://github.com/Xiaminou/HardcoreEmpires/wiki/resettime)
+* [`endvote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/endvote)  
 
 ***
 
-* [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
-  * [`setcaptain`](https://github.com/Xiaminou/HardcoreEmpires/wiki/setcaptain)
-  * [`removecaptain`](https://github.com/Xiaminou/HardcoreEmpires/wiki/removecaptain)
-  * [`leavecaptain`](https://github.com/Xiaminou/HardcoreEmpires/wiki/leavecaptain)
-  * [`setteam`](https://github.com/Xiaminou/HardcoreEmpires/wiki/setteam)
-  * [`reloadteams`](https://github.com/Xiaminou/HardcoreEmpires/wiki/reloadteams)
-  * [`swapteams`](https://github.com/Xiaminou/HardcoreEmpires/wiki/swapteams)
-  * [`loadteams`](https://github.com/Xiaminou/HardcoreEmpires/wiki/loadteams)
-  * [`saveteams`](https://github.com/Xiaminou/HardcoreEmpires/wiki/saveteams)
-  * [`autopick`](https://github.com/Xiaminou/HardcoreEmpires/wiki/autopick)
-  * `sm_autobalance`
-  * [`draft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/draft)
-  * [`squaddraft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/squaddraft)
-  * [`autodraft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/autodraft)
-  * [`autosquaddraft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/autosquaddraft)
-  * [`rankedmatch`](https://github.com/Xiaminou/HardcoreEmpires/wiki/rankedmatch)
-  * [`squadlimit`](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadlimit)
-  * `sm_restartdraft`
-  * [`pausedraft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pausedraft)
-  * [`resumedraft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/resumedraft)
-  * [`drafttime`](https://github.com/Xiaminou/HardcoreEmpires/wiki/drafttime)
-  * `sm_rmi`
-  * `sm_pick`
+[Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
+* [`setcaptain`](https://github.com/Xiaminou/HardcoreEmpires/wiki/setcaptain)
+* [`removecaptain`](https://github.com/Xiaminou/HardcoreEmpires/wiki/removecaptain)
+* [`leavecaptain`](https://github.com/Xiaminou/HardcoreEmpires/wiki/leavecaptain)
+* [`setteam`](https://github.com/Xiaminou/HardcoreEmpires/wiki/setteam)
+* [`reloadteams`](https://github.com/Xiaminou/HardcoreEmpires/wiki/reloadteams)
+* [`swapteams`](https://github.com/Xiaminou/HardcoreEmpires/wiki/swapteams)
+* [`loadteams`](https://github.com/Xiaminou/HardcoreEmpires/wiki/loadteams)
+* [`saveteams`](https://github.com/Xiaminou/HardcoreEmpires/wiki/saveteams)
+* [`autopick`](https://github.com/Xiaminou/HardcoreEmpires/wiki/autopick)
+* `sm_autobalance`
+* [`draft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/draft)
+* [`squaddraft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/squaddraft)
+* [`autodraft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/autodraft)
+* [`autosquaddraft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/autosquaddraft)
+* [`rankedmatch`](https://github.com/Xiaminou/HardcoreEmpires/wiki/rankedmatch)
+* [`squadlimit`](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadlimit)
+* `sm_restartdraft`
+* [`pausedraft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pausedraft)
+* [`resumedraft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/resumedraft)
+* [`drafttime`](https://github.com/Xiaminou/HardcoreEmpires/wiki/drafttime)
+* `sm_rmi`
+* `sm_pick`
 ***
 
-* [NCEV](https://github.com/Xiaminou/Empires-Server-Config/wiki/No-Commander-Extend-Vote)
-  * `nce`
-  * `ncd`
-
-***
-
-* [Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)
-  * `sre`
-  * `srd`
+[NCEV](https://github.com/Xiaminou/Empires-Server-Config/wiki/No-Commander-Extend-Vote)
+* `nce`
+* `ncd`
 
 ***
 
-* Goto
-  * `goto`
-  * `bring`
+[Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)
+* `sre`
+* `srd`
 
 ***
 
-* Teamswitch
-  * `teamswitch`
-  * `teamswitch_death`
-  * `teamswitch_spec`
+Goto
+* `goto`
+* `bring`
 
 ***
 
-* UMC
-  * `umc_mapvote`
-  * `umc_reload_mapcycles`
-  * `umc_randcycle_picknextmapnow`
-  * `setnextmap`
-  * `map`
+Teamswitch
+* `teamswitch`
+* `teamswitch_death`
+* `teamswitch_spec`
+
+***
+
+UMC
+* `umc_mapvote`
+* `umc_reload_mapcycles`
+* `umc_randcycle_picknextmapnow`
+* `setnextmap`
+* `map`
 
 ***
 
