@@ -9,19 +9,19 @@ Examples:
 ***
 
 
-* Vanilla
-  * [`alltalk`](https://github.com/Xiaminou/HardcoreEmpires/wiki/alltalk)
-  * [`timelimit`](https://github.com/Xiaminou/HardcoreEmpires/wiki/timelimit)
-  * [`spec`](https://github.com/Xiaminou/HardcoreEmpires/wiki/spec)
-  * `instantbuild`
-  * `debugvehicles`
-  * `refinerymultiplier`
-  * `researchmultiplier`
-  * `vehiclelimit`
-  * `buildinglimit`
-  * `turretlimit`
-  * `walllimit`
-  * `tips`
+Vanilla
+* [`alltalk`](https://github.com/Xiaminou/HardcoreEmpires/wiki/alltalk)
+* [`timelimit`](https://github.com/Xiaminou/HardcoreEmpires/wiki/timelimit)
+* [`spec`](https://github.com/Xiaminou/HardcoreEmpires/wiki/spec)
+* `instantbuild`
+* `debugvehicles`
+* `refinerymultiplier`
+* `researchmultiplier`
+* `vehiclelimit`
+* `buildinglimit`
+* `turretlimit`
+* `walllimit`
+* `tips`
 
 ***
 
