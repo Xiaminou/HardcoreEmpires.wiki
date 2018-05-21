@@ -1,1 +1,1 @@
-Antiflood is a sourcemod plugins, it allows admins to control the minimum amount of time between chat messages. It is used to prevent spamming the chat.
+**Antiflood** is a [SourceMod](https://www.sourcemod.net/) plugins, it allows admins to control the minimum amount of time between chat messages. It is used to prevent spamming the chat.
