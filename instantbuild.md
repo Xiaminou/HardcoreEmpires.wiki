@@ -8,4 +8,4 @@ Example: `/instantbuild 1` will enable instant build.
 
 Cvar: `emp_sv_debug_instant_build`
 
-Permission Level: Custom2 (p)
+Permission Level: [Cvars (h)](https://github.com/Xiaminou/HardcoreEmpires/wiki/Cvars-(h))
