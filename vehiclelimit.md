@@ -5,6 +5,6 @@ Syntax: `/vehiclelimit "number"`
 
 Example: `/vehiclelimit 32` will change the vehicle limit to 32.
 
-Cvar: `emp_sv_research_multiplier`  
+Cvar: `emp_sv_max_vehicles`  
 Default: `99`  
 Permission Level: [Cvars (h)](https://github.com/Xiaminou/HardcoreEmpires/wiki/Cvars-(h))
