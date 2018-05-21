@@ -4,7 +4,7 @@ All scripts changes can be found [on this github](https://github.com/Xiaminou/Ha
 
 ***
 
-[buildings.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/buildings.txt)
+**[buildings.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/buildings.txt)**
 * `ImpMLTurret_lvl1`
   * `"turret missile speed"` from `2500` to `2300`.
 * `ImpMLTurret_lvl2`
