@@ -1,4 +1,4 @@
-**Go To** is a [SourceMod](https://www.sourcemod.net/) plugin, it provides admins with commands to teleport players to them or to teleport to players.
+**[Player Teleport](https://forums.alliedmods.net/showthread.php?p=1042766)** is a [SourceMod](https://www.sourcemod.net/) plugin, it provides admins with commands to teleport players to them or to teleport to players.
 
 ***
 
