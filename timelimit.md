@@ -1,4 +1,4 @@
-`!timelimit` or `/timelimit` is a [chat command](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands)added by [Triggers](https://github.com/Xiaminou/HardcoreEmpires/wiki/Triggers), it allows admins to change the time limit for infantry maps.
+`!timelimit` or `/timelimit` is a [chat command](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands) added by [Triggers](https://github.com/Xiaminou/HardcoreEmpires/wiki/Triggers), it allows admins to change the time limit for infantry maps.
 
 Syntax: `/timelimit "time"`  
 * `"time"` is any number in minutes.
