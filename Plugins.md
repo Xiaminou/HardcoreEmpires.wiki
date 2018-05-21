@@ -1,4 +1,4 @@
-* [Admin Flatfile](https://github.com/Xiaminou/HardcoreEmpires/wiki/Admin-Flatfile)
+* [Admin Flatfile](https://github.com/Xiaminou/HardcoreEmpires/wiki/Admin-Flatfile) (disabled)
 * [Admin List](https://github.com/Xiaminou/HardcoreEmpires/wiki/Admin-List)
 * [Admin Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Admin-Menu)
 * [Advertisements](https://github.com/Xiaminou/HardcoreEmpires/wiki/Advertisements)
