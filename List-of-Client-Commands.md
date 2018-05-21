@@ -1,9 +1,9 @@
 * Vanilla
-  * [unstuck](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck)
-  * [recwalls](https://github.com/Xiaminou/HardcoreEmpires/wiki/recwalls)
-  * [fixsound](https://github.com/Xiaminou/HardcoreEmpires/wiki/fixsound)
-  * [kill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
-  * [forcekill](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
+  * [`unstuck`](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck)
+  * [`recwalls`](https://github.com/Xiaminou/HardcoreEmpires/wiki/recwalls)
+  * [`fixsound`](https://github.com/Xiaminou/HardcoreEmpires/wiki/fixsound)
+  * [`kill`](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
+  * [`forcekill`](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
 ***
 * [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
   * [empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/empstats-(command))
