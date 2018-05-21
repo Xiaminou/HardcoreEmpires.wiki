@@ -18,4 +18,17 @@ All scripts changes can be found [on this github](https://github.com/Xiaminou/Ha
     * `"turret missile speed"` from `2500` to `2300`.
   * `NFMLTurret_lvl3`
     * `"turret missile speed"` from `2500` to `2300`.
+* January 11th 2018
+  * `ImpMLTurret_lvl1`
+    * `"turret missile speed"` from `1100` to `2500`.
+  * `ImpMLTurret_lvl2`
+    * `"turret missile speed"` from `1100` to `2500`.
+  * `ImpMLTurret_lvl3`
+    * `"turret missile speed"` from `1100` to `2500`.
+  * `NFMLTurret`
+    * `"turret missile speed"` from `1100` to `2500`.
+  * `NFMLTurret_lvl2`
+    * `"turret missile speed"` from `1100` to `2500`.
+  * `NFMLTurret_lvl3`
+    * `"turret missile speed"` from `1100` to `2500`.
 
