@@ -100,7 +100,7 @@ UMC
 ***
 
 [Saysounds](https://github.com/Xiaminou/HardcoreEmpires/wiki/Saysounds)
-* [Chat Commands:](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands)
+* [Chat commands:](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands)
   * [`all_sounds`](https://github.com/Xiaminou/HardcoreEmpires/wiki/all_sounds)
   * [`sound_ban`](https://github.com/Xiaminou/HardcoreEmpires/wiki/sound_ban)
   * [`sound_unban`](https://github.com/Xiaminou/HardcoreEmpires/wiki/sound_unban)
