@@ -1,1 +1,1 @@
-Admin Menu is a sourcemod, it adds a menu for the admins.
+Admin Menu is a [SourceMod](https://www.sourcemod.net/), it adds a menu for the admins.
