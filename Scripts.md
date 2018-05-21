@@ -32,3 +32,38 @@ All scripts changes can be found [on this github](https://github.com/Xiaminou/Ha
   * `NFMLTurret_lvl3`
     * `"turret missile speed"` from `1100` to `2500`.
 
+***
+**[rankpoints.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/rankpoints.txt)**
+* April 29th 2017
+  * `heal`
+    * `"wages"` from `0` to `5`.
+  * `repair`
+    * `"wages"` from `0` to `5`.
+  * `recycle`
+    * `"wages"` from `0` to `5`.
+  * `enemykilled`
+    * `"wages"` from `0` to `5`.
+  * `buildingdestroyed`
+    * `"wages"` from `0` to `5`.
+  * `sabotage`
+    * `"wages"` from `0` to `5`.
+  * `defuse`
+    * `"wages"` from `0` to `5`.
+  * `criticalassist`
+    * `"wages"` from `0` to `1`.
+  * `simpleassist`
+    * `"wages"` from `0` to `1`.
+  * `tankdestroyed`
+    * `"wages"` from `0` to `5`.
+  * `infantrydestroyedtank`
+    * `"wages"` from `0` to `5`.
+  * `squadleaderbonus`
+    * `"wages"` from `0` to `2`.
+  * `squadbonus`
+    * `"wages"` from `0` to `2`.
+  * `revive`
+    * `"wages"` from `0` to `5`.
+  * `emp_increase_rank`
+    * `"wages"` from `0` to `5`.
+
+
