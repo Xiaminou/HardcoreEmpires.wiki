@@ -101,9 +101,9 @@ Examples:
 
 * [Saysounds](https://github.com/Xiaminou/HardcoreEmpires/wiki/Saysounds)
   * [Chat Commands:](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands)
-    * [`all_sounds`](https://github.com/Xiaminou/HardcoreEmpires/wiki/all_sounds) Displays a menu of ALL sounds to play.
-    * [`sound_ban`](https://github.com/Xiaminou/HardcoreEmpires/wiki/sound_ban) Bans a player from using sounds.
-    * [`sound_unban`](https://github.com/Xiaminou/HardcoreEmpires/wiki/sound_unban) Unbans a player from using sound.
-    * [`sound_reset`](https://github.com/Xiaminou/HardcoreEmpires/wiki/sound_reset) Resets sound quota.
-    * [`admin_sounds`](https://github.com/Xiaminou/HardcoreEmpires/wiki/admin_sounds) Displays a menu of Admin sounds to play.
-    * [`karaoke`](https://github.com/Xiaminou/HardcoreEmpires/wiki/karaoke) Displays a menu of Karaoke songs to play.
+    * [`all_sounds`](https://github.com/Xiaminou/HardcoreEmpires/wiki/all_sounds)
+    * [`sound_ban`](https://github.com/Xiaminou/HardcoreEmpires/wiki/sound_ban)
+    * [`sound_unban`](https://github.com/Xiaminou/HardcoreEmpires/wiki/sound_unban)
+    * [`sound_reset`](https://github.com/Xiaminou/HardcoreEmpires/wiki/sound_reset)
+    * [`admin_sounds`](https://github.com/Xiaminou/HardcoreEmpires/wiki/admin_sounds)
+    * [`karaoke`](https://github.com/Xiaminou/HardcoreEmpires/wiki/karaoke)
