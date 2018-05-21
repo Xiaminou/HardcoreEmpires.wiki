@@ -86,3 +86,11 @@ Examples:
   * `!help` [This Wiki's Help Page](https://github.com/Xiaminou/HardcoreEmpires/wiki/hel)
   * `!tutorial` [Destroyer's Video Tutorial](https://www.youtube.com/playlist?list=PLmWyPcs9Lxap31kU04JwkVEB3dBWp38jQ)
   * `!guide` [Empires Guide](https://www.empiresmod.com/docs/index.htm)
+
+***
+
+* [Saysounds](https://github.com/Xiaminou/HardcoreEmpires/wiki/Saysounds)
+  * Client Chat Commands:
+     * [`sounds`](https://github.com/Xiaminou/HardcoreEmpires/wiki/sounds) Displays a settings menu.
+     * [`soundlist`](https://github.com/Xiaminou/HardcoreEmpires/wiki/soundlist) Displays a menu of sounds to play.
+     * [`stop`](https://github.com/Xiaminou/HardcoreEmpires/wiki/stop) Stops the currently played sound.
