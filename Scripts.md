@@ -98,7 +98,7 @@ All scripts changes can be found [on this github](https://github.com/Xiaminou/Ha
     * `"cost"` from `0` to `720`.
   * `"Deflective Armor"`
     * `"cost"` from `0` to `360`.
-  *...
+  * ...
 
 
 
