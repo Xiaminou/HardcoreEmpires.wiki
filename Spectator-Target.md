@@ -1,1 +1,1 @@
-[Spectator Target](https://forums.alliedmods.net/showthread.php?p=1682853) is a sourcemod plugin, it provides additional targeting options for admins to target spectators and unassigned.
+[Spectator Group Targeting](https://forums.alliedmods.net/showthread.php?p=1682853) is a sourcemod plugin, it provides additional targeting options for admins to target spectators and unassigned.
