@@ -1,4 +1,4 @@
-Webshortcuts is a sourcemod plugin that adds [chat commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands) to direct players to websites.
+**[Webshortcuts](https://forums.alliedmods.net/showthread.php?p=1607261)** is a [SourceMod](https://www.sourcemod.net/) plugin that adds [chat commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands) to direct players to websites.
 
 ***
 
