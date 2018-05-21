@@ -9,8 +9,8 @@ Examples:
 Some sourcemod commands such as `kick` or `slay` allow you to target groups of players.
 
 Syntax: `/"command" @"target"`  
-*`"command"` is any command that supports targets.
-*`"target"` is the target group of player you want to execute the command on.
+* `"command"` is any command that supports targets.
+* `"target"` is the target group of player you want to execute the command on.
   * `all`
   * `bots`
   * `alive`
