@@ -9,7 +9,7 @@ Admins Chat Commands:
 * `karaoke` Displays a menu of Karaoke songs to play.
 
 Client Chat Commands:
-* `sounds` Displays a settings manu.
+* `sounds` Displays a settings menu.
 * `soundlist` Displays a menu of sounds to play.
 * `stop` Stops the currently played sound.
 
