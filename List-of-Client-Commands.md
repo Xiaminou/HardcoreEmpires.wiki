@@ -86,7 +86,7 @@ Vanilla
 ***
 
 [Saysounds](https://github.com/Xiaminou/HardcoreEmpires/wiki/Saysounds)
-* [Chat Commands:](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands)
+* [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
    * [`sounds`](https://github.com/Xiaminou/HardcoreEmpires/wiki/sounds) Displays a settings menu.
    * [`soundlist`](https://github.com/Xiaminou/HardcoreEmpires/wiki/soundlist) Displays a menu of sounds to play.
    * [`stop`](https://github.com/Xiaminou/HardcoreEmpires/wiki/stop) Stops the currently played sound.
