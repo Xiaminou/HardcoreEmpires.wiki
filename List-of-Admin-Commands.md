@@ -108,7 +108,7 @@ To learn more about sourcemod's default admin commands you should visit sourcemo
 
 ***
 
-**[Go To](https://github.com/Xiaminou/HardcoreEmpires/wiki/Go-To)**
+**[Player Teleport](https://github.com/Xiaminou/HardcoreEmpires/wiki/Player-Teleport)**
 * [`bring`](https://github.com/Xiaminou/HardcoreEmpires/wiki/bring)
 * [`goto`](https://github.com/Xiaminou/HardcoreEmpires/wiki/goto)
 
