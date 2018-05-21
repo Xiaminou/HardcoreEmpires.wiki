@@ -2,11 +2,11 @@ Surrender is a plugin by Neoony, it allows players to trigger a vote to surrende
 
 ***
 
-Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
+**Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
 
 * [`surrender`](https://github.com/Xiaminou/HardcoreEmpires/wiki/Surrender-(command))
 
-Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
+**Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
 
 * `sre`
 * `srd`
