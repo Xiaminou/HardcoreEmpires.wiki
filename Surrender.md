@@ -8,3 +8,5 @@ Client [Chat commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Com
 
 Admin [Chat commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
 
+* `sre`
+* `srd`
