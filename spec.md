@@ -3,7 +3,7 @@
 Syntax: `/spec "binary"`  
 * `"binary"` is 1 or 0.
 
-Example: `/spec 1`
+Example: `/spec 1` will unlock spectators.
 
 Cvar: `emp_allowspectators`
 
