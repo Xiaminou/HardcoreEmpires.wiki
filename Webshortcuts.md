@@ -3,7 +3,7 @@
 ***
 
 
-Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
+**Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
 
 * [`rtfm`](https://www.empiresmod.com/docs/quickstart/quick_start.html)
 * [`empires`](https://www.empiresmod.com/)
