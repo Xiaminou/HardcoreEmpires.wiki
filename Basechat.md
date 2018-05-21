@@ -1,8 +1,8 @@
-Basechat is a sourcemod plugin, it gives admins additional message commands.
+**Basechat** is a [SourceMod](https://www.sourcemod.net/) plugin, it gives admins additional message commands.
 
 ***
 
-Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
+**Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
 * [`say`](https://github.com/Xiaminou/HardcoreEmpires/wiki/say)
 * [`csay`](https://github.com/Xiaminou/HardcoreEmpires/wiki/csay)
 * [`tsay`](https://github.com/Xiaminou/HardcoreEmpires/wiki/tsay)
