@@ -1,6 +1,6 @@
 `!spec` or `/spec` is a chat command added by [Triggers](https://github.com/Xiaminou/HardcoreEmpires/wiki/Triggers), it allows admins to turn spectators on/off.
 
-Syntax: `/spec "binary"`
+Syntax: `/spec "binary"`  
 * `"binary"` is 1 or 0.
 
 Example: `/spec 1`
