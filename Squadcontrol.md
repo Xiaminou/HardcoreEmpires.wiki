@@ -1,4 +1,4 @@
-**[Squadcontrol](https://git.empiresmod.com/sourcemod/SquadControl)** is a [Sourcemod](https://www.sourcemod.net/) plugin by **Mikleo**, it adds various utilities for Empires.
+**[Squadcontrol](https://git.empiresmod.com/sourcemod/SquadControl)** is a [SourceMod](https://www.sourcemod.net/) plugin by **Mikleo**, it adds various utilities for Empires.
 
 ***
 
