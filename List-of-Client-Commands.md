@@ -1,3 +1,13 @@
+Chat commands can be executed by putting either `!` or `/` in front of the command. `!` will display the command in the chat while `/` will not.
+
+Examples:
+* `!recwalls` will display !recwalls in chat and recycle all your engineer walls.
+* `/recwalls` will not display in chat and recycle all your engineer walls.
+
+
+***
+
+
 * Vanilla
   * [`unstuck`](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck)
   * [`recwalls`](https://github.com/Xiaminou/HardcoreEmpires/wiki/recwalls)
