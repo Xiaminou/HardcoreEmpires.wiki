@@ -1,9 +1,9 @@
 Votetime is a Sourcemod plugin by Mikleo, it adds commands to control the commander vote timer.
 
 Chat Commands:
-* [votetime](https://github.com/Xiaminou/HardcoreEmpires/wiki/votetime-(command))
-* [pausevote](https://github.com/Xiaminou/HardcoreEmpires/wiki/pausevote)
-* [resumevote](https://github.com/Xiaminou/HardcoreEmpires/wiki/resumevote)
-* forceresumevote
-* [resettime](https://github.com/Xiaminou/HardcoreEmpires/wiki/resettime)
-* [endvote](https://github.com/Xiaminou/HardcoreEmpires/wiki/endvote)
+* [`votetime`](https://github.com/Xiaminou/HardcoreEmpires/wiki/votetime-(command))
+* [`pausevote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pausevote)
+* [`resumevote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/resumevote)
+* `forceresumevote`
+* [`resettime`](https://github.com/Xiaminou/HardcoreEmpires/wiki/resettime)
+* [`endvote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/endvote)
