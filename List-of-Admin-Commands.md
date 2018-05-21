@@ -108,9 +108,9 @@ To learn more about sourcemod's default admin commands you should visit sourcemo
 
 ***
 
-**Goto**
-* `goto`
-* `bring`
+**[Go To](https://github.com/Xiaminou/HardcoreEmpires/wiki/Go-To)**
+* [`bring`](https://github.com/Xiaminou/HardcoreEmpires/wiki/bring)
+* [`goto`](https://github.com/Xiaminou/HardcoreEmpires/wiki/goto)
 
 ***
 
