@@ -3,7 +3,7 @@
 Syntax: `/instantbuild "binary"`
 * `"binary"` is 1 or 0.
 
-Example: `/instantbuild 1`
+Example: `/instantbuild 1` will enable instant build.
 
 
 Cvar: `emp_sv_debug_instant_build`
