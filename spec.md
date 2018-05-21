@@ -4,6 +4,6 @@ Syntax: `/spec "O/1"`
 
 Example: `/spec 1`
 
-Permission Level: Custom2 (p)
-
 Cvar: `emp_allowspectators`
+
+Permission Level: Custom2 (p)
