@@ -1,4 +1,4 @@
-**[Draftpick](https://git.empiresmod.com/sourcemod/DraftPick)** is a [Sourcemod](https://www.sourcemod.net/) plugin by **Mikleo**, it adds commands to help run organized events called [Drafts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Drafts).
+**[Draftpick](https://git.empiresmod.com/sourcemod/DraftPick)** is a [SourceMod](https://www.sourcemod.net/) plugin by **Mikleo**, it adds commands to help run organized events called [Drafts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Drafts).
 
 ***
 
