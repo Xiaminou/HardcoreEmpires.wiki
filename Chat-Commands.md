@@ -4,6 +4,10 @@ Examples:
 * `!recwalls` will display !recwalls in chat and recycle all your engineer walls.
 * `/recwalls` will not display in chat and recycle all your engineer walls.
 
+
+***
+
+
 You can find all the chat commands here:
 * [List of Admin Commands](https://github.com/Xiaminou/Empires-Server-Config/wiki/List-of-Admin-Commands)
 * [List of Client Commands](https://github.com/Xiaminou/Empires-Server-Config/wiki/List-of-Client-Commands)
