@@ -3,11 +3,10 @@
 Examples:
 * `!recwalls` will display `!recwalls` in chat and recycle all your engineer walls.
 * `/recwalls` will not display in chat and recycle all your engineer walls.
-
-
+***
+To learn more about admin commands you should visit sourcemod's wiki [Admin Commands](https://wiki.alliedmods.net/Admin_Commands_(SourceMod)) page.
 
 ***
-
 
 Vanilla
 * [`alltalk`](https://github.com/Xiaminou/HardcoreEmpires/wiki/alltalk)
