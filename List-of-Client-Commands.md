@@ -94,5 +94,5 @@ Vanilla
 
 ***
 [Admin List](https://github.com/Xiaminou/HardcoreEmpires/wiki/Admin-List)
-*  Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
-  * admins
+* Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
+  * `admins`
