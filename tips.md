@@ -5,6 +5,6 @@ Syntax: `/tips "binary"`
 
 Example: `/tips 1` will turn tips on.
 
-Cvar: `sm_advertisements_enabled`
-Default: `0`
+Cvar: `sm_advertisements_enabled`  
+Default: `0`  
 Permission Level: [Cvars (h)](https://github.com/Xiaminou/HardcoreEmpires/wiki/Cvars-(h))
