@@ -50,22 +50,18 @@ Examples:
     * [`speclisten`](https://github.com/Xiaminou/HardcoreEmpires/wiki/speclisten)
     * [`pl`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pl)
     * [`restrict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/restrict)
-
   * Chat Tweaks:  
     * [Private Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Private-Commander-Chat)
     * [Public Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Public-Commander-Chat)
     * [Squad Chat](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squad-Chat)
-
   * Voice Chat Tweaks:   
     * [Squad Voice](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squad-Voice)
     * [Commander Voice](https://github.com/Xiaminou/HardcoreEmpires/wiki/Commander-Voice)
     * [All Voice](https://github.com/Xiaminou/HardcoreEmpires/wiki/All-Voice)
-
   * Binds:   
     * [Request Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Request-Menu)
     * [Squad Leader Vote Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squad-Leader-Vote-Menu)
     * [Main Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Main-Menu)
-
   * Other:
     * [Commander Orders](https://github.com/Xiaminou/HardcoreEmpires/wiki/Commander-Orders)
 
