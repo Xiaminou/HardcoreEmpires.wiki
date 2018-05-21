@@ -3,7 +3,7 @@
 Syntax: `/alltalk "binary"`
 * `"binary"` is 1 or 0.
 
-Example: `/alltalk 1`
+Example: `/alltalk 1` will enable alltalk.
 
 
 Cvar: `sv_alltalk`
