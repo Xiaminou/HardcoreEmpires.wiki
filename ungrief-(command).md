@@ -3,6 +3,8 @@
 Syntax: `/ungrief "team"`
 * `"team"` is either NF or BE.
 
-Example: `/ungrief NF` will teleport the Northern Faction Command Vehicle to where you're looking.
+Examples: 
+* `/ungrief NF` will teleport the Northern Faction Command Vehicle to where you're looking.
+* `/ungrief BE` will teleport the Brenodi Empire Command Vehicle to where you're looking.
 
 Permission Level: [Custom1 (o)](https://github.com/Xiaminou/HardcoreEmpires/wiki/Custom1-(o))
