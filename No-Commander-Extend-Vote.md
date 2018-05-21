@@ -2,6 +2,8 @@ No Commander Extend Vote or NCEV for short is a Sourcemod plugin by Neoony, it a
 NCEV is also responsible for disabling spectators during the commander vote and re-enabling it later during the game.  
 And finally it also manages alltalk during the commander vote, alltalk is ON until both teams have a commander.  
 
+***
+
 
 Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
 * `nce`
