@@ -40,7 +40,7 @@ To learn more about sourcemod's default admin commands you should visit sourcemo
 
 ***
 
-Vanilla
+**Vanilla**
 * [`alltalk`](https://github.com/Xiaminou/HardcoreEmpires/wiki/alltalk)
 * [`timelimit`](https://github.com/Xiaminou/HardcoreEmpires/wiki/timelimit)
 * [`spec`](https://github.com/Xiaminou/HardcoreEmpires/wiki/spec)
@@ -56,12 +56,12 @@ Vanilla
 
 ***
 
-[Ungrief](https://github.com/Xiaminou/HardcoreEmpires/wiki/Ungrief)
+**[Ungrief](https://github.com/Xiaminou/HardcoreEmpires/wiki/Ungrief)**
 * [`ungrief`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ungrief-(command))
 
 ***
 
-[Votetime](https://github.com/Xiaminou/HardcoreEmpires/wiki/Votetime)
+**[Votetime](https://github.com/Xiaminou/HardcoreEmpires/wiki/Votetime)**
 * [`votetime`](https://github.com/Xiaminou/HardcoreEmpires/wiki/votetime-(command))
 * [`pausevote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pausevote)
 * [`resumevote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/resumevote)
@@ -71,7 +71,7 @@ Vanilla
 
 ***
 
-[Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
+**[Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)**
 * [`setcaptain`](https://github.com/Xiaminou/HardcoreEmpires/wiki/setcaptain)
 * [`removecaptain`](https://github.com/Xiaminou/HardcoreEmpires/wiki/removecaptain)
 * [`leavecaptain`](https://github.com/Xiaminou/HardcoreEmpires/wiki/leavecaptain)
@@ -96,32 +96,32 @@ Vanilla
 * `sm_pick`
 ***
 
-[NCEV](https://github.com/Xiaminou/Empires-Server-Config/wiki/No-Commander-Extend-Vote)
+**[NCEV](https://github.com/Xiaminou/Empires-Server-Config/wiki/No-Commander-Extend-Vote)**
 * `nce`
 * `ncd`
 
 ***
 
-[Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)
+**[Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)**
 * `sre`
 * `srd`
 
 ***
 
-Goto
+**Goto**
 * `goto`
 * `bring`
 
 ***
 
-Teamswitch
+**Teamswitch**
 * `teamswitch`
 * `teamswitch_death`
 * `teamswitch_spec`
 
 ***
 
-UMC
+**UMC**
 * `umc_mapvote`
 * `umc_reload_mapcycles`
 * `umc_randcycle_picknextmapnow`
@@ -130,7 +130,7 @@ UMC
 
 ***
 
-[Saysounds](https://github.com/Xiaminou/HardcoreEmpires/wiki/Saysounds)
+**[Saysounds](https://github.com/Xiaminou/HardcoreEmpires/wiki/Saysounds)**
 * [Chat Commands:](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands)
   * [`all_sounds`](https://github.com/Xiaminou/HardcoreEmpires/wiki/all_sounds)
   * [`sound_ban`](https://github.com/Xiaminou/HardcoreEmpires/wiki/sound_ban)
@@ -140,7 +140,7 @@ UMC
   * [`karaoke`](https://github.com/Xiaminou/HardcoreEmpires/wiki/karaoke)
 
 ***
-[Basechat](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basechat)
+**[Basechat](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basechat)**
 * [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
   * [`say`](https://github.com/Xiaminou/HardcoreEmpires/wiki/say)
   * [`csay`](https://github.com/Xiaminou/HardcoreEmpires/wiki/csay)
@@ -150,7 +150,7 @@ UMC
   * [`msay`](https://github.com/Xiaminou/HardcoreEmpires/wiki/msay)
 
 ***
-[Basecomm](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basecomm)
+**[Basecomm](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basecomm)**
 * [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
   * [`mute`](https://github.com/Xiaminou/HardcoreEmpires/wiki/mute)
   * [`gag`](https://github.com/Xiaminou/HardcoreEmpires/wiki/gag)
