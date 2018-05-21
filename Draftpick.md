@@ -1,10 +1,9 @@
-Draftpick is a Sourcemod plugin by Mikleo, it adds commands to help run organized events called [Drafts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Drafts).
+**[Draftpick](https://git.empiresmod.com/sourcemod/DraftPick)** is a [Sourcemod](https://www.sourcemod.net/) plugin by **Mikleo**, it adds commands to help run organized events called [Drafts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Drafts).
 
 ***
 
 
-Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
-
+**Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
 * [`setcaptain`](https://github.com/Xiaminou/HardcoreEmpires/wiki/setcaptain)
 * [`removecaptain`](https://github.com/Xiaminou/HardcoreEmpires/wiki/removecaptain)
 * [`leavecaptain`](https://github.com/Xiaminou/HardcoreEmpires/wiki/leavecaptain)
@@ -26,6 +25,6 @@ Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Comm
 * [`resumedraft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/resumedraft)
 * [`drafttime`](https://github.com/Xiaminou/HardcoreEmpires/wiki/drafttime)
 
-Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
+**Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
 * `sm_rmi`
 * `sm_pick`
