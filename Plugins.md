@@ -28,7 +28,7 @@
 * [fexec](https://github.com/Xiaminou/HardcoreEmpires/wiki/fexec)
 * [Go To](https://github.com/Xiaminou/HardcoreEmpires/wiki/Go-To)
 * [Parachute](https://github.com/Xiaminou/HardcoreEmpires/wiki/Parachute)
-* [Sounds](https://github.com/Xiaminou/HardcoreEmpires/wiki/Sounds)
+* [Sounds](https://github.com/Xiaminou/HardcoreEmpires/wiki/Sounds) (disabled)
 * [Spectator Group Targeting](https://github.com/Xiaminou/HardcoreEmpires/wiki/Spectator-Group-Targeting)
 * [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol)
 * [Superlogs Generic](https://github.com/Xiaminou/HardcoreEmpires/wiki/Superlogs-Generic)
