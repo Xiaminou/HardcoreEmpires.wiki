@@ -4,5 +4,5 @@ And finally it also manages alltalk during the commander vote, alltalk is ON unt
 
 
 Commands
-* nce
-* ncd
+* `nce`
+* `ncd`
