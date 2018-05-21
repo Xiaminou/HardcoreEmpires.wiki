@@ -1,4 +1,4 @@
-`!spec` or `/spec` is a chat command added by Triggers, it allows admins to turn spectators on/off.
+`!spec` or `/spec` is a chat command added by [Triggers](https://github.com/Xiaminou/HardcoreEmpires/wiki/Triggers), it allows admins to turn spectators on/off.
 
 Syntax: `/spec "O/1"`
 
