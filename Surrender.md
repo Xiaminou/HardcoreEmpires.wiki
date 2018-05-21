@@ -1,4 +1,4 @@
-**[Surrender](https://git.empiresmod.com/sourcemod/Surrender)** is a plugin by **Neoony**, it allows players to trigger a vote to surrender which if successful destroys their Command Vehicle.
+**[Surrender](https://git.empiresmod.com/sourcemod/Surrender)** is a [SourceMod](https://www.sourcemod.net/) plugin by **Neoony**, it allows players to trigger a vote to surrender which if successful destroys their Command Vehicle.
 
 ***
 
