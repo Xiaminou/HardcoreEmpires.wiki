@@ -1,4 +1,4 @@
-Empstats is a Sourcemod plugin by Mikleo, it tracks various statistics.
+[EmpStats](https://git.empiresmod.com/sourcemod/EmpStats) is a [SourceMod](https://www.sourcemod.net/) plugin by **Mikleo**, it tracks various statistics.
 
 **It records the following informations:**
 * SteamID
