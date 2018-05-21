@@ -1,7 +1,6 @@
 Auto Draft is one of five types of [drafts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Drafts), in an Auto Draft players are automatically assigned to teams. There is only one phase in this draft.
 
-**Pick Wait:**  
-_Players can join squads during this phase to be picked together with their friends._  
+**Pick Wait:**   
 A short wait before the pick phase, players are warned that they must join in to be eligible to be picked.  
 
 **Pick:**  
