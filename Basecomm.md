@@ -1,8 +1,8 @@
-Basecomm is a sourcemod plugin, it allows admins to control the players means of communication.
+**Basecomm** is a [SourceMod](https://www.sourcemod.net/) plugin, it allows admins to control the players means of communication.
 
 ***
 
-Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
+**Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
 * [`mute`](https://github.com/Xiaminou/HardcoreEmpires/wiki/mute)
 * [`gag`](https://github.com/Xiaminou/HardcoreEmpires/wiki/gag)
 * [`silence`](https://github.com/Xiaminou/HardcoreEmpires/wiki/silence)
