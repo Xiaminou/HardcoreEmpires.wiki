@@ -18,6 +18,9 @@ Empstats is a Sourcemod plugin by Mikleo, it tracks various statistics.
 * Ranked Rating
 * Ranked Commander Rating
 
+***
+
+
 **Chat Commands:**
 * [`empstats`](https://github.com/Xiaminou/HardcoreEmpires/wiki/empstats-(command))
 * [`commstats`](https://github.com/Xiaminou/HardcoreEmpires/wiki/commstats)
