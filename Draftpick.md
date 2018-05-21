@@ -1,6 +1,6 @@
 Draftpick is a Sourcemod plugin by Mikleo, it adds commands to help run organized events called [Drafts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Drafts).
 
-[Chat commands:](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands)
+Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
 
 * [`setcaptain`](https://github.com/Xiaminou/HardcoreEmpires/wiki/setcaptain)
 * [`removecaptain`](https://github.com/Xiaminou/HardcoreEmpires/wiki/removecaptain)
@@ -22,5 +22,7 @@ Draftpick is a Sourcemod plugin by Mikleo, it adds commands to help run organize
 * [`pausedraft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pausedraft)
 * [`resumedraft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/resumedraft)
 * [`drafttime`](https://github.com/Xiaminou/HardcoreEmpires/wiki/drafttime)
+
+Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
 * `sm_rmi`
 * `sm_pick`
