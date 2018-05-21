@@ -110,7 +110,7 @@ UMC
 
 ***
 [Basechat](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basechat)
-* Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
+* [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
   * [`say`](https://github.com/Xiaminou/HardcoreEmpires/wiki/say)
   * [`csay`](https://github.com/Xiaminou/HardcoreEmpires/wiki/csay)
   * [`tsay`](https://github.com/Xiaminou/HardcoreEmpires/wiki/tsay)
