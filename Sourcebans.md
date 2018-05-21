@@ -1,4 +1,4 @@
-Sourcebans is a Sourcemod plugin by Sarabveer, it adds advanced functionalities to control bans and communication restrictions.
+[SourceBans](https://forums.alliedmods.net/showthread.php?t=263735) is a [SourceMod](https://www.sourcemod.net/) plugin by **Sarabveer**, it adds advanced functionalities to control bans and communication restrictions.
 
 You can consult Hardcore Empires bans on its [sourcebans page](http://xiaminou.ddns.net/sourcebans/index.php?p=home).   
 If you see a player misbehave and there are no admins you can report them on [sourcebans' report page](http://xiaminou.ddns.net/sourcebans/index.php?p=submit).  
@@ -6,4 +6,4 @@ If you wish to contest a ban you can use [sourcebans' appeal page](http://xiamin
 
 ***
 
-Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
+**Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
