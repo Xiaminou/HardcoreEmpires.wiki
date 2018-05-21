@@ -20,4 +20,6 @@
   * [Auto Draft](https://github.com/Xiaminou/HardcoreEmpires/wiki/Auto-Draft)
   * [Auto Squad Draft](https://github.com/Xiaminou/HardcoreEmpires/wiki/Auto-Squad-Draft)
   * [Ranked Match](https://github.com/Xiaminou/HardcoreEmpires/wiki/Ranked-Match)
+***
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
 
