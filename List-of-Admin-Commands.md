@@ -3,8 +3,37 @@
 Examples:
 * `!recwalls` will display `!recwalls` in chat and recycle all your engineer walls.
 * `/recwalls` will not display in chat and recycle all your engineer walls.
+
 ***
-To learn more about admin commands you should visit sourcemod's wiki [Admin Commands](https://wiki.alliedmods.net/Admin_Commands_(SourceMod)) page.
+
+Some sourcemod commands such as `kick` or `slay` allow you to target groups of players.
+
+Syntax: `/"command" @"target"`
+*`"command"` is any command that supports targets.
+*`"target"` is the target group of player you want to execute the command on.
+  * `all`
+  * `bots`
+  * `alive`
+  * `dead`
+  * `humans`
+  * `aim`
+  * `me`
+  * `spec`
+  * `unassigned`
+  * `notonteams`
+  * `BE`
+  * `NF`
+  * `Playing`
+  * `NFcomm`
+  * `BEcomm`
+  * `Commanders`
+
+Examples:
+* `/slay @NFcomm` will slay the Northern Faction Commander.
+* `/slap @all` will slap everyone.
+
+***
+To learn more about sourcemod's default admin commands you should visit sourcemod's wiki [Admin Commands](https://wiki.alliedmods.net/Admin_Commands_(SourceMod)) page.
 
 ***
 
