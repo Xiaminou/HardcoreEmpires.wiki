@@ -1,9 +1,9 @@
-`!alltalk` or `/alltalk` is a [chat command](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands) added by Triggers, it allows admins to turn alltalk on/off.
+`!alltalk` or `/alltalk` is a [chat command](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands) added by [Triggers](https://github.com/Xiaminou/HardcoreEmpires/wiki/Triggers), it allows admins to turn alltalk on/off.
 
-Syntax: `/alltalk O/1`
+Syntax: `/alltalk "binary"`
 
 Example: `/alltalk 1`
 
 Permission Level: Custom2 (p)
 
-Cvar: sv_alltalk
+Cvar: `sv_alltalk`
