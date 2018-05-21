@@ -26,7 +26,7 @@
 * [Sourcebans](https://github.com/Xiaminou/HardcoreEmpires/wiki/Sourcebans)
 * [Secure Entity Limit](https://github.com/Xiaminou/HardcoreEmpires/wiki/Secure-Entity-Limit)
 * [fexec](https://github.com/Xiaminou/HardcoreEmpires/wiki/fexec)
-* [Go To](https://github.com/Xiaminou/HardcoreEmpires/wiki/Go-To)
+* [Player Teleport](https://github.com/Xiaminou/HardcoreEmpires/wiki/Player-Teleport)
 * [Parachute](https://github.com/Xiaminou/HardcoreEmpires/wiki/Parachute)
 * [Sounds](https://github.com/Xiaminou/HardcoreEmpires/wiki/Sounds) (disabled)
 * [Spectator Group Targeting](https://github.com/Xiaminou/HardcoreEmpires/wiki/Spectator-Group-Targeting)
