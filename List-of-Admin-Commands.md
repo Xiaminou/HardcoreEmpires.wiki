@@ -10,7 +10,7 @@ Some sourcemod commands such as `kick` or `slay` allow you to target groups of p
 
 Syntax: `/"command" @"target"`  
 * `"command"` is any command that supports targets.
-* `"target"` is the target group of player you want to execute the command on.
+* `"target"` is the group of player you want to execute the command on.
   * `all`
   * `bots`
   * `alive`
