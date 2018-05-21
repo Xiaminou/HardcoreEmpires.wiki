@@ -11,14 +11,16 @@ Examples:
 ***
 
 
-Vanilla
+**Vanilla**
 * [`unstuck`](https://github.com/Xiaminou/Empires-Server-Config/wiki/Unstuck)
 * [`recwalls`](https://github.com/Xiaminou/HardcoreEmpires/wiki/recwalls)
 * [`fixsound`](https://github.com/Xiaminou/HardcoreEmpires/wiki/fixsound)
 * [`kill`](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
 * [`forcekill`](https://github.com/Xiaminou/HardcoreEmpires/wiki/kill)
+
 ***
-[Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
+
+**[Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)**
 * [`empstats`](https://github.com/Xiaminou/HardcoreEmpires/wiki/empstats-(command))
 * [`commstats`](https://github.com/Xiaminou/HardcoreEmpires/wiki/commstats)
 * [`emprank`](https://github.com/Xiaminou/HardcoreEmpires/wiki/emprank)
@@ -27,18 +29,24 @@ Vanilla
 * [`comminfo`](https://github.com/Xiaminou/HardcoreEmpires/wiki/comminfo)
 * [`upvotecomm`](https://github.com/Xiaminou/HardcoreEmpires/wiki/upvotecomm)
 * [`predict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/predict)
+
 ***
-[UMC](https://github.com/Xiaminou/HardcoreEmpires/wiki/UMC)
+
+**[UMC](https://github.com/Xiaminou/HardcoreEmpires/wiki/UMC)**
 * [`currentmap`](https://github.com/Xiaminou/HardcoreEmpires/wiki/currentmap)
 * [`nominate`](https://github.com/Xiaminou/HardcoreEmpires/wiki/nominate)
 * [`rockthevote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/rockthevote)
 * [`rtv`](https://github.com/Xiaminou/HardcoreEmpires/wiki/rockthevote)
 * [`revote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/revote)
+
 ***
-[Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)  
+
+**[Surrender](https://github.com/Xiaminou/Empires-Server-Config/wiki/Surrender)  **
 * [`surrender`](https://github.com/Xiaminou/HardcoreEmpires/wiki/Surrender-(command))
+
 ***
-[Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol)
+
+**[Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol)**
 * [Chat Commands:](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands) 
   * [`assign`](https://github.com/Xiaminou/HardcoreEmpires/wiki/Assign)
   * [`move`](https://github.com/Xiaminou/HardcoreEmpires/wiki/move)
@@ -69,7 +77,8 @@ Vanilla
   * [Commander Orders](https://github.com/Xiaminou/HardcoreEmpires/wiki/Commander-Orders)
 
 ***
-[Webshortcuts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Webshortcuts)
+
+**[Webshortcuts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Webshortcuts)**
 * [`rtfm`](https://www.empiresmod.com/docs/quickstart/quick_start.html)
 * [`empires`](https://www.empiresmod.com/)
 * [`empireswiki`](https://wiki.empiresmod.com/Main_Page)
@@ -88,14 +97,14 @@ Vanilla
 
 ***
 
-[Saysounds](https://github.com/Xiaminou/HardcoreEmpires/wiki/Saysounds)
+**[Saysounds](https://github.com/Xiaminou/HardcoreEmpires/wiki/Saysounds)**
 * [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
    * [`sounds`](https://github.com/Xiaminou/HardcoreEmpires/wiki/sounds)
    * [`soundlist`](https://github.com/Xiaminou/HardcoreEmpires/wiki/soundlist)
    * [`stop`](https://github.com/Xiaminou/HardcoreEmpires/wiki/stop)
 
-
 ***
-[Admin List](https://github.com/Xiaminou/HardcoreEmpires/wiki/Admin-List)
+
+**[Admin List](https://github.com/Xiaminou/HardcoreEmpires/wiki/Admin-List)**
 * Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):
   * [`admins`](https://github.com/Xiaminou/HardcoreEmpires/wiki/admins)
