@@ -1,4 +1,4 @@
-You will find that a lot of maps have been modified for Hardcore Empires. These changes are not reflected by the minimaps so if you're a regular Commander I suggest checking the spreadsheet below to make sure you've got the right informations.
+You will find that a lot of maps have been modified for Hardcore Empires. These changes are not reflected by the minimaps so if you're a regular Commander I suggest checking the spreadsheet below to make sure you've got the right information.
 
 Notes:
 * `"min_players"` and `"max_players"` are set individually for each map, see UMC for more information.
