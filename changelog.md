@@ -1,6 +1,6 @@
+Changelog for Hardcore Empires' server.
 
 ***
-
 
 **May 17th 2018:**
 * emp_forest
