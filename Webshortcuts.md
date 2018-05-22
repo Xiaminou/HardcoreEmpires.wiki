@@ -20,3 +20,4 @@
 * [`help`](https://github.com/Xiaminou/HardcoreEmpires/wiki/hel)
 * [`tutorial`](https://www.youtube.com/playlist?list=PLmWyPcs9Lxap31kU04JwkVEB3dBWp38jQ)
 * [`guide`](https://www.empiresmod.com/docs/index.htm)
+* [`changelog`](https://github.com/Xiaminou/HardcoreEmpires/wiki/changelog)
