@@ -24,13 +24,13 @@ Changelog for Hardcore Empires' server.
 
 **May 20th 2018:**
 * [Squadcontrol](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squadcontrol)
-  * [Fixed Squad Leader voting](https://git.empiresmod.com/sourcemod/SquadControl/commit/ef1d134b8c7e0b0e8e16435765efa41c34ab18f5) (**Mikleo**).
+  * [Fixed Squad Leader voting](https://git.empiresmod.com/sourcemod/SquadControl/commit/ef1d134b8c7e0b0e8e16435765efa41c34ab18f5). (**Mikleo**)
 
 ***
 
 **May 19th 2018:**
 * [Squadcontrol](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squadcontrol)
-  * [Various bug fixes](https://git.empiresmod.com/sourcemod/SquadControl/commit/b5aafcac404277f10895790f196807ea26184996) (**Mikleo**).
+  * [Various bug fixes](https://git.empiresmod.com/sourcemod/SquadControl/commit/b5aafcac404277f10895790f196807ea26184996). (**Mikleo**)
 
 ***
 
@@ -108,8 +108,8 @@ Changelog for Hardcore Empires' server.
 
 **May 13th 2018:**
 * [Squadcontrol](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squadcontrol)
-  * [Added Chassis Restriction](https://git.empiresmod.com/sourcemod/SquadControl/commit/5a51f4596ba537eb3cf407ec47a5af4b69b2509a) (**Mikleo**).
+  * [Added Chassis Restriction](https://git.empiresmod.com/sourcemod/SquadControl/commit/5a51f4596ba537eb3cf407ec47a5af4b69b2509a). (**Mikleo**)
     * See [`pl`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pl) and [`restrict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/restrict).
-  * [Fixed issue with repair pad](https://git.empiresmod.com/sourcemod/SquadControl/commit/f6afcf1bc8bcb2f44e1973e87dc3a8639267c697) (**Mikleo**).
-  * [Added a menu for Commander Commands](https://git.empiresmod.com/sourcemod/SquadControl/commit/b26961154cf87c7c8d6b4a08def59ce259f02a51) (**Mikleo**).
+  * [Fixed issue with repair pad](https://git.empiresmod.com/sourcemod/SquadControl/commit/f6afcf1bc8bcb2f44e1973e87dc3a8639267c697). (**Mikleo**)
+  * [Added a menu for Commander Commands](https://git.empiresmod.com/sourcemod/SquadControl/commit/b26961154cf87c7c8d6b4a08def59ce259f02a51). (**Mikleo**)
     * See [`commcommands`](https://github.com/Xiaminou/HardcoreEmpires/wiki/commcommands).
