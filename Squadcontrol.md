@@ -16,6 +16,7 @@
 * [`speclisten`](https://github.com/Xiaminou/HardcoreEmpires/wiki/speclisten)
 * [`pl`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pl)
 * [`restrict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/restrict)
+* [`commcommands`](https://github.com/Xiaminou/HardcoreEmpires/wiki/commcommands)
 
 **Chat Tweaks:**
 * [Private Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Private-Commander-Chat)
