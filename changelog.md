@@ -1,4 +1,4 @@
-May 17th 2018:
+**May 17th 2018:**
 * emp_forest
   * Changed all resource nodes' `ResourcesSecond` to `1`.
   * Changed middle flag's `ResourcesSecond` from `8` to `6`.
