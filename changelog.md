@@ -42,7 +42,7 @@ Changelog for Hardcore Empires' server.
 
 **May 16th 2018:**
 * [emp_temple](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_temple)
-  * Fixed displacement to make a ladder accessible (D.D.D. Destroyer)
+  * Fixed displacements to make a ladder accessible (D.D.D. Destroyer)
 * [emp_drygulch](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_drygulch)
   * Removed 4 resource nodes. (Catface)
     * Changes `Total ResourceSecond` from `12` to `8`.
