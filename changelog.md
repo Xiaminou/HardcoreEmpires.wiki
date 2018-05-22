@@ -24,13 +24,13 @@ Changelog for Hardcore Empires' server.
 
 **May 20th 2018:**
 * [Squadcontrol](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squadcontrol)
-  * [Fixed Squad Leader voting](https://git.empiresmod.com/sourcemod/SquadControl/commit/ef1d134b8c7e0b0e8e16435765efa41c34ab18f5) (Mikleo).
+  * [Fixed Squad Leader voting](https://git.empiresmod.com/sourcemod/SquadControl/commit/ef1d134b8c7e0b0e8e16435765efa41c34ab18f5) (**Mikleo**).
 
 ***
 
 **May 19th 2018:**
 * [Squadcontrol](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squadcontrol)
-  * [Various bug fixes](https://git.empiresmod.com/sourcemod/SquadControl/commit/b5aafcac404277f10895790f196807ea26184996) (Mikleo).
+  * [Various bug fixes](https://git.empiresmod.com/sourcemod/SquadControl/commit/b5aafcac404277f10895790f196807ea26184996) (**Mikleo**).
 
 ***
 
@@ -62,17 +62,17 @@ Changelog for Hardcore Empires' server.
 
 **May 16th 2018:**
 * [emp_temple](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_temple)
-  * Fixed displacements to make a ladder accessible (D.D.D. Destroyer)
+  * Fixed displacements to make a ladder accessible (**D.D.D. Destroyer**)
 * [emp_drygulch](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_drygulch)
-  * Removed 4 resource nodes. (Catface)
+  * Removed 4 resource nodes. (**Catface**)
     * Changes `Total ResourceSecond` from `12` to `8`.
-  * Added multiple ladders to previously inaccessible (without exploit) locations. (Catface)
-  * Added multiple displacements to previously inaccessible (without exploit) locations. (Catface)
-  * Replaced some rock entities with displacements. (Catface)
+  * Added multiple ladders to previously inaccessible (without exploit) locations. (**Catface**)
+  * Added multiple displacements to previously inaccessible (without exploit) locations. (**Catface**)
+  * Replaced some rock entities with displacements. (**Catface**)
   * Changed `emp_sv_refinery_multiplier` from `1` to `2`.
     * Changes `Total ResourceSecond` from `8` to `16`.
 * [emp_smokies](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_smokies)
-  * New minimap. (Catface)
+  * New minimap. (**Catface**)
   * Changed all resource nodes' `ResourcesSecond` to `1`.
   * Set `emp_sv_refinery_multiplier` to `3`.
     * Sets `Total ResourceSecond` to `21`.
