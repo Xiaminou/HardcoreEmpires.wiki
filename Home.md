@@ -12,4 +12,4 @@ Tickets have also been reduced on most map and standardized so that teams who us
 
 ***
 
-[changelog](https://github.com/Xiaminou/HardcoreEmpires/wiki/changelog)
+* [changelog](https://github.com/Xiaminou/HardcoreEmpires/wiki/changelog)
