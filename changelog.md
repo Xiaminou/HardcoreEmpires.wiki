@@ -1,3 +1,7 @@
+
+***
+
+
 **May 17th 2018:**
 * emp_forest
   * Changed all resource nodes' `ResourcesSecond` to `1`.
@@ -13,3 +17,6 @@
   * Changed `emp_sv_refinery_multiplier` from `1` to `2`.
 * emp_snowstorm
   * Changed all resource nodes' `ResourcesSecond` to `2`.
+
+
+***
