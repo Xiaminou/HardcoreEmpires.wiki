@@ -17,6 +17,7 @@ Changelog for Hardcore Empires' server.
   * Changed `emp_sv_refinery_multiplier` from `1` to `2`.
 * emp_snowstorm
   * Changed all resource nodes' `ResourcesSecond` to `2`.
+  * Changed `emp_sv_refinery_multiplier` from `1` to `1.5`.
 
 
 ***
