@@ -73,16 +73,16 @@ Changelog for Hardcore Empires' server.
   * Changed `min_players` from `22` to `14`.
   * Changed `max_players` from `42` to `32`.
   * Changed `emp_sv_reinforcement_multiplier_nf` from `0.965` to `0.725`.
-    * Changes tickets from `241` to `181`.
+    * Changes Northern Faction's tickets from `241` to `181`.
   * Changed `emp_sv_reinforcement_multiplier_be` from `0.965` to `0.725`.
-    * Changes tickets from `241` to `181`.
+    * Changes Brenodi Empires' tickets from `241` to `181`.
 * [emp_plunge](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_plunge)
   * Changed `min_players` from `14` to `20`.
   * Changed `max_players` from `32` to `42`.
   * Changed `emp_sv_reinforcement_multiplier_nf` from `0.725` to `0.965`.
-    * Changes tickets from `181` to `241`.
+    * Changes Northern Faction's tickets from `181` to `241`.
   * Changed `emp_sv_reinforcement_multiplier_be` from `0.725` to `0.965`.
-    * Changes tickets from `181` to `241`.
+    * Changes Brenodi Empires' tickets from `181` to `241`.
 
 ***
 
