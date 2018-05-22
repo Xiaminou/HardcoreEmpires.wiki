@@ -42,7 +42,7 @@ Changelog for Hardcore Empires' server.
     * Changes `Total ResourceSecond` from `16` to `14`.
   * Changed middle flag's `playersRequiredNF` from `1` to `2`.
   * Changed middle flag's `playersRequiredBE` from `1` to `2`.
-  * Removed starting turrets
+  * Removed starting turrets.
   * Changed `emp_sv_refinery_multiplier` from `1` to `2`.
     * Changes `Total ResourceSecond` from `14` to `22`. 
 * [emp_silo](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_silo)
@@ -50,7 +50,7 @@ Changelog for Hardcore Empires' server.
     * Changes `Total ResourceSecond` from `18` to `16`.
   * Changed north-eastern middle flag's `ResourcesSecond` from `4` to `2`.
     * Changes `Total ResourceSecond` from `16` to `14`.
-  * Removed starting turrets
+  * Removed starting turrets.
   * Changed `emp_sv_refinery_multiplier` from `1` to `2`.
     * Changes `Total ResourceSecond` from `14` to `24`.
 * [emp_snowstorm](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_snowstorm)
