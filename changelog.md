@@ -3,8 +3,15 @@ Changelog for Hardcore Empires' server.
 
 ***
 
+**May 22nd 2018:**
+* [Webshortcuts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Webshortcuts)
+  * Added [`changelog`](https://github.com/Xiaminou/HardcoreEmpires/wiki/changelog).
+    * links to this page.
+
+***
+
 **May 21st 2018:**
-* Plugins
+* [Plugins](https://github.com/Xiaminou/HardcoreEmpires/wiki/Plugins)
   * Disabled [Admin Flatfile](https://github.com/Xiaminou/HardcoreEmpires/wiki/Admin-Flatfile).
     * Using Sourcebans' admins.
   * Disabled [Basetriggers](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basetriggers).
