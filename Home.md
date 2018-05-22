@@ -5,7 +5,9 @@ It also features many other balance changes which I felt were necessary to fit t
 
 Tickets have also been reduced on most map and standardized so that teams who use too many tickets are punished, you can no longer rush 50 tickets worth of jeeps into the enemy without it having an impact on your team.
 
-#
+
+***
+
 
 * [List of Admin Commands](https://github.com/Xiaminou/Empires-Server-Config/wiki/List-of-Admin-Commands)
 * [List of Client Commands](https://github.com/Xiaminou/Empires-Server-Config/wiki/List-of-Client-Commands)
