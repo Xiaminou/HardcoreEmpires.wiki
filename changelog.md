@@ -81,14 +81,14 @@ Changelog for Hardcore Empires' server.
 
 **May 15th 2018:**
 * [emp_midbridge](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_midbridge)
-  * Changed the northern resource nodes' `ResourcesSecond` from `2` to `1`.
+  * Changed the northern resource node's `ResourcesSecond` from `2` to `1`.
     * Changes `Total ResourceSecond` from `32` to `30`.
-  * Changed the southern resource nodes' `ResourcesSecond` from `2` to `1`.
+  * Changed the southern resource node's `ResourcesSecond` from `2` to `1`.
     * Changes `Total ResourceSecond` from `30` to `28`.
 * [emp_homeland](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_homeland)
-  * Changed the south-western (School) resource nodes' `ResourcesSecond` from `2` to `1`.
+  * Changed the south-western (School) resource node's `ResourcesSecond` from `2` to `1`.
     * Changes `Total ResourceSecond` from `20` to `18`.
-  * Changed the south-eastern (Barn) resource nodes' `ResourcesSecond` from `2` to `1`.
+  * Changed the south-eastern (Barn) resource node's `ResourcesSecond` from `2` to `1`.
     * Changes `Total ResourceSecond` from `18` to `16`.
   * Changed `min_players` from `22` to `14`.
   * Changed `max_players` from `42` to `32`.
