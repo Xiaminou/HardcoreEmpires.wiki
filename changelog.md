@@ -1,5 +1,18 @@
 Changelog for Hardcore Empires' server.
 
+
+***
+
+**May 21st 2018:**
+* Plugins
+  * Disabled [Admin Flatfile](https://github.com/Xiaminou/HardcoreEmpires/wiki/Admin-Flatfile).
+    * Using Sourcebans' admins.
+  * Disabled [Basetriggers](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basetriggers).
+    * Only `motd` was useful and it's covered by `steamgroup`.
+  * Disabled [Basevotes](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basevotes).
+    * Don't need votes.
+  * Disabled [Sounds](https://github.com/Xiaminou/HardcoreEmpires/wiki/Sounds).
+    * We have enough sounds as it is.
 ***
 
 **May 20th 2018:**
