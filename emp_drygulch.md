@@ -4,7 +4,7 @@
 | --- | --- |
 | **Min_Players** | 0   
 | **Max_Players** | 22  
-| **Tickets** | 151  
+| **Tickets** | 121  
 | **Starting Resources** | 300  
 | **Resource Nodes** | 8          
 | **Total ResourceSecond** | 16
