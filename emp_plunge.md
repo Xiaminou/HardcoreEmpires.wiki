@@ -20,3 +20,9 @@
     * Changes Northern Faction's tickets from `181` to `241`.
   * Changed `emp_sv_reinforcement_multiplier_be` from `0.725` to `0.965`.
     * Changes Brenodi Empire's tickets from `181` to `241`.
+
+**April 23rd 2018:**
+  * Changed the western middle resource node's `ResourcesSecond` from `4` to `3`.
+    * Changes `Total ResourceSecond` from `24` to `23`.
+  * Changed the eastern middle resource node's `ResourcesSecond` from `4` to `3`.
+    * Changes `Total ResourceSecond` from `23` to `22`.
