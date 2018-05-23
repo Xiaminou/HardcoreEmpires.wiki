@@ -17,10 +17,10 @@
 **May 17th 2018:**
 * Changed all resource nodes' `ResourcesSecond` to `1`.
   * Changes `Total ResourceSecond` from `22` to `16`. 
-* Changed middle flag's `ResourcesSecond` from `8` to `6`.
+* Changed middle capture point's `ResourcesSecond` from `8` to `6`.
   * Changes `Total ResourceSecond` from `16` to `14`.
-* Changed middle flag's `playersRequiredNF` from `1` to `2`.
-* Changed middle flag's `playersRequiredBE` from `1` to `2`.
+* Changed middle capture point's `playersRequiredNF` from `1` to `2`.
+* Changed middle capture point's `playersRequiredBE` from `1` to `2`.
 * Removed starting turrets.
 * Changed `emp_sv_refinery_multiplier` from `1` to `2`.
   * Changes `Total ResourceSecond` from `14` to `22`. 
