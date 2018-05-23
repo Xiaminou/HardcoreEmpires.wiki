@@ -7,7 +7,6 @@
 | **Tickets** | 301  
 | **Starting Resources** | 500  
 | **Resource Nodes** | 8       
-| **Refinery Multiplier** | 2  
 | **Flag Resources** | 6    
 | **Total ResourceSecond** | 22
 
