@@ -38,17 +38,17 @@ Changelog for Hardcore Empires' server.
 * [emp_forest](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_forest)
   * Changed all resource nodes' `ResourcesSecond` to `1`.
     * Changes `Total ResourceSecond` from `22` to `16`. 
-  * Changed middle flag's `ResourcesSecond` from `8` to `6`.
+  * Changed middle capture point's `ResourcesSecond` from `8` to `6`.
     * Changes `Total ResourceSecond` from `16` to `14`.
-  * Changed middle flag's `playersRequiredNF` from `1` to `2`.
-  * Changed middle flag's `playersRequiredBE` from `1` to `2`.
+  * Changed middle capture point's `playersRequiredNF` from `1` to `2`.
+  * Changed middle capture point's `playersRequiredBE` from `1` to `2`.
   * Removed starting turrets.
   * Changed `emp_sv_refinery_multiplier` from `1` to `2`.
     * Changes `Total ResourceSecond` from `14` to `22`. 
 * [emp_silo](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_silo)
   * Changed all resource nodes' `ResourcesSecond` to `1`.
     * Changes `Total ResourceSecond` from `18` to `16`.
-  * Changed north-eastern middle flag's `ResourcesSecond` from `4` to `2`.
+  * Changed north-eastern middle capture point's `ResourcesSecond` from `4` to `2`.
     * Changes `Total ResourceSecond` from `16` to `14`.
   * Removed starting turrets.
   * Changed `emp_sv_refinery_multiplier` from `1` to `2`.
@@ -141,3 +141,10 @@ Changelog for Hardcore Empires' server.
   * Updated outdated vehicle weapons IDs.
   * Updated outdated vehicle armors IDs.
   * Updated outdated vehicle engines IDs.
+
+***
+
+**February 26th 2018:**
+* [emp_arid](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_arid)
+  * Changed middle capture point's `ResourcesSecond` from `0` to `2`.
+    * Changes `Total ResourceSecond` from `20` to `22`.
