@@ -22,4 +22,5 @@
   * [Ranked Match](https://github.com/Xiaminou/HardcoreEmpires/wiki/Ranked-Match)
 ***
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
-
+***
+* [changelog](https://github.com/Xiaminou/HardcoreEmpires/wiki/changelog)
