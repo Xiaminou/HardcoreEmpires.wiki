@@ -13,7 +13,7 @@ For a detailed list of all the maps available on Hardcore Empires consult [this 
 
 ***
 
-This is a list of all maps that have been modified to fit Hardcore Empires:
+This is a list of all maps on Hardcore Empires:
 * [con_fogtown](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_fogtown)
 * [con_havoc](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_havoc)
 * con_shadows_attacks
