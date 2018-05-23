@@ -64,8 +64,6 @@ This is a list of all maps on Hardcore Empires:
   * Changed `emp_sv_refinery_multiplier` from `1` to `1.5`.
     * Changes `Total ResourceSecond` from `14` to `21`.
 
-***
-
 **May 16th 2018:**
 * [emp_temple](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_temple)
   * Fixed displacements to make a ladder accessible. (**D.D.D. Destroyer**)
@@ -82,8 +80,6 @@ This is a list of all maps on Hardcore Empires:
   * Changed all resource nodes' `ResourcesSecond` to `1`.
   * Set `emp_sv_refinery_multiplier` to `3`.
     * Sets `Total ResourceSecond` to `21`.
-
-***
 
 **May 15th 2018:**
 * [emp_midbridge](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_midbridge)
@@ -110,16 +106,12 @@ This is a list of all maps on Hardcore Empires:
   * Changed `emp_sv_reinforcement_multiplier_be` from `0.725` to `0.965`.
     * Changes Brenodi Empire's tickets from `181` to `241`.
 
-***
-
 **April 23rd 2018:**
 * [emp_plunge](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_plunge)
   * Changed the western-middle resource node's `ResourcesSecond` from `4` to `3`.
     * Changes `Total ResourceSecond` from `24` to `23`.
   * Changed the eastern-middle resource node's `ResourcesSecond` from `4` to `3`.
     * Changes `Total ResourceSecond` from `23` to `22`.
-
-***
 
 **March 7th 2018:**
 * [emp_massacred](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_massacred)
@@ -130,15 +122,11 @@ This is a list of all maps on Hardcore Empires:
   * Changed `emp_sv_refinery_multiplier` from `2` to `3`.
     * Changes `Total ResourceSecond` from `12` to `18`.
 
-***
-
 **March 6th 2018:**
 * [con_atomic](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_atomic)
   * Updated outdated vehicle weapons IDs.
   * Updated outdated vehicle armors IDs.
   * Updated outdated vehicle engines IDs.
-
-***
 
 **February 26th 2018:**
 * [emp_arid](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_arid)
