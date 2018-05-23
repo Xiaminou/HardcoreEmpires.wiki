@@ -1,4 +1,4 @@
-[Empires Wiki](https://wiki.empiresmod.com/Map:emp_forest)
+[Empires Wiki](https://wiki.empiresmod.com/Map:emp_snowstorm)
 
 |   |   |
 | --- | --- |
