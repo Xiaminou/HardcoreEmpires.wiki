@@ -14,6 +14,6 @@
 **Changelog:**
 
 **May 17th 2018:**
-  * Changed all resource nodes' `ResourcesSecond` to `2`.
-  * Changed `emp_sv_refinery_multiplier` from `1` to `1.5`.
-    * Changes `Total ResourceSecond` from `14` to `21`.
+* Changed all resource nodes' `ResourcesSecond` to `2`.
+* Changed `emp_sv_refinery_multiplier` from `1` to `1.5`.
+  * Changes `Total ResourceSecond` from `14` to `21`.
