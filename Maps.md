@@ -5,7 +5,7 @@ Notes:
 * Starting resources have been normalized to `400` across all maps. Maps that do not have a starting refinery start with `500` instead.
 * Tickets have been normalized across all maps, the amount of tickets is equal to   
 `(("max players"-2)/2)*12+1`.
-* Resource income has been further balanced across all maps, ranging from `15` to `28`.
+* Resource income has been further balanced across all maps, currently ranging from `15` to `28`.
 
 ***
 
