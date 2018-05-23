@@ -7,7 +7,7 @@
 | **Tickets** | 301  
 | **Starting Resources** | 500  
 | **Resource Nodes** | 8       
-| **Flag ResourceSecond** | 6    
+| **Capture Points ResourceSecond** | 6    
 | **Total ResourceSecond** | 22
 
 ***
