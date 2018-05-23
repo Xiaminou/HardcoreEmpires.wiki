@@ -43,17 +43,14 @@
 Visit [Squadcontrol's gitlab page](https://git.empiresmod.com/sourcemod/SquadControl) for a comprehensive list of changes.
 
 **May 20th 2018:**
-* [Squadcontrol](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squadcontrol)
   * [Fixed Squad Leader voting](https://git.empiresmod.com/sourcemod/SquadControl/commit/ef1d134b8c7e0b0e8e16435765efa41c34ab18f5).
 
 
 **May 19th 2018:**
-* [Squadcontrol](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squadcontrol)
   * [Various bug fixes](https://git.empiresmod.com/sourcemod/SquadControl/commit/b5aafcac404277f10895790f196807ea26184996).
 
 
 **May 13th 2018:**
-* [Squadcontrol](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squadcontrol)
   * [Added Chassis Restriction](https://git.empiresmod.com/sourcemod/SquadControl/commit/5a51f4596ba537eb3cf407ec47a5af4b69b2509a).
     * See [`pl`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pl) and [`restrict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/restrict).
   * [Fixed issue with repair pad](https://git.empiresmod.com/sourcemod/SquadControl/commit/f6afcf1bc8bcb2f44e1973e87dc3a8639267c697).
