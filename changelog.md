@@ -113,3 +113,12 @@ Changelog for Hardcore Empires' server.
   * [Fixed issue with repair pad](https://git.empiresmod.com/sourcemod/SquadControl/commit/f6afcf1bc8bcb2f44e1973e87dc3a8639267c697). (**Mikleo**)
   * [Added a menu for Commander Commands](https://git.empiresmod.com/sourcemod/SquadControl/commit/b26961154cf87c7c8d6b4a08def59ce259f02a51). (**Mikleo**)
     * See [`commcommands`](https://github.com/Xiaminou/HardcoreEmpires/wiki/commcommands).
+
+***
+
+**April 23rd 2018:**
+* [emp_plunge](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_plunge)
+  * Changed the western middle resource node's `ResourcesSecond` from `4` to `3`.
+    * Changes `Total ResourceSecond` from `24` to `23`.
+  * Changed the eastern middle resource node's `ResourcesSecond` from `4` to `3`.
+    * Changes `Total ResourceSecond` from `23` to `22`.
