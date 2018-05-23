@@ -1,9 +1,20 @@
-Resource Nodes: 12  
-Total Amount of Resource: 16  
-Refinery Multiplier: 2  
+[Empires Wiki](https://wiki.empiresmod.com/Map:emp_forest)
 
+|   |   |
+| --- | --- |
+| **Min_Players** | 32   
+| **Max_Players** | 52  
+| **Tickets** | 301  
+| **Starting Resources** | 400  
+| **Resource Nodes** | 12           
+| **Total ResourceSecond** | 28
 
-Versions:
- * HCE
-   * changed C5's resource node output from 2 to 1.
-   * changed D2's resource node output from 2 to 1.
+***
+
+**Changelog:**
+
+**May 15th 2018:**
+* Changed the northern resource node's `ResourcesSecond` from `2` to `1`.
+  * Changes `Total ResourceSecond` from `32` to `30`.
+* Changed the southern resource node's `ResourcesSecond` from `2` to `1`.
+  * Changes `Total ResourceSecond` from `30` to `28`.
