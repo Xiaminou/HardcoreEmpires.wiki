@@ -118,7 +118,26 @@ Changelog for Hardcore Empires' server.
 
 **April 23rd 2018:**
 * [emp_plunge](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_plunge)
-  * Changed the western middle resource node's `ResourcesSecond` from `4` to `3`.
+  * Changed the western-middle resource node's `ResourcesSecond` from `4` to `3`.
     * Changes `Total ResourceSecond` from `24` to `23`.
-  * Changed the eastern middle resource node's `ResourcesSecond` from `4` to `3`.
+  * Changed the eastern-middle resource node's `ResourcesSecond` from `4` to `3`.
     * Changes `Total ResourceSecond` from `23` to `22`.
+
+***
+
+**March 7th 2018:**
+* [emp_massacred](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_massacred)
+  * Changed the north-western resource node's `ResourcesSecond` from `2` to `1`.
+    * Changes `Total ResourceSecond` from `16` to `14`.
+  * Changed the south-eastern resource node's `ResourcesSecond` from `2` to `1`.
+    * Changes `Total ResourceSecond` from `14` to `12`.
+  * Changed `emp_sv_refinery_multiplier` from `2` to `3`.
+    * Changes `Total ResourceSecond` from `12` to `18`.
+
+***
+
+**March 6th 2018:**
+* [con_atomic](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_atomic)
+  * Updated outdated vehicle weapons IDs.
+  * Updated outdated vehicle armors IDs.
+  * Updated outdated vehicle engines IDs.
