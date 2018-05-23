@@ -1,4 +1,4 @@
-[Empires Wiki](https://wiki.empiresmod.com/Map:emp_homeland))
+[Empires Wiki](https://wiki.empiresmod.com/Map:emp_homeland)
 
 |   |   |
 | --- | --- |
