@@ -35,3 +35,112 @@ This is a list of all maps on Hardcore Empires:
 * [emp_silo](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_silo)
 * [emp_streetsoffire](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_streetsoffire)
 
+***
+
+**changelog:**
+
+
+**May 17th 2018:**
+* [emp_forest](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_forest)
+  * Changed all resource nodes' `ResourcesSecond` to `1`.
+    * Changes `Total ResourceSecond` from `22` to `16`. 
+  * Changed middle capture point's `ResourcesSecond` from `8` to `6`.
+    * Changes `Total ResourceSecond` from `16` to `14`.
+  * Changed middle capture point's `playersRequiredNF` from `1` to `2`.
+  * Changed middle capture point's `playersRequiredBE` from `1` to `2`.
+  * Removed starting turrets.
+  * Changed `emp_sv_refinery_multiplier` from `1` to `2`.
+    * Changes `Total ResourceSecond` from `14` to `22`. 
+* [emp_silo](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_silo)
+  * Changed all resource nodes' `ResourcesSecond` to `1`.
+    * Changes `Total ResourceSecond` from `18` to `16`.
+  * Changed north-eastern middle capture point's `ResourcesSecond` from `4` to `2`.
+    * Changes `Total ResourceSecond` from `16` to `14`.
+  * Removed starting turrets.
+  * Changed `emp_sv_refinery_multiplier` from `1` to `2`.
+    * Changes `Total ResourceSecond` from `14` to `24`.
+* [emp_snowstorm](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_snowstorm)
+  * Changed all resource nodes' `ResourcesSecond` to `2`.
+  * Changed `emp_sv_refinery_multiplier` from `1` to `1.5`.
+    * Changes `Total ResourceSecond` from `14` to `21`.
+
+***
+
+**May 16th 2018:**
+* [emp_temple](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_temple)
+  * Fixed displacements to make a ladder accessible. (**D.D.D. Destroyer**)
+* [emp_drygulch](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_drygulch)
+  * Removed 4 resource nodes. (**Catface**)
+    * Changes `Total ResourceSecond` from `12` to `8`.
+  * Added multiple ladders to previously inaccessible (without exploit) locations. (**Catface**)
+  * Added multiple displacements to previously inaccessible (without exploit) locations. (**Catface**)
+  * Replaced some rock entities with displacements. (**Catface**)
+  * Changed `emp_sv_refinery_multiplier` from `1` to `2`.
+    * Changes `Total ResourceSecond` from `8` to `16`.
+* [emp_smokies](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_smokies)
+  * New minimap. (**Catface**)
+  * Changed all resource nodes' `ResourcesSecond` to `1`.
+  * Set `emp_sv_refinery_multiplier` to `3`.
+    * Sets `Total ResourceSecond` to `21`.
+
+***
+
+**May 15th 2018:**
+* [emp_midbridge](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_midbridge)
+  * Changed the northern resource node's `ResourcesSecond` from `2` to `1`.
+    * Changes `Total ResourceSecond` from `32` to `30`.
+  * Changed the southern resource node's `ResourcesSecond` from `2` to `1`.
+    * Changes `Total ResourceSecond` from `30` to `28`.
+* [emp_homeland](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_homeland)
+  * Changed the south-western (School) resource node's `ResourcesSecond` from `2` to `1`.
+    * Changes `Total ResourceSecond` from `20` to `18`.
+  * Changed the south-eastern (Barn) resource node's `ResourcesSecond` from `2` to `1`.
+    * Changes `Total ResourceSecond` from `18` to `16`.
+  * Changed `min_players` from `22` to `14`.
+  * Changed `max_players` from `42` to `32`.
+  * Changed `emp_sv_reinforcement_multiplier_nf` from `0.965` to `0.725`.
+    * Changes Northern Faction's tickets from `241` to `181`.
+  * Changed `emp_sv_reinforcement_multiplier_be` from `0.965` to `0.725`.
+    * Changes Brenodi Empire's tickets from `241` to `181`.
+* [emp_plunge](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_plunge)
+  * Changed `min_players` from `14` to `20`.
+  * Changed `max_players` from `32` to `42`.
+  * Changed `emp_sv_reinforcement_multiplier_nf` from `0.725` to `0.965`.
+    * Changes Northern Faction's tickets from `181` to `241`.
+  * Changed `emp_sv_reinforcement_multiplier_be` from `0.725` to `0.965`.
+    * Changes Brenodi Empire's tickets from `181` to `241`.
+
+***
+
+**April 23rd 2018:**
+* [emp_plunge](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_plunge)
+  * Changed the western-middle resource node's `ResourcesSecond` from `4` to `3`.
+    * Changes `Total ResourceSecond` from `24` to `23`.
+  * Changed the eastern-middle resource node's `ResourcesSecond` from `4` to `3`.
+    * Changes `Total ResourceSecond` from `23` to `22`.
+
+***
+
+**March 7th 2018:**
+* [emp_massacred](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_massacred)
+  * Changed the north-western resource node's `ResourcesSecond` from `2` to `1`.
+    * Changes `Total ResourceSecond` from `16` to `14`.
+  * Changed the south-eastern resource node's `ResourcesSecond` from `2` to `1`.
+    * Changes `Total ResourceSecond` from `14` to `12`.
+  * Changed `emp_sv_refinery_multiplier` from `2` to `3`.
+    * Changes `Total ResourceSecond` from `12` to `18`.
+
+***
+
+**March 6th 2018:**
+* [con_atomic](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_atomic)
+  * Updated outdated vehicle weapons IDs.
+  * Updated outdated vehicle armors IDs.
+  * Updated outdated vehicle engines IDs.
+
+***
+
+**February 26th 2018:**
+* [emp_arid](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_arid)
+  * Changed middle capture point's `ResourcesSecond` from `0` to `2`.
+    * Changes `Total ResourceSecond` from `20` to `22`.
