@@ -1,7 +1,5 @@
 [Empires Wiki](https://wiki.empiresmod.com/Map:emp_silo)
 
-![](https://wiki.empiresmod.com/images/a/a2/Emp_silo_minimap.jpg)
-
 |   |   |
 | --- | --- |
 | **Min_Players** | 20   
@@ -14,13 +12,16 @@
 | **Flag Resources** | 4    
 | **Total Resource Income** | 24
 
-Changes:
-* Fix:
-  * Changed the north-eastern-middle flag from 6 to 4 resource per second.
-  * Changed the south-western-middle flag from 0 to 2 resource per second.
-* HCE:
-  * Changed the north-eastern-middle flag from 4 to 2 resource per second.
-  * Changed the south-western-middle flag from 0 to 2 resource per second.
-  * Changed the south-western resource node from 2 to 1 resource per second.
-  * Changed the north-eastern resource node from 2 to 1 resource per second.
-  * Removed the 2 Level 2 MG and the 2 Level 2 ML starting turrets on both sides.
+***
+
+**Changelog:**
+
+**May 17th 2018:**
+* [emp_silo](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_silo)
+  * Changed all resource nodes' `ResourcesSecond` to `1`.
+    * Changes `Total ResourceSecond` from `18` to `16`.
+  * Changed north-eastern middle flag's `ResourcesSecond` from `4` to `2`.
+    * Changes `Total ResourceSecond` from `16` to `14`.
+  * Removed starting turrets.
+  * Changed `emp_sv_refinery_multiplier` from `1` to `2`.
+    * Changes `Total ResourceSecond` from `14` to `24`.
