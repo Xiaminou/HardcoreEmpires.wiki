@@ -14,11 +14,16 @@ For a detailed list of all the maps available on Hardcore Empires consult [this 
 ***
 
 This is a list of all maps on Hardcore Empires:
-* [con_fogtown](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_fogtown)
-* [con_havoc](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_havoc)
-* con_shadows_attacks
-* con_urbanchaos  
 * [as_nuclear](https://github.com/Xiaminou/HardcoreEmpires/wiki/as_nuclear)
+* [con_atomic](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_atomic)
+* [con_blast](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_blast)
+* [con_district402](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_district402)
+* [con_fogtown](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_fogtown)
+* [con_glycencity](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_glycencity)
+* [con_havoc](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_havoc)
+* [con_shadows_attacks](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_shadows_attacks)
+* [con_urbanchaos ](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_urbanchaos )
+* [con_vehicletraining](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_vehicletraining) 
 * [emp_arid](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_arid)
 * [emp_beachfront](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_beachfront)
 * [emp_blackmountain](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_blackmountain)
