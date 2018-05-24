@@ -28,7 +28,6 @@ This is a list of all maps on Hardcore Empires:
 * [emp_beachfront](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_beachfront)
 * [emp_blackmountain](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_blackmountain)
 * [emp_blah4](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_blah4)
-* [emp_blah4](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_blah4)
 * [emp_bush](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_bush)
 * [emp_canyon](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_canyon)
 * [emp_chain](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_chain)
