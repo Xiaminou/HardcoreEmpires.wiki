@@ -40,6 +40,33 @@ This is a list of all maps on Hardcore Empires:
 **changelog:**
 
 
+**May 24th 2018:**
+* [emp_blah4](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_blah4)
+  * Changed the southern-middle resource node's `ResourcesSecond` from `2` to `1`.
+    * Changes `Total ResourceSecond` from `18` to `17`. 
+  * Changed the northern-middle resource node's `ResourcesSecond` from `4` to `3`.
+    * Changes `Total ResourceSecond` from `17` to `16`. 
+  * Changed western capture point's `ResourcesSecond` from `3` to `2`.
+    * Changes `Total ResourceSecond` from `16` to `15`.
+  * Changed eastern capture point's `ResourcesSecond` from `3` to `2`.
+    * Changes `Total ResourceSecond` from `15` to `14`.
+  * Changed `emp_sv_refinery_multiplier` from `1` to `2`.
+    * Changes `Total ResourceSecond` from `14` to `24`.
+* [emp_fuel](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_fuel)
+  * Changed the north-eastern resource node's `ResourcesSecond` from `4` to `3`.
+    * Changes `Total ResourceSecond` from `22` to `20`. 
+  * Changed the south-western resource node's `ResourcesSecond` from `4` to `3`.
+    * Changes `Total ResourceSecond` from `20` to `18`. 
+  * Changed the south-eastern resource node's `ResourcesSecond` from `2` to `1`.
+    * Changes `Total ResourceSecond` from `18` to `15`. 
+  * Changed the north-western resource node's `ResourcesSecond` from `2` to `1`.
+    * Changes `Total ResourceSecond` from `15` to `12`. 
+  * Changed middle capture point's `playersRequiredNF` from `1` to `2`.
+  * Changed middle capture point's `playersRequiredBE` from `1` to `2`.
+  * Removed starting turrets.
+  * Changed `emp_sv_refinery_multiplier` from `1.5` to `2`.
+    * Changes `Total ResourceSecond` from `12` to `24`.
+
 **May 17th 2018:**
 * [emp_forest](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_forest)
   * Changed all resource nodes' `ResourcesSecond` to `1`.
