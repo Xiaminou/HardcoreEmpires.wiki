@@ -28,6 +28,9 @@ Changelog for Hardcore Empires' server.
   * Removed starting turrets.
   * Changed `emp_sv_refinery_multiplier` from `1.5` to `2`.
     * Changes `Total ResourceSecond` from `12` to `24`.
+* [Webshortcuts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Webshortcuts)
+  * Added [`mappack`](http://xiaminou.ddns.net/empires.rar).
+    * links to Hardcore Empires map-pack.
 ***
 
 **May 22nd 2018:**
