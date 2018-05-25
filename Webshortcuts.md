@@ -21,3 +21,17 @@
 * [`tutorial`](https://www.youtube.com/playlist?list=PLmWyPcs9Lxap31kU04JwkVEB3dBWp38jQ)
 * [`guide`](https://www.empiresmod.com/docs/index.htm)
 * [`changelog`](https://github.com/Xiaminou/HardcoreEmpires/wiki/changelog)
+
+
+***
+**changelog:**
+
+**May 24th 2018:**
+* [Webshortcuts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Webshortcuts)
+  * Added [`mappack`](http://xiaminou.ddns.net/empires.rar).
+    * links to Hardcore Empires map-pack.
+
+**May 22nd 2018:**
+* [Webshortcuts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Webshortcuts)
+  * Added [`changelog`](https://github.com/Xiaminou/HardcoreEmpires/wiki/changelog).
+    * links to this page.
