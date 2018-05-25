@@ -34,4 +34,4 @@
 **May 22nd 2018:**
 * [Webshortcuts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Webshortcuts)
   * Added [`changelog`](https://github.com/Xiaminou/HardcoreEmpires/wiki/changelog).
-    * links to this page.
+    * links to this wiki's changelog page.
