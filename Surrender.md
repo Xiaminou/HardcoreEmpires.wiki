@@ -8,5 +8,5 @@
 
 **Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
 
-* `sre`
-* `srd`
+* [`sre`](https://github.com/Xiaminou/HardcoreEmpires/wiki/sre)
+* [`srd`](https://github.com/Xiaminou/HardcoreEmpires/wiki/srd)
