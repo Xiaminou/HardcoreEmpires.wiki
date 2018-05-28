@@ -30,3 +30,10 @@
 * [`comminfo`](https://github.com/Xiaminou/HardcoreEmpires/wiki/comminfo)
 * [`upvotecomm`](https://github.com/Xiaminou/HardcoreEmpires/wiki/upvotecomm)
 * [`predict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/predict)
+
+***
+**Changelog:**
+
+**May 27th 2018:**
+* [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
+  * [Various bug fixes](https://git.empiresmod.com/sourcemod/EmpStats/commit
