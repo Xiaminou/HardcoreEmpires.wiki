@@ -36,4 +36,4 @@
 
 **May 27th 2018:**
 * [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
-  * [Various bug fixes](https://git.empiresmod.com/sourcemod/EmpStats/commit
+  * [Various bug fixes](https://git.empiresmod.com/sourcemod/EmpStats/commit/e6ede244250c5d913f8e4b325064c4cc4f5232f8). (**Mikleo**)
