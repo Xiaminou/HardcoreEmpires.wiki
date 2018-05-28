@@ -1,4 +1,4 @@
-**Admin Menu** is a [SourceMod](https://www.sourcemod.net/), it adds a menu for admins.
+**Admin Menu** is a [SourceMod](https://www.sourcemod.net/), it adds a menu for the server's administrators.
 
 ***
 
