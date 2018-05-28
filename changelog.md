@@ -15,7 +15,7 @@ Changelog for Hardcore Empires' server.
     * Make sure the Commander does not get switched by [`teambalance`](https://github.com/Xiaminou/HardcoreEmpires/wiki/teambalance).
 * [Squadcontrol](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squadcontrol)
   * [Various bug fixes](https://git.empiresmod.com/sourcemod/SquadControl/commit/409acb67aa64e93d48945030e0ca220c6063c77d). (**Mikleo**)
-* [NCEV](https://github.com/Xiaminou/HardcoreEmpires/wiki/NCEV)
+* [NCEV](https://github.com/Xiaminou/HardcoreEmpires/wiki/No-Commander-Extend-Vote)
   * [Fixed Updater's changelog](https://git.empiresmod.com/sourcemod/no_commander_extend_vote/commit/5343c7604858aeffe50122e7c0177b66c7ba9d3d). (**Mikleo**)
 
 ***
