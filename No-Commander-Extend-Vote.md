@@ -8,3 +8,5 @@ And finally it also manages alltalk during the commander vote, alltalk is ON unt
 **Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
 * [`nce`](https://github.com/Xiaminou/HardcoreEmpires/wiki/nce)
 * [`ncd`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ncd)
+
+***
