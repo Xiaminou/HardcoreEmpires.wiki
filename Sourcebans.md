@@ -7,7 +7,6 @@ If you wish to contest a ban you can use [sourcebans' appeal page](http://xiamin
 ***
 
 **Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
-
   * [`ban`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ban)
   * [`unban`](https://github.com/Xiaminou/HardcoreEmpires/wiki/unban)
   * [`mute`](https://github.com/Xiaminou/HardcoreEmpires/wiki/mute)
