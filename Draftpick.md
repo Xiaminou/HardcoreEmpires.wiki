@@ -24,6 +24,7 @@
 * [`pausedraft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pausedraft)
 * [`resumedraft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/resumedraft)
 * [`drafttime`](https://github.com/Xiaminou/HardcoreEmpires/wiki/drafttime)
+* [`teambalance`](https://github.com/Xiaminou/HardcoreEmpires/wiki/teambalance)
 
 **Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
 * `sm_rmi`
