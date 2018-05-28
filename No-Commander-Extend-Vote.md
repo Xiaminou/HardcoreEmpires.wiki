@@ -10,3 +10,9 @@ And finally it also manages alltalk during the commander vote, alltalk is ON unt
 * [`ncd`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ncd)
 
 ***
+**Changelog:**
+
+Visit [NCEV's gitlab page](https://git.empiresmod.com/sourcemod/no_commander_extend_vote) for a comprehensive list of changes.
+
+**May 27th 2018:**
+  * [Fixed Updater's changelog](https://git.empiresmod.com/sourcemod/no_commander_extend_vote/commit/5343c7604858aeffe50122e7c0177b66c7ba9d3d). (**Mikleo**)
