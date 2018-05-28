@@ -42,6 +42,11 @@
 
 Visit [Squadcontrol's gitlab page](https://git.empiresmod.com/sourcemod/SquadControl) for a comprehensive list of changes.
 
+**May 27th 2018:**
+* [Squadcontrol](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squadcontrol)
+  * [Various bug fixes](https://git.empiresmod.com/sourcemod/SquadControl/commit/409acb67aa64e93d48945030e0ca220c6063c77d). (**Mikleo**)
+
+
 **May 20th 2018:**
   * [Fixed Squad Leader voting](https://git.empiresmod.com/sourcemod/SquadControl/commit/ef1d134b8c7e0b0e8e16435765efa41c34ab18f5).
 
