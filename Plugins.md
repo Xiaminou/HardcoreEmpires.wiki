@@ -25,7 +25,7 @@
 * [Saysounds](https://github.com/Xiaminou/HardcoreEmpires/wiki/Saysounds)
 * [Sourcebans](https://github.com/Xiaminou/HardcoreEmpires/wiki/Sourcebans)
 * [Secure Entity Limit](https://github.com/Xiaminou/HardcoreEmpires/wiki/Secure-Entity-Limit)
-* [fexec](https://github.com/Xiaminou/HardcoreEmpires/wiki/fexec)
+* [Fake Client Execute](https://github.com/Xiaminou/HardcoreEmpires/wiki/Fake-Client-Execute)
 * [Player Teleport](https://github.com/Xiaminou/HardcoreEmpires/wiki/Player-Teleport)
 * [Parachute](https://github.com/Xiaminou/HardcoreEmpires/wiki/Parachute)
 * [Sounds](https://github.com/Xiaminou/HardcoreEmpires/wiki/Sounds) (disabled)
