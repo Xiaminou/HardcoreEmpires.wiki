@@ -26,6 +26,9 @@
 * [`drafttime`](https://github.com/Xiaminou/HardcoreEmpires/wiki/drafttime)
 * [`teambalance`](https://github.com/Xiaminou/HardcoreEmpires/wiki/teambalance)
 
+***
+
+
 **Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
 * `sm_rmi`
 * `sm_pick`
