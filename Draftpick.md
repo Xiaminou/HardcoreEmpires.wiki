@@ -36,8 +36,9 @@
 ***
 **Changelog:**
 
+Visit [Draftpick's gitlab page](https://git.empiresmod.com/sourcemod/DraftPick) for a comprehensive list of changes.
+
 **May 27th 2018:**
-* [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
   * [Various bug fixes](https://git.empiresmod.com/sourcemod/DraftPick/commit/86a1d86eca04523123e715705febd21571a7435f). (**Mikleo**)
     * Fixes no longer being squadleader after you've been assigned to a team during a draft.
   * [Added a command to balance teams after the draft has ended](https://git.empiresmod.com/sourcemod/DraftPick/commit/86a1d86eca04523123e715705febd21571a7435f). (**Mikleo**)
