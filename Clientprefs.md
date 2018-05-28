@@ -1,4 +1,4 @@
-Clientprefs is a sourcemod plugin, it allows players to control their preferences?
+Clientprefs is a sourcemod plugin, it allows players to control their preferences.
 
 ***
 
