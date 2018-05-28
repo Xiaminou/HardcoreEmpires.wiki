@@ -2,6 +2,24 @@ Changelog for Hardcore Empires' server.
 
 ***
 
+**May 27th 2018:**
+* [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
+  * [Various bug fixes](https://git.empiresmod.com/sourcemod/EmpStats/commit/e6ede244250c5d913f8e4b325064c4cc4f5232f8). (**Mikleo**)
+* [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
+  * [Various bug fixes](https://git.empiresmod.com/sourcemod/DraftPick/commit/86a1d86eca04523123e715705febd21571a7435f). (**Mikleo**)
+    * Fixes no longer being squadleader after you've been assigned to a team during a draft.
+  * [Added a command to balance teams after the draft has ended](https://git.empiresmod.com/sourcemod/DraftPick/commit/86a1d86eca04523123e715705febd21571a7435f). (**Mikleo**)
+    * see [`teambalance`](https://github.com/Xiaminou/HardcoreEmpires/wiki/teambalance).
+  * [Various bug fixes](https://git.empiresmod.com/sourcemod/DraftPick/commit/ce7e24559b70836950a6e7bffed8a0ec848e5972). (**Mikleo**)
+  * [Various bug fixes](https://git.empiresmod.com/sourcemod/DraftPick/commit/4702401798ba66c2e1595c9a60a046f66b173b91). (**Mikleo**)
+    * Make sure the Commander does not get switched by [`teambalance`](https://github.com/Xiaminou/HardcoreEmpires/wiki/teambalance).
+* [Squadcontrol](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squadcontrol)
+  * [Various bug fixes](https://git.empiresmod.com/sourcemod/SquadControl/commit/409acb67aa64e93d48945030e0ca220c6063c77d). (**Mikleo**)
+* [NCEV](https://github.com/Xiaminou/HardcoreEmpires/wiki/NCEV)
+  * [Fixed Updater's changelog](https://git.empiresmod.com/sourcemod/no_commander_extend_vote/commit/5343c7604858aeffe50122e7c0177b66c7ba9d3d). (**Mikleo**)
+
+***
+
 **May 24th 2018:**
 * [emp_blah4](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_blah4)
   * Changed the southern-middle resource node's `ResourcesSecond` from `2` to `1`.
