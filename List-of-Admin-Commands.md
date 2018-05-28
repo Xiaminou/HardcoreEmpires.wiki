@@ -40,7 +40,12 @@ To learn more about sourcemod's default admin commands you should visit sourcemo
 
 ***
 
-**Vanilla**
+**[Admin Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Admin-Menu)**
+* [`admin`](https://github.com/Xiaminou/HardcoreEmpires/wiki/admin)
+
+***
+
+**[Triggers](https://github.com/Xiaminou/HardcoreEmpires/wiki/Triggers)**
 * [`alltalk`](https://github.com/Xiaminou/HardcoreEmpires/wiki/alltalk)
 * [`timelimit`](https://github.com/Xiaminou/HardcoreEmpires/wiki/timelimit)
 * [`spec`](https://github.com/Xiaminou/HardcoreEmpires/wiki/spec)
