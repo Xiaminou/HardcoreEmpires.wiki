@@ -92,8 +92,8 @@ To learn more about sourcemod's default admin commands you should visit sourcemo
 * [`pausedraft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pausedraft)
 * [`resumedraft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/resumedraft)
 * [`drafttime`](https://github.com/Xiaminou/HardcoreEmpires/wiki/drafttime)
-* `sm_rmi`
-* `sm_pick`
+* [`teambalance`](https://github.com/Xiaminou/HardcoreEmpires/wiki/teambalance)
+
 ***
 
 **[NCEV](https://github.com/Xiaminou/Empires-Server-Config/wiki/No-Commander-Extend-Vote)**
