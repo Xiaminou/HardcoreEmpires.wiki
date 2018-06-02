@@ -4,7 +4,7 @@
 * [Advertisements](https://github.com/Xiaminou/HardcoreEmpires/wiki/Advertisements)
 * [Antiflood](https://github.com/Xiaminou/HardcoreEmpires/wiki/Antiflood)
 * [Basechat](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basechat)
-* [Basecomm](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basecomm) (disabled)
+* [Basecomm](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basecomm)
 * [Basecommands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basecommands)
 * [Basetriggers](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basetriggers) (disabled)
 * [Basevotes](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basevotes) (disabled)
