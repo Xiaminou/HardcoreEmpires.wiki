@@ -6,6 +6,7 @@ Changelog for Hardcore Empires' server.
 **June 3rd 2018:**
 * [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
   * [Disabled Commander Vote Opt-in during Auto-Drafts](https://git.empiresmod.com/sourcemod/DraftPick/commit/42e62b62e66ca35804da45bae760d7ec2cf500ab). (**Mikleo**)
+    * Prevents player abusing [`assign`](https://github.com/Xiaminou/HardcoreEmpires/wiki/assign) during Auto-Drafts.
 * [Squadcontrol](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squadcontrol)
   * [Added a command to print information about refineries and flags](https://git.empiresmod.com/sourcemod/SquadControl/commit/f086ba1fe73a5f45c92e23ec235ff650ec4c7010). (**Mikleo**)
     * see [`mapinfo`](https://github.com/Xiaminou/HardcoreEmpires/wiki/mapinfo).
