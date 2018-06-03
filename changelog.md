@@ -11,7 +11,7 @@ Changelog for Hardcore Empires' server.
   * [Added a command to print information about refineries and flags](https://git.empiresmod.com/sourcemod/SquadControl/commit/f086ba1fe73a5f45c92e23ec235ff650ec4c7010). (**Mikleo**)
     * see [`mapinfo`](https://github.com/Xiaminou/HardcoreEmpires/wiki/mapinfo).
 * [Squadcontrol](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squadcontrol)
-  * [Added a command ban players from Command](https://git.empiresmod.com/sourcemod/SquadControl/commit/ecaaa3226dc52d2498d37f1b788e3dd5e15a2667). (**Mikleo**)
+  * [Added a command to ban players from Command](https://git.empiresmod.com/sourcemod/SquadControl/commit/ecaaa3226dc52d2498d37f1b788e3dd5e15a2667). (**Mikleo**)
     * see [`cvban`](https://github.com/Xiaminou/HardcoreEmpires/wiki/cvban) and [`cvunban`](https://github.com/Xiaminou/HardcoreEmpires/wiki/cvunban).
 
 
