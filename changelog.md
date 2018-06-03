@@ -1,5 +1,21 @@
 Changelog for Hardcore Empires' server.
 
+
+***
+
+**June 3rd 2018:**
+* [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
+  * [Various bug fixes](https://git.empiresmod.com/sourcemod/DraftPick/commit/86a1d86eca04523123e715705febd21571a7435f). (**Mikleo**)
+    * Fixes no longer being squadleader after you've been assigned to a team during a draft.
+  * [Added a command to balance teams after the draft has ended](https://git.empiresmod.com/sourcemod/DraftPick/commit/86a1d86eca04523123e715705febd21571a7435f). (**Mikleo**)
+    * see [`teambalance`](https://github.com/Xiaminou/HardcoreEmpires/wiki/teambalance).
+  * [Various bug fixes](https://git.empiresmod.com/sourcemod/DraftPick/commit/ce7e24559b70836950a6e7bffed8a0ec848e5972). (**Mikleo**)
+  * [Disabled Commander Vote Opt-in during Auto-Drafts](https://git.empiresmod.com/sourcemod/DraftPick/commit/42e62b62e66ca35804da45bae760d7ec2cf500ab). (**Mikleo**)
+* [Squadcontrol](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squadcontrol)
+  * [Added a command to print information about refineries and flags](https://git.empiresmod.com/sourcemod/SquadControl/commit/f086ba1fe73a5f45c92e23ec235ff650ec4c7010). (**Mikleo**)
+    * see [`mapinfo`](https://github.com/Xiaminou/HardcoreEmpires/wiki/mapinfo).
+
+
 ***
 
 **May 27th 2018:**
