@@ -15,3 +15,8 @@ If you wish to contest a ban you can use [sourcebans' appeal page](http://xiamin
   * [`ungag`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ungag)
   * [`silence`](https://github.com/Xiaminou/HardcoreEmpires/wiki/silence)
   * [`unsilence`](https://github.com/Xiaminou/HardcoreEmpires/wiki/unsilence)
+
+***
+
+**Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
+  * [`report`](https://github.com/Xiaminou/HardcoreEmpires/wiki/report)
