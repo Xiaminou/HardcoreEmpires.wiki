@@ -62,6 +62,8 @@ Examples:
   * [`pl`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pl)
   * [`restrict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/restrict)
   * [`commcommands`](https://github.com/Xiaminou/HardcoreEmpires/wiki/commcommands)
+  * [`givewages`](https://github.com/Xiaminou/HardcoreEmpires/wiki/givewages)
+  * [`bonuswages`](https://github.com/Xiaminou/HardcoreEmpires/wiki/bonuswages)
 * Chat Tweaks:  
   * [Private Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Private-Commander-Chat)
   * [Public Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Public-Commander-Chat)
