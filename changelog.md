@@ -10,7 +10,7 @@ Changelog for Hardcore Empires' server.
     * [`ban`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ban) and [`report`](https://github.com/Xiaminou/HardcoreEmpires/wiki/report) are now automatically sent to [our discord](https://discordapp.com/invite/dCtKTVf).
 * [Squadcontrol](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squadcontrol)
   * [Added a command to donate your wages to another player](https://git.empiresmod.com/sourcemod/SquadControl/commit/2b331c5c97d0bb3ad25f25044ce087d8c83367ec). (**Mikleo**)
-    * see [`givewages`](https://github.com/Xiaminou/HardcoreEmpires/wiki/givewages).
+    * see [`give`](https://github.com/Xiaminou/HardcoreEmpires/wiki/give).
   * [Added a command to donate resource to a player](https://git.empiresmod.com/sourcemod/SquadControl/commit/2b331c5c97d0bb3ad25f25044ce087d8c83367ec). (**Mikleo**)
     * see [`bonuswages`](https://github.com/Xiaminou/HardcoreEmpires/wiki/bonuswages).
   * [Added new sounds for Commander Requests](https://git.empiresmod.com/sourcemod/SquadControl/commit/2b331c5c97d0bb3ad25f25044ce087d8c83367ec). (**Mikleo**)
