@@ -1,6 +1,22 @@
 Changelog for Hardcore Empires' server.
 
+***
 
+**June 24th 2018:**
+* [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
+  * [Fixed the order in which players are picked](https://git.empiresmod.com/sourcemod/DraftPick/commit/479267e2212ae48b813d116807f23225e882baa5).
+* [Squadcontrol](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squadcontrol)
+  * [Fixed `cvban` not banning the right person](https://git.empiresmod.com/sourcemod/SquadControl/commit/7226bd713d6abe932c94f7892d1372aa0cbb871f).
+
+
+
+***
+
+**June 22nd 2018:**
+* [NCEV](https://github.com/Xiaminou/HardcoreEmpires/wiki/NCEV)
+  * [Added config files](https://git.empiresmod.com/sourcemod/no_commander_extend_vote/commit/7ba40403bd501b7b8a30e8bccc1ee08fdbbfca7e).
+    * Used to enable/disable saysounds and reset vote time when commanders are elected.
+  * [Fixed #24](https://git.empiresmod.com/sourcemod/no_commander_extend_vote/issues/24).
 ***
 
 **June 8th 2018:**
