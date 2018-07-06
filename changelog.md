@@ -2,6 +2,12 @@ Changelog for Hardcore Empires' server.
 
 ***
 
+**July 1st 2018:**
+* [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
+  * [Assign late joiners in batch instead of individual](https://git.empiresmod.com/sourcemod/DraftPick/commit/aef401af4bd3c3a66d4da298794e02950e2be017).
+
+***
+
 **June 24th 2018:**
 * [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
   * [Fixed the order in which players are picked](https://git.empiresmod.com/sourcemod/DraftPick/commit/479267e2212ae48b813d116807f23225e882baa5).
