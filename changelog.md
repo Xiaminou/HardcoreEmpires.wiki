@@ -9,7 +9,9 @@ Changelog for Hardcore Empires' server.
   * Regenerative
     * Changed `Cost` from `15` to `12`.
   * Absorbant
-    * Changed `Cost` from `4` to `10`.
+    * Changed `Cost` from `4` to `8`.
+  * Composite
+    * Changed `Cost` from `20` to `18`.
 * [vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_weapons.txt)
   * Standard ML
     * Changed `Speed` from `1600` to `2300`.
