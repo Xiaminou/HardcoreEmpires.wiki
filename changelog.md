@@ -2,6 +2,44 @@ Changelog for Hardcore Empires' server.
 
 ***
 
+**July 7th 2018:**
+* [vehicle_armor.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_armor.txt)
+  * Deflective
+    * Changed `Cost` from `18` to `16`.
+  * Regenerative
+    * Changed `Cost` from `15` to `12`.
+  * Absorbant
+    * Changed `Cost` from `4` to `10`.
+* [vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_weapons.txt)
+  * Standard ML
+    * Changed `Speed` from `1600` to `2300`.
+  * Upgraded ML
+    * Changed `Speed` from `2500` to `2800`.
+  * Heavy-Duty ML
+    * Changed `Speed` from `2650` to `3000`.
+  * Biological Warhead
+    * Changed `Speed` from `1800` to `2400`.
+  * Virulent Warhead
+    * Changed `Speed` from `1850` to `2500`.
+  * Nuclear Missile
+    * Changed `Speed` from `1000` to `1100`.
+  * Salvo ML
+    * Changed `Speed` from `1800` to `2100`.
+  * Advanced Salvo ML
+    * Changed `Speed` from `1800` to `2200`.
+  * Guided ML
+    * Changed `Speed` from `1400` to `2000`.
+  * TOW Guided ML
+    * Changed `Speed` from `1550` to `2100`.
+  * Salvo Homing ML
+    * Changed `Speed` from `1400` to `2300`.
+* [weapon_emp_imp_rpg.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_imp_rpg.txt)
+  * Changed `Velocity` from `1800` to `2000`.
+* [weapon_emp_nf_rpg.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_nf_rpg.txt)
+  * Changed `Velocity` from `1800` to `2000`.
+
+***
+
 **July 1st 2018:**
 * [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
   * [Assign late joiners in batch instead of individual](https://git.empiresmod.com/sourcemod/DraftPick/commit/aef401af4bd3c3a66d4da298794e02950e2be017).
