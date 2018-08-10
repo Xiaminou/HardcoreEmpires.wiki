@@ -24,12 +24,6 @@ Changelog for Hardcore Empires' server.
 
 ***
 
-**August 5th 2018:**
-* [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
-  * [Implemented a wait-music playlist that randomly picks a music for each round](https://git.empiresmod.com/sourcemod/DraftPick/commit/d0abef3161552a830abc24b79b2fb10f545f0244).
-
-***
-
 **July 29th 2018:**
 * [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
   * [fixed an issue preventing players from joining teams](https://git.empiresmod.com/sourcemod/DraftPick/commit/cf3c06ba186b3139d644a9c564c7b0135714a78e).
