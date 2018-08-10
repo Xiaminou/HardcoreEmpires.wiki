@@ -2,6 +2,40 @@ Changelog for Hardcore Empires' server.
 
 ***
 
+**August 8th 2018:**
+* [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
+  * [Various fixes](https://git.empiresmod.com/sourcemod/DraftPick/commit/5ea0b4a0a5e833a0ee56b817308072158a294467).
+
+***
+
+**August 6th 2018:**
+* [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
+  * [Various fixes](https://git.empiresmod.com/sourcemod/DraftPick/commit/d68240228946c6f248b589f1f2ac587a91b6174f).
+
+***
+
+**August 5th 2018:**
+* [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
+  * [Implemented a wait-music playlist that randomly picks a music for each round](https://git.empiresmod.com/sourcemod/DraftPick/commit/d0abef3161552a830abc24b79b2fb10f545f0244).
+  * [Various fixes](https://git.empiresmod.com/sourcemod/DraftPick/commit/41a900bf406a223e769c9a0552c4ed25cfff9f42).
+  * [Various fixes](https://git.empiresmod.com/sourcemod/DraftPick/commit/0a5566625f2d1402031037f87b63b36b09899d65).
+  * [Various fixes](https://git.empiresmod.com/sourcemod/DraftPick/commit/7c1f4d57f64bd91df7936018f7b4c509d6b7aa5f).
+  * [Various fixes](https://git.empiresmod.com/sourcemod/DraftPick/commit/fcf38f252afbd9259cebe62788db69264d8199ef).
+
+***
+
+**August 5th 2018:**
+* [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
+  * [Implemented a wait-music playlist that randomly picks a music for each round](https://git.empiresmod.com/sourcemod/DraftPick/commit/d0abef3161552a830abc24b79b2fb10f545f0244).
+
+***
+
+**July 29th 2018:**
+* [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
+  * [fixed an issue preventing players from joining teams](https://git.empiresmod.com/sourcemod/DraftPick/commit/cf3c06ba186b3139d644a9c564c7b0135714a78e).
+
+***
+
 **July 7th 2018:**
 * [vehicle_armor.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_armor.txt)
   * Deflective
