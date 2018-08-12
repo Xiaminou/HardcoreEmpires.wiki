@@ -2,6 +2,21 @@ Changelog for Hardcore Empires' server.
 
 ***
 
+**August 12th 2018:**
+* [emp_isle](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_isle)
+  * Changed the middle resource node's `ResourceSecond` from `2` to `1`.
+    * Changes `Total ResourceSecond` from `15` to `14`.
+  * Changed `min_players` from `14` to `26`.
+  * Changed `max_players` from `32` to `52`.
+  * Changed `emp_sv_reinforcement_multiplier_nf` from `0.906` to `1.506`.
+    * Changes Northern Faction's tickets from `181` to `301`.
+  * Changed `emp_sv_reinforcement_multiplier_be` from `0.906` to `1.506`.
+    * Changes Brenodi Empire's tickets from `181` to `301`.
+  * Changed `emp_sv_refinery_multiplier from `1` to `2`.
+    * Changes `Total ResourceSecond` from `14` to `28`.
+
+***
+
 **August 8th 2018:**
 * [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
   * [Various fixes](https://git.empiresmod.com/sourcemod/DraftPick/commit/5ea0b4a0a5e833a0ee56b817308072158a294467).
@@ -10,7 +25,7 @@ Changelog for Hardcore Empires' server.
 
 **August 6th 2018:**
 * [Draftpick](https://github.com/Xiaminou/HardcoreEmpires/wiki/Draftpick)
-  * [Various fixes](https://git.empiresmod.com/sourcemod/DraftPick/commit/d68240228946c6f248b589f1f2ac587a91b6174f).
+  * [Various fixes](https://git.empiresmod.com/sourcemod/DraftPick/commit/5ea0b4a0a5e833a0ee56b817308072158a294467).
 
 ***
 
