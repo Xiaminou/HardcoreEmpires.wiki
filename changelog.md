@@ -14,6 +14,19 @@ Changelog for Hardcore Empires' server.
     * Changes Brenodi Empire's tickets from `181` to `301`.
   * Changed `emp_sv_refinery_multiplier` from `1` to `2`.
     * Changes `Total ResourceSecond` from `14` to `28`.
+* [emp_fuel](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_fuel)
+  * Changed the middle capture point's `ResourceSecond` from `1` to `0`.
+  * Changed the middle capture point's `PlayerRequiredNF` from `2` to `3`.
+  * Changed the middle capture point's `PlayerRequiredImp` from `2` to `3`.
+    * Changes `Total ResourceSecond` from `25` to `24`.
+  * Changed the middle capture point's `MaximumReinforcement` from `150` to `100`.
+  * Changed `emp_sv_reinforcement_multiplier_nf` from `0.466` to `0.619`.
+    * Changes Northern Faction's tickets from `151` to `201`.
+  * Changed `emp_sv_reinforcement_multiplier_be` from `0.466` to `0.619`.
+    * Changes Brenodi Empire's tickets from `151` to `201`.
+
+* [emp_raiders](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_raiders)
+  * Changed `min_players` from `32` to `26`.
 
 ***
 
