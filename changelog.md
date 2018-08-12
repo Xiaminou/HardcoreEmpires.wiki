@@ -12,7 +12,7 @@ Changelog for Hardcore Empires' server.
     * Changes Northern Faction's tickets from `181` to `301`.
   * Changed `emp_sv_reinforcement_multiplier_be` from `0.906` to `1.506`.
     * Changes Brenodi Empire's tickets from `181` to `301`.
-  * Changed `emp_sv_refinery_multiplier from `1` to `2`.
+  * Changed `emp_sv_refinery_multiplier` from `1` to `2`.
     * Changes `Total ResourceSecond` from `14` to `28`.
 
 ***
