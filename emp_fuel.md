@@ -13,6 +13,16 @@
 
 **Changelog:**
 
+**August 12th 2018:**
+  * Changed the middle capture point's `ResourceSecond` from `1` to `0`.
+  * Changed the middle capture point's `PlayerRequiredNF` from `2` to `3`.
+  * Changed the middle capture point's `PlayerRequiredImp` from `2` to `3`.
+    * Changes `Total ResourceSecond` from `25` to `24`.
+  * Changed the middle capture point's `MaximumReinforcement` from `150` to `100`.
+  * Changed `emp_sv_reinforcement_multiplier_nf` from `0.466` to `0.619`.
+    * Changes Northern Faction's tickets from `151` to `201`.
+  * Changed `emp_sv_reinforcement_multiplier_be` from `0.466` to `0.619`.
+    * Changes Brenodi Empire's tickets from `151` to `201`.
 
 **May 24th 2018:**
   * Changed the north-eastern resource node's `ResourcesSecond` from `4` to `3`.
