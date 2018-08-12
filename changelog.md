@@ -24,7 +24,6 @@ Changelog for Hardcore Empires' server.
     * Changes Northern Faction's tickets from `151` to `201`.
   * Changed `emp_sv_reinforcement_multiplier_be` from `0.466` to `0.619`.
     * Changes Brenodi Empire's tickets from `151` to `201`.
-
 * [emp_raiders](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_raiders)
   * Changed `min_players` from `32` to `26`.
 
