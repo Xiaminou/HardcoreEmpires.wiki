@@ -16,7 +16,20 @@ Changelog for Hardcore Empires' server.
     * Changed `ProneSpread` from `0.002` to `0.004`.
   * Northern Faction's Assault Rifle:
     * Changed `Falloff` from `3000` to `3500`.
-
+  * Brenodi Empire's Pistol 1:
+    * Changed `MeleeDamage` from `70` to `40`.
+    * Changed `MeleeCycleTime` from `0.5` to `0.4`.
+  * Northern Faction's Pistol:
+    * Changed `MeleeDamage` from `70` to `40`.
+    * Changed `MeleeCycleTime` from `0.5` to `0.4`.
+  * Brenodi Empire's SMG 1:
+    * Changed `MeleeCycleTime` from `0.5` to `0.55`.
+  * Brenodi Empire's SMG 2:
+    * Changed `MeleeCycleTime` from `0.5` to `0.55`.
+  * Northern Faction's SMG 1:
+    * Changed `MeleeCycleTime` from `0.5` to `0.55`.
+  * Northern Faction's SMG 2:
+    * Changed `MeleeCycleTime` from `0.5` to `0.55`.
 ***
 
 **August 12th 2018:**
