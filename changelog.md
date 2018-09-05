@@ -3,7 +3,7 @@ Changelog for Hardcore Empires' server.
 ***
 
 **September 5th 2018:**
-* Scripts
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
   * Brenodi Empire's Assault Rifle:
     * Changed `Damage` from `28` to `26`.
     * Changed `CycleTime` from `0.090` to `0.095`.
