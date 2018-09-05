@@ -4,7 +4,7 @@ All scripts changes can be found [on this github](https://github.com/Xiaminou/Ha
 
 
 ***
-**weapon_emp_imp_rifle1.txt**
+**[weapon_emp_imp_rifle1.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_imp_rifle1.txt)**
 * **September 5th 2018:**
     * Changed `Damage` from `28` to `26`.
     * Changed `CycleTime` from `0.090` to `0.095`.
@@ -13,14 +13,14 @@ All scripts changes can be found [on this github](https://github.com/Xiaminou/Ha
     * Changed `ProneSpread` from `0.002` to `0.003`.
 
 ***
-**weapon_emp_imp_rifle2.txt**
+**[weapon_emp_imp_rifle2.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_imp_rifle2.txt)**
 * **September 5th 2018:**
     * Changed `Damage` from `21` to `23`.
     * Changed `MinimalDamage` from `16` to `17`.
     * Changed `ProneSpread` from `0.002` to `0.004`.
 
 ***
-**weapon_emp_nf_rifle1.txt**
+**[weapon_emp_nf_rifle.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_nf_rifle.txt)**
 * **September 5th 2018:**
   * Northern Faction's Assault Rifle:
     * Changed `Falloff` from `3000` to `3500`.
