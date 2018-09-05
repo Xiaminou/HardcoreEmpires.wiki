@@ -2,6 +2,23 @@ Changelog for Hardcore Empires' server.
 
 ***
 
+**September 5th 2018:**
+* Scripts
+  * Brenodi Empire's Assault Rifle:
+    * Changed `Damage` from `28` to `26`.
+    * Changed `CycleTime` from `0.090` to `0.095`.
+    * Changed `MinimalDamage` from `22` to `19`.
+    * Changed `DuckingSpread` from `0.003` to `0.004`.
+    * Changed `ProneSpread` from `0.002` to `0.003`.
+  * Brenodi Empire's Heavy Rifle:
+    * Changed `Damage` from `21` to `23`.
+    * Changed `MinimalDamage` from `16` to `17`.
+    * Changed `ProneSpread` from `0.002` to `0.004`.
+  * Northern Faction's Assault Rifle:
+    * Changed `Falloff` from `3000` to `3500`.
+
+***
+
 **August 12th 2018:**
 * [emp_isle](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_isle)
   * Changed the middle resource node's `ResourceSecond` from `2` to `1`.
