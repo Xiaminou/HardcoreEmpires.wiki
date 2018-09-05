@@ -31,6 +31,7 @@ Changelog for Hardcore Empires' server.
   * Northern Faction's SMG 2:
     * Changed `MeleeCycleTime` from `0.5` to `0.55`.
 
+
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
   * [vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_weapons.txt)
     * Guided ML
