@@ -4,36 +4,33 @@ Changelog for Hardcore Empires' server.
 
 **September 5th 2018:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
-  * Brenodi Empire's Assault Rifle:
+  * Brenodi Empire's Assault Rifle ([weapon_emp_imp_rifle1.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_imp_rifle1.txt))
     * Changed `Damage` from `28` to `26`.
     * Changed `CycleTime` from `0.090` to `0.095`.
     * Changed `MinimalDamage` from `22` to `19`.
     * Changed `DuckingSpread` from `0.003` to `0.004`.
     * Changed `ProneSpread` from `0.002` to `0.003`.
-  * Brenodi Empire's Heavy Rifle:
+  * Brenodi Empire's Heavy Rifle ([weapon_emp_imp_rifle2.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_imp_rifle2.txt))
     * Changed `Damage` from `21` to `23`.
     * Changed `MinimalDamage` from `16` to `17`.
     * Changed `ProneSpread` from `0.002` to `0.004`.
-  * Northern Faction's Assault Rifle:
+  * Northern Faction's Assault Rifle ([weapon_emp_nf_rifle.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_nf_rifle.txt))
     * Changed `Falloff` from `3000` to `3500`.
-  * Brenodi Empire's Pistol 1:
+  * Brenodi Empire's Pistol 1 ([weapon_emp_imp_pistol1.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_imp_pistol1.txt))
     * Changed `MeleeDamage` from `70` to `40`.
     * Changed `MeleeCycleTime` from `0.5` to `0.4`.
-  * Northern Faction's Pistol:
+  * Northern Faction's Pistol ([weapon_emp_nf_pistol.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_nf_pistol.txt))
     * Changed `MeleeDamage` from `70` to `40`.
     * Changed `MeleeCycleTime` from `0.5` to `0.4`.
-  * Brenodi Empire's SMG 1:
+  * Brenodi Empire's SMG 1 ([weapon_emp_imp_smg1.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_imp_smg1.txt))
     * Changed `MeleeCycleTime` from `0.5` to `0.55`.
-  * Brenodi Empire's SMG 2:
+  * Brenodi Empire's SMG 2 ([weapon_emp_imp_smg2.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_imp_smg2.txt))
     * Changed `MeleeCycleTime` from `0.5` to `0.55`.
-  * Northern Faction's SMG 1:
+  * Northern Faction's SMG 1 ([weapon_emp_nf_smg1.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_nf_smg1.txt))
     * Changed `MeleeCycleTime` from `0.5` to `0.55`.
-  * Northern Faction's SMG 2:
+  * Northern Faction's SMG 2 ([weapon_emp_nf_smg2.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_nf_smg2.txt))
     * Changed `MeleeCycleTime` from `0.5` to `0.55`.
-
-
-* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
-  * [vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_weapons.txt)
+  * Vehicle Weapons ([vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_weapons.txt))
     * Guided ML
       * Changed `Damage` from `70` to `66`.
     * TOW Guided ML
