@@ -30,6 +30,18 @@ Changelog for Hardcore Empires' server.
     * Changed `MeleeCycleTime` from `0.5` to `0.55`.
   * Northern Faction's SMG 2:
     * Changed `MeleeCycleTime` from `0.5` to `0.55`.
+
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * [vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_weapons.txt)
+    * Guided ML
+      * Changed `Damage` from `70` to `66`.
+    * TOW Guided ML
+      * Changed `Damage` from `75` to `70`.
+    * Homing ML
+      * Changed `Cycle Time` from `1.0` to `1.1`.
+      * Changed `Lock On Time` from `0.55` to `0.4`.
+    * Improved Homing ML
+      * Changed `Cycle Time` from `1.0` to `1.1`.
 ***
 
 **August 12th 2018:**
