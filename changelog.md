@@ -18,27 +18,6 @@ Changelog for Hardcore Empires' server.
     * Changed `TimeToNeutral` from `10` to `5`.
     * Changed `PlayerRequiredNF` from `2` to `1`.
     * Changed `PlayerRequiredImp` from `2` to `1`.
-* [emp_king](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_king)
-  * Capture Point: Tunnel: West
-    * Changed `PlayerRequiredNF` from `1` to `2`.
-    * Changed `PlayerRequiredImp` from `1` to `2`.
-  * Capture Point: Tunnel: North
-    * Changed `PlayerRequiredNF` from `1` to `2`.
-    * Changed `PlayerRequiredImp` from `1` to `2`.
-  * Capture Point: City: Flood Control
-    * Changed `TimeToNeutral` from `15` to `10`.
-  * Capture Point: City: Mainframe
-    * Changed `TimeToNeutral` from `15` to `10`.
-  * Capture Point: City: Refinery
-    * Changed `PlayerRequiredNF` from `3` to `2`.
-    * Changed `PlayerRequiredImp` from `3` to `2`.
-  * Capture Point: City: Headquarters
-    * Changed `TimeToCap` from `15` to `20`.
-    * Changed `PlayerRequiredNF` from `3` to `4`.
-    * Changed `PlayerRequiredImp` from `3` to `4`.
-  * Capture Point: Tower: Garrison
-    * Changed `PlayerRequiredNF` from `2` to `3`.
-    * Changed `PlayerRequiredImp` from `2` to `3`.
 * [emp_silo](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_silo)
   * Capture Point: City: Silo Control
     * Changed `TimeToNeutral` from `5` to `10`.
