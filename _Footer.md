@@ -1,1 +1,0 @@
-Squadcontrol's Commands:
