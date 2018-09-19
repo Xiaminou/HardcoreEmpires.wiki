@@ -4,4 +4,9 @@ Syntax: `/skills @"squad"`
 _Where "squad" is any letter._
 
 Additionally you can use `/skills` to view your own squad's skills.  
+
+Examples:
+* `/skills @a` will show you the skills of each member of alpha squad.
+* `/skills` will show you the skills of each member of your squad.
+
 Alternatively you can use [SquadControl](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squadcontrol)'s [Main Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Main-Menu).
