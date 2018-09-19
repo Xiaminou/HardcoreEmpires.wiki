@@ -5,7 +5,7 @@
   * `"player"` can be partial or full name.
 * `/sl`  
 ***
-Examples: 
+**Examples:** 
 * `/sl Oktay` will vote for Oktay to become Squad Leader.
 * `/sl` will vote for yourself to become Squad Leader.
 ***  
