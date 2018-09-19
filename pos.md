@@ -4,4 +4,9 @@ Syntax: `/pos @"squad"`
 _Where "squad" is any letter._
 
 Additionally you can use `/pos` to view your own squad's skills.  
+
+Examples:
+* `/pos @a` will show you the position of each member of alpha squad.
+* `/pos` will show you the position of each member of your squad.
+
 Alternatively you can use [SquadControl](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squadcontrol)'s [Main Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Main-Menu).
