@@ -2,8 +2,10 @@
 ***
 **Notes:**
 * As long as you are the acting Commander you will ignore chassis restrictions. You can leave the Command Vehicle to build a vehicle as long as no one else enters the Command Vehicle.
-* Privilege levels are not reset when the acting Commander changes.
-* To view the current restriction levels use [`restrictions`](https://github.com/Xiaminou/HardcoreEmpires/wiki/restrictions)
+* Privilege levels and chassis restrictions are not reset when the acting Commander changes.
+* To change chassis restrictions use [`restrict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/restrict).
+* To remove (reset to default) a chassis restriction use [`unrestrict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/unrestrict).
+* To view the current restriction levels use [`restrictions`](https://github.com/Xiaminou/HardcoreEmpires/wiki/restrictions).
 * To reset all privilege and restriction levels use [`rr`](https://github.com/Xiaminou/HardcoreEmpires/wiki/rr).
 ***
 **Syntax:** 
