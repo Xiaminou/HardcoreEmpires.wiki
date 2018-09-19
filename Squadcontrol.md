@@ -16,6 +16,7 @@
 * [`speclisten`](https://github.com/Xiaminou/HardcoreEmpires/wiki/speclisten)
 * [`pl`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pl)
 * [`restrict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/restrict)
+* [`unrestrict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/unrestrict)
 * [`commcommands`](https://github.com/Xiaminou/HardcoreEmpires/wiki/commcommands)
 * [`give`](https://github.com/Xiaminou/HardcoreEmpires/wiki/give)
 * [`bonuswages`](https://github.com/Xiaminou/HardcoreEmpires/wiki/bonuswages)
