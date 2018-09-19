@@ -1,6 +1,6 @@
 Hardcore Empires features some major changes to Empires' economic balance such as, reduced wages, removed increased refinery income per player and persistent tank carcasses.
 
-Refineries income have been standardized across all the maps to best fit the player counts each map was designed for.
+Resource Nodes have been standardized across all the maps to best fit the player counts each map was designed for.
 It also features many other balance changes which I felt were necessary to fit the new economy, removed Upgraded Grenadier RPG researches being one of the most important.
 
 Tickets have also been reduced on most map and standardized so that teams who use too many tickets are punished, you can no longer rush 50 tickets worth of jeeps into the enemy without it having an impact on your team.
