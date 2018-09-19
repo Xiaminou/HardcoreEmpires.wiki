@@ -5,6 +5,8 @@
 **Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
 * [`assign`](https://github.com/Xiaminou/HardcoreEmpires/wiki/Assign)
 * [`move`](https://github.com/Xiaminou/HardcoreEmpires/wiki/move)
+* [`attack`](https://github.com/Xiaminou/HardcoreEmpires/wiki/attack)
+* [`abort`](https://github.com/Xiaminou/HardcoreEmpires/wiki/abort)
 * [`pos`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pos)
 * [`squadinfo`](https://github.com/Xiaminou/HardcoreEmpires/wiki/squadinfo)
 * [`skills`](https://github.com/Xiaminou/HardcoreEmpires/wiki/skills)
@@ -17,9 +19,13 @@
 * [`pl`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pl)
 * [`restrict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/restrict)
 * [`unrestrict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/unrestrict)
+* [`restrictions`](https://github.com/Xiaminou/HardcoreEmpires/wiki/restrictions)
+* [`rr`](https://github.com/Xiaminou/HardcoreEmpires/wiki/rr)
 * [`commcommands`](https://github.com/Xiaminou/HardcoreEmpires/wiki/commcommands)
 * [`give`](https://github.com/Xiaminou/HardcoreEmpires/wiki/give)
 * [`bonuswages`](https://github.com/Xiaminou/HardcoreEmpires/wiki/bonuswages)
+* [`mapinfo`](https://github.com/Xiaminou/HardcoreEmpires/wiki/mapinfo)
+* [`setspawn`](https://github.com/Xiaminou/HardcoreEmpires/wiki/setspawn)
 
 **Chat Tweaks:**
 * [Private Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Private-Commander-Chat)
