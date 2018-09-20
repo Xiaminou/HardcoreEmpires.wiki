@@ -1,6 +1,6 @@
 `move` is a chat command added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol), it allows Commanders and Squad Leaders to give move orders.
 `move` also moves the targeted players' view to where the move order is.  
-Alternatively you can use [`freelook`](https://github.com/Xiaminou/HardcoreEmpires/wiki/freelook) to navigate the map and then use `move` to give the order where you're looking.
+Alternatively you can use [`freelook`](https://github.com/Xiaminou/HardcoreEmpires/wiki/freelook) to navigate the map and then use `move` to give the order where you're aiming.
 ***
 **Syntax:**
 * `/move @"squad" "coordinates"-"digit"`  
