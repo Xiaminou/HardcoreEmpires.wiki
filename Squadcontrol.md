@@ -27,6 +27,13 @@
 * [`mapinfo`](https://github.com/Xiaminou/HardcoreEmpires/wiki/mapinfo)
 * [`setspawn`](https://github.com/Xiaminou/HardcoreEmpires/wiki/setspawn)
 
+**Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
+* [`hudsay`](https://github.com/Xiaminou/HardcoreEmpires/wiki/hudsay)
+* [`reloadhints`](https://github.com/Xiaminou/HardcoreEmpires/wiki/reloadhints)
+* [`speaktoall`](https://github.com/Xiaminou/HardcoreEmpires/wiki/speaktoall)
+* [`cvban`](https://github.com/Xiaminou/HardcoreEmpires/wiki/cvban)
+* [`cvunban`](https://github.com/Xiaminou/HardcoreEmpires/wiki/cvunban)
+
 **Chat Tweaks:**
 * [Private Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Private-Commander-Chat)
 * [Public Commander Chat](https://github.com/Xiaminou/Empires-Server-Config/wiki/Public-Commander-Chat)
