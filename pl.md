@@ -16,6 +16,7 @@
     * By default all chassis have a privilege level of 1.
 * `/pl "player"`  
   * `"player"` can be partial or full name.  
+* `/pl`  
 ***
 **Examples:**  
 * `/pl Mr. 5` will give **Mr. X.** a privilege level of **5**.  
