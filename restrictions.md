@@ -1,4 +1,4 @@
-`unrestrict` is a chat command added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol), it allows players to see restricted chassis and privilege levels.
+`restrictions` is a chat command added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol), it allows players to see restricted chassis and privilege levels.
 ***
 **Notes:**
 * As long as you are the acting Commander you will ignore chassis restrictions. You can leave the Command Vehicle to build a vehicle as long as no one else enters the Command Vehicle.
