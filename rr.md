@@ -13,3 +13,4 @@
 ***
 **Examples:**  
 * `/rr` will reset (default to 1) privilege levels and chassis restrictions.
+  * You must be commander to use this command.
