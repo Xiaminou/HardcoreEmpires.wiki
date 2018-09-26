@@ -1,5 +1,131 @@
 Changelog for Hardcore Empires' server.
 
+
+***
+**September 27th 2018:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Carcass Recycling
+    * Artillery Tank ([vehicle_imp_arty_tank.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_imp_arty_tank.txt))
+      * Changed `Recycling Max CarcassHealth` from `200` to `175`
+    * Heavy Tank ([vehicle_imp_heavy_tank.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_imp_heavy_tank.txt))
+      * Changed `Recycling Max CarcassHealth` from `240` to `200`
+    * Medium Tank ([vehicle_imp_med_tank.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_imp_med_tank.txt))
+      * Changed `Recycling Max CarcassHealth` from `160` to `150`
+    * Artillery Tank ([vehicle_nf_arty_tank.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_nf_arty_tank.txt))
+      * Changed `Recycling Max CarcassHealth` from `200` to `175`
+    * Heavy Tank ([vehicle_nf_heavy_tank.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_nf_heavy_tank.txt))
+      * Changed `Recycling Max CarcassHealth` from `240` to `200`
+    * Medium Tank ([vehicle_nf_med_tank.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_nf_med_tank.txt))
+      * Changed `Recycling Max CarcassHealth` from `160` to `150`
+  * Vehicle Engines ([vehicle_engines.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_engines.txt))
+    * APC
+      * Standard Engine
+        * Changed `Cost` from `20` to `10`.
+        * Changed `Horsepower` from `700` to `1000`.
+      * Gas Turbine
+        * Changed `Horsepower` from `1050` to `1250`.
+        * Changed `Heat Output At Idle` from `1` to `2`.
+        * Changed `Heat Dissipation` from `7` to `8`.
+      * 3 Phase Electric
+        * Changed `Horsepower` from `1050` to `1250`.
+        * Changed `Heat Output At Idle` from `2` to `1`.
+        * Changed `Heat Dissipation` from `8` to `7`.
+      * Fission Reactor
+        * Changed `Horsepower` from `910` to `1150`.
+        * Changed `Heat Output At Max` from `-1` to `0`.
+        * Changed `Heat Dissipation` from `5` to `6`.
+      * Bio Diesel
+        * Changed `Horsepower` from `840` to `1100`.
+        * Changed `Heat Output At Idle` from `1` to `2`.
+        * Changed `Heat Dissipation` from `6` to `7`.
+      * Advanced Coolant Based
+        * Changed `Horsepower` from `1190` to `1350`.
+        * Changed `Heat Output At Max` from `6` to `7`.
+    * Light Tank / AFV
+      * Standard Engine
+        * Changed `Cost` from `30` to `20`.
+      * Gas Turbine
+        * Changed `Cost` from `20` to `30`.
+        * Changed `Heat Output At Idle` from `1` to `2`.
+        * Changed `Heat Dissipation` from `7` to `8`.
+      * 3 Phase Electric
+        * Changed `Cost` from `30` to `40`.
+        * Changed `Heat Output At Idle` from `2` to `1`.
+        * Changed `Heat Dissipation` from `8` to `7`.
+      * Fission Reactor
+        * Changed `Cost` from `10` to `30`.
+        * Changed `Heat Output At Max` from `-1` to `0`.
+        * Changed `Heat Dissipation` from `5` to `6`.
+      * Bio Diesel
+        * Changed `Cost` from `20` to `25`.
+        * Changed `Heat Output At Idle` from `1` to `2`.
+        * Changed `Heat Dissipation` from `6` to `7`.
+      * Advanced Coolant Based
+        * Changed `Cost` from `30` to `40`.
+    * Medium Tank
+      * Gas Turbine
+        * Changed `Cost` from `20` to `40`.
+        * Changed `Heat Output At Idle` from `1` to `2`.
+        * Changed `Heat Dissipation` from `8` to `9`.
+      * 3 Phase Electric
+        * Changed `Cost` from `30` to `50`.
+        * Changed `Heat Output At Idle` from `2` to `1`.
+        * Changed `Heat Dissipation` from `9` to `8`.
+      * Fission Reactor
+        * Changed `Cost` from `10` to `40`.
+        * Changed `Heat Output At Max` from `-1` to `0`.
+        * Changed `Heat Dissipation` from `6` to `7`.
+      * Bio Diesel
+        * Changed `Cost` from `20` to `35`.
+        * Changed `Heat Output At Idle` from `1` to `2`.
+        * Changed `Heat Dissipation` from `7` to `8`.
+      * Advanced Coolant Based
+        * Changed `Cost` from `30` to `50`.
+    * Heavy Tank
+      * Standard Engine
+        * Changed `Cost` from `30` to `40`.
+      * Gas Turbine
+        * Changed `Cost` from `20` to `60`.
+        * Changed `Heat Output At Idle` from `1` to `2`.
+        * Changed `Heat Dissipation` from `9` to `10`.
+      * 3 Phase Electric
+        * Changed `Cost` from `30` to `80`.
+        * Changed `Heat Output At Idle` from `2` to `1`.
+        * Changed `Heat Dissipation` from `10` to `9`.
+      * Fission Reactor
+        * Changed `Cost` from `10` to `60`.
+        * Changed `Heat Output At Max` from `-1` to `0`.
+        * Changed `Heat Dissipation` from `7` to `8`.
+      * Bio Diesel
+        * Changed `Cost` from `20` to `50`.
+        * Changed `Heat Output At Idle` from `1` to `2`.
+        * Changed `Heat Dissipation` from `8` to `9`.
+      * Advanced Coolant Based
+        * Changed `Cost` from `30` to `80`.
+    * Artillery
+      * Standard Engine
+        * Changed `Cost` from `30` to `40`.
+        * Changed `Heat Dissipation` from `5` to `6`.
+      * Gas Turbine
+        * Changed `Cost` from `20` to `60`.
+        * Changed `Heat Output At Idle` from `1` to `2`.
+        * Changed `Heat Dissipation` from `8` to `9`.
+      * 3 Phase Electric
+        * Changed `Cost` from `40` to `80`.
+        * Changed `Heat Output At Idle` from `2` to `1`.
+        * Changed `Heat Dissipation` from `9` to `8`.
+      * Fission Reactor
+        * Changed `Cost` from `10` to `60`.
+      * Bio Diesel
+        * Changed `Cost` from `20` to `50`.
+        * Changed `Heat Output At Idle` from `1` to `2`.
+        * Changed `Heat Dissipation` from `7` to `8`.
+      * Advanced Coolant Based
+        * Changed `Cost` from `30` to `80`.
+        * Changed `Heat Output At Max` from `8` to `5`.
+
+
+
 ***
 **September 17th 2018:**
 * [emp_coast](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_coast)
