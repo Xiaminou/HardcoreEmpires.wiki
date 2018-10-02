@@ -1,6 +1,14 @@
 Changelog for Hardcore Empires' server.
 
-
+***
+**October 1st 2018:**
+* Updated to 2.15.10
+  * [Changelog](https://wiki.empiresmod.com/Version/2.15.x)
+    * New Variables:
+      * Changed `emp_sv_player_revive_health_penalty` from `100` to `50`.
+        * Players now get revived with 50% HP.
+      * Changed `emp_sv_player_revive_stamina_penalty` from `100` to `0`.
+        * Players now get revive without stamina.
 ***
 **September 27th 2018:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
