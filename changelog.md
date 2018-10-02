@@ -10,6 +10,75 @@ Changelog for Hardcore Empires' server.
       * Changed `emp_sv_player_revive_stamina_penalty` from `100` to `0`.
         * Players now get revive without stamina.
 ***
+**September 29th 2018:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Vehicle Engines ([vehicle_engines.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_engines.txt))
+    * APC
+      * Standard Engine
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+      * Gas Turbine
+        * Changed `Horsepower Health Modifier` from `0.25` to `0`.
+      * 3 Phase Electric
+        * Changed `Horsepower Health Modifier` from `0` to `0.5`.
+      * Fission Reactor
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+      * Bio Diesel
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+      * Advanced Coolant Based
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+    * Light Tank / AFV
+      * Standard Engine
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+      * Gas Turbine
+        * Changed `Horsepower Health Modifier` from `0.25` to `0`.
+      * 3 Phase Electric
+        * Changed `Horsepower Health Modifier` from `0` to `0.5`.
+      * Fission Reactor
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+      * Bio Diesel
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+      * Advanced Coolant Based
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+    * Medium Tank
+      * Standard Engine
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+      * Gas Turbine
+        * Changed `Horsepower Health Modifier` from `0.25` to `0`.
+      * 3 Phase Electric
+        * Changed `Horsepower Health Modifier` from `0` to `0.5`.
+      * Fission Reactor
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+      * Bio Diesel
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+      * Advanced Coolant Based
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+    * Heavy Tank
+      * Standard Engine
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+      * Gas Turbine
+        * Changed `Horsepower Health Modifier` from `0.25` to `0`.
+      * 3 Phase Electric
+        * Changed `Horsepower Health Modifier` from `0` to `0.5`.
+      * Fission Reactor
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+      * Bio Diesel
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+      * Advanced Coolant Based
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+    * Artillery
+      * Standard Engine
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+      * Gas Turbine
+        * Changed `Horsepower Health Modifier` from `0.25` to `0`.
+      * 3 Phase Electric
+        * Changed `Horsepower Health Modifier` from `0` to `0.5`.
+      * Fission Reactor
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+      * Bio Diesel
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+      * Advanced Coolant Based
+        * Changed `Horsepower Health Modifier` from `0` to `0.25`.
+***
 **September 27th 2018:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
   * Carcass Recycling
