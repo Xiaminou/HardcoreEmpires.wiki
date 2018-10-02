@@ -9,6 +9,57 @@ Changelog for Hardcore Empires' server.
         * Players now get revived with 50% HP.
       * Changed `emp_sv_player_revive_stamina_penalty` from `100` to `0`.
         * Players now get revive without stamina.
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Max Ammo ([max_ammo.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/max_ammo.txt))
+    * Scout
+      * Changed `AMMO_GRENADE` from `2` to `3`.
+        * Changes Scout's maximum concussion grenades from 2 to 3.
+      * Changed `SPAWN_AMMO_GRENADE` from `2` to `3`.
+      * Changed `AMMO_SMG2` from `105` to `140`.
+      * Changed `SPAWN_AMMO_SMG2` from `105` to `140`.
+      * Changed `AMMO_50CAL` from `60` to `80`.
+        * Changes SMG3's maximum ammo from 60 to 80.
+      * Changed `SPAWN_AMMO_50CAL` from `60` to `80`.
+      * Changed `AMMO_RIFLE` from `15` to `20`.
+        * Changes Scout's Sniper Rifle maximum ammo from 15 to 20.
+      * Changed `SPAWN_AMMO_RIFLE` from `15` to `20`.
+    * Rifleman
+      * Changed `AMMO_GRENADE` from `2` to `3`.
+        * Changes Rifleman's maximum HE grenades from 2 to 3.
+      * Changed `SPAWN_AMMO_GRENADE` from `2` to `3`.
+      * Changed `AMMO_SMG2` from `120` to `160`.
+        * Changes Rifleman's BE Heavy Rifle maximum ammo from 120 to 160.
+      * Changed `SPAWN_AMMO_SMG2` from `120` to `160`.
+      * Changed `AMMO_50CAL` from `60` to `80`.
+        * Changes SMG3's maximum ammo from 60 to 80.
+      * Changed `SPAWN_AMMO_50CAL` from `60` to `80`.
+    * Grenadier
+      * Changed `AMMO_BUCKSHOT` from `12` to `24`.
+        * Changes Grenadier's maximum NF Shot pistol ammo from 12 to 24.
+      * Changed `SPAWN_AMMO_BUCKSHOT` from `12` to `24`.
+  * Infantry Resistances ([infantry_resists.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/infantry_resists.txt))
+    * Rifleman
+      * Changed `InfantryBulletResist` from `0.26` to `0.10`.
+  * Brenodi Empire's Assault Rifle ([weapon_emp_imp_rifle1.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_imp_rifle1.txt))
+    * Changed `Damage` from `28` to `25`.
+    * Changed `AccuracyUpgradeModifier` from `0.90` to `0.85`.
+  * Brenodi Empire's Heavy Rifle ([weapon_emp_imp_rifle2.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_imp_rifle2.txt))
+    * Changed `AccuracyUpgradeModifier` from `0.90` to `0.85`.
+  * Northern Faction's Assault Rifle ([weapon_emp_nf_rifle.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_nf_rifle.txt))
+    * Changed `FalloffEnd` from `6500` to `6000`.
+    * Changed `DuckingSpread` from `0.005` to `0.0045`.
+    * Changed `ProneSpread` from `0.004` to `0.0035`.
+    * Changed `StandingSpreadModifier` from `0.01` to `0.015`.
+  * Northern Faction's Shot Pistol ([weapon_emp_nf_shot_pistol.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_nf_shot_pistol.txt))
+    * Changed `Damage` from `11` to `16`.
+    * Changed `CycleTime` from `0.5` to `0.6`.
+    * Changed `MinimalDamage` from `8` to `9`.
+  * Northern Faction's Shotgun ([weapon_emp_nf_shotgun.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_nf_shotgun.txt))
+    * Changed `Damage` from `12` to `17`.
+    * Changed `MinimalDamage` from `9` to `11`.
+  * Brenodi Empire's Shotgun ([weapon_emp_imp_shotgun.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/weapon_emp_imp_shotgun.txt))
+    * Changed `Damage` from `12` to `17`.
+    * Changed `MinimalDamage` from `9` to `11`.
 ***
 **September 29th 2018:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
