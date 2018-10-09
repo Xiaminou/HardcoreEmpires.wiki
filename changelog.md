@@ -1,5 +1,57 @@
 Changelog for Hardcore Empires' server.
-
+***
+**October 6th 2018:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Vehicle Armors ([vehicle_armor.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_armor.txt))
+    * Plain
+      * Changed `Damage To Heat Absorbed` from `0.02` to `0.01`.
+    * Composite
+      * Changed `Damage To Heat Absorbed` from `-0.03` to `-0.04`.
+    * Reactive
+      * Changed `Damage To Heat Absorbed` from `0.02` to `0.01`.
+    * Deflective
+      * Changed `Damage To Heat Absorbed` from `0.02` to `0.01`.
+    * Regenerative
+      * Changed `Damage To Heat Absorbed` from `0.02` to `0.01`.
+    * Absorbant
+      * Changed `Damage To Heat Absorbed` from `-0.28` to `-0.15`.
+    * Capacitive
+      * Changed `Damage To Heat Absorbed` from `0.04` to `0.02`.
+    * Commander
+      * Changed `Damage To Heat Absorbed` from `0.06` to `0.03`.
+***
+**October 3rd 2018:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Vehicle Weapons ([vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_weapons.txt))
+    * Bio Machine Gun
+      * Changed `Vehicle Bio Time` from `2.8` to `1.0`.
+  * Vehicle Armors ([vehicle_armor.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_armor.txt))
+    * Plain
+      * Changed `Angle Modifier` from `0.0` to `0.10`.
+      * Changed `Damage To Heat Absorbed` from `0.0` to `0.02`.
+    * Composite
+      * Changed `Angle Modifier` from `0.25` to `0.35`.
+      * Changed `Damage To Heat Absorbed` from `-0.05` to `-0.03`.
+    * Reactive
+      * Changed `Cost` from `15` to `18`.
+      * Changed `Angle Modifier` from `0.0` to `0.10`.
+      * Changed `Damage To Heat Absorbed` from `0.0` to `0.02`.
+    * Deflective
+      * Changed `Angle Modifier` from `0.88` to `1.0`.
+      * Changed `Damage To Heat Absorbed` from `0.0` to `0.02`.
+    * Regenerative
+      * Changed `Angle Modifier` from `0.0` to `0.10`.
+      * Changed `Damage To Heat Absorbed` from `0.0` to `0.02`.
+    * Absorbant
+      * Changed `Angle Modifier` from `0.0` to `0.10`.
+      * Changed `Damage To Heat Absorbed` from `-0.3` to `-0.28`.
+    * Capacitive
+      * Changed `Cost` from `18` to `15`.
+      * Changed `Angle Modifier` from `-0.1` to `0.08`.
+      * Changed `Damage To Heat Absorbed` from `0.02` to `0.04`.
+    * Commander
+      * Changed `Angle Modifier` from `0.0` to `0.20`.
+      * Changed `Damage To Heat Absorbed` from `0.0` to `0.06`.
 ***
 **October 1st 2018:**
 * Updated to 2.15.10
