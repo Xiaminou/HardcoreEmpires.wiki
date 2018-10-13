@@ -1,6 +1,45 @@
 Changelog for Hardcore Empires' server.
+***
 **October 9th 2018:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Infantry Resistances ([infantry_resists.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/infantry_resists.txt))
+    * Scout
+      * Changed `GeneralChemistryResist	` from `0` to `0.1`.
+    * Grenadier
+      * Changed `GeneralChemistryResist	` from `0.3` to `0.4`.
+    * Engineer
+      * Changed `GeneralChemistryResist	` from `0` to `0.1`.
+  * Buildings ([buildings.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/buildings.txt))
+    * Buildings
+      * Changed `GeneralChemistryResist` from `0.85` to `0.81`.
+    * Turrets
+      * Changed `GeneralChemistryResist` from `0.7` to `0.68`.
+  * Vehicle Weapons ([vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_weapons.txt))
+    * Grenade Launcher
+      * Changed `Damage Type` from `Explosive` to `GeneralChemistry`.
+      * Changed `Weight` from `40` to `30`.
+      * Changed `Cycle Time` from `2.5` to `2`.
+      * Changed `Explosion Radius` from `250` to `300`.
+      * Changed `Reload Time` from `6` to `5`.
+    * HE Grenade Launcher
+      * Changed `Damage Type` from `Explosive` to `GeneralChemistry`.
+      * Changed `Reload Time` from `8` to `7`.
+***
+**October 9th 2018:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Infantry Resistances ([infantry_resists.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/infantry_resists.txt))
+    * Scout
+      * Changed `APBulletResist` from `0.7` to `0.3`.
+      * Changed `BulletExplosiveResist` from `0` to `0.4`.
+    * Rifleman
+      * Changed `APBulletResist` from `0.7` to `0.3`.
+      * Changed `BulletExplosiveResist` from `0.1` to `0.5`.
+    * Grenadier
+      * Changed `APBulletResist` from `0.7` to `0.3`.
+      * Changed `BulletExplosiveResist` from `0.3` to `0.7`.
+    * Engineer
+      * Changed `APBulletResist` from `0.7` to `0.3`.
+      * Changed `BulletExplosiveResist` from `0` to `0.4`.
   * Vehicle Weapons ([vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_weapons.txt))
     * Bio Machine Gun
       * Changed `Projectile Spread` from `0.025` to `0.022`.
