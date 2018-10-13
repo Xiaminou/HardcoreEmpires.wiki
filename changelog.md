@@ -1,4 +1,32 @@
 Changelog for Hardcore Empires' server.
+**October 9th 2018:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Vehicle Weapons ([vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_weapons.txt))
+    * Bio Machine Gun
+      * Changed `Projectile Spread` from `0.025` to `0.022`.
+      * Changed `Player Bio Damage` from `5` to `2`.
+      * Changed `Player Bio Time` from `5` to `1`.
+      * Changed `Player Bio Interval` from `1` to `0.2`.
+    * Depleted Uranium MG
+      * Changed `Projectile Spread` from `0.018` to `0.015`.
+    * Depleted Uranium HMG
+      * Changed `Projectile Spread` from `0.018` to `0.014`.
+    * Plasma MG
+      * Changed `Projectile Spread` from `0.02` to `0.015`.
+    * High Energy Plasma MG
+      * Changed `Projectile Spread` from `0.015` to `0.013`.
+    * HE MG
+      * Changed `Projectile Spread` from `0.025` to `0.022`.
+      * Changed `MinimalDamage` from `8` to `10`.
+    * HE HMG
+      * Changed `Projectile Spread` from `0.025` to `0.021`.
+      * Changed `MinimalDamage` from `10` to `13`.
+    * Railgun
+      * Changed `Clip Size` from `35` to `0.50`.
+    * Overcharged Railgun
+      * Changed `Clip Size` from `35` to `0.50`.
+    * Nuclear Missile
+      * Changed `Heat to Target` from `0` to `10.
 ***
 **October 6th 2018:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
