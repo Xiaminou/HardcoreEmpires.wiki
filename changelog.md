@@ -1,6 +1,6 @@
 Changelog for Hardcore Empires' server.
 ***
-**October 9th 2018:**
+**October 12th 2018:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
   * Infantry Resistances ([infantry_resists.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/infantry_resists.txt))
     * Scout
