@@ -163,3 +163,16 @@ To learn more about sourcemod's default admin commands you should visit sourcemo
   * [`unmute`](https://github.com/Xiaminou/HardcoreEmpires/wiki/unmute)
   * [`ungag`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ungag)
   * [`unsilence`](https://github.com/Xiaminou/HardcoreEmpires/wiki/unsilence)
+
+
+***
+**[Empfun](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empfun)**
+* [`create`](https://github.com/Xiaminou/HardcoreEmpires/wiki/create)
+* [`selectent`](https://github.com/Xiaminou/HardcoreEmpires/wiki/selectent)
+* [`moveent`](https://github.com/Xiaminou/HardcoreEmpires/wiki/moveent)
+* [`rotateent`](https://github.com/Xiaminou/HardcoreEmpires/wiki/rotateent)
+* [`removeent`](https://github.com/Xiaminou/HardcoreEmpires/wiki/removeent)
+* [`savescenario`](https://github.com/Xiaminou/HardcoreEmpires/wiki/savescenario)
+* [`loadscenario`](https://github.com/Xiaminou/HardcoreEmpires/wiki/loadscenario)
+* [`settickets`](https://github.com/Xiaminou/HardcoreEmpires/wiki/settickets)
+* [`setresources`](https://github.com/Xiaminou/HardcoreEmpires/wiki/setresources)
