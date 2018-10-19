@@ -4,4 +4,4 @@
 * `/moveent`
 ***
 **Examples:** 
-* `/moveent` teleport the entity you selected with [`selectent`](https://github.com/Xiaminou/HardcoreEmpires/wiki/selectent) to where you are aiming.
+* `/moveent` will teleport the entity you selected with [`selectent`](https://github.com/Xiaminou/HardcoreEmpires/wiki/selectent) to where you are aiming.
