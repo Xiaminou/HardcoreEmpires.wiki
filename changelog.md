@@ -14,6 +14,8 @@ Changelog for Hardcore Empires' server.
       * Changed `GeneralChemistryResist` from `0.85` to `0.81`.
     * Turrets
       * Changed `GeneralChemistryResist` from `0.7` to `0.68`.
+    * Camera/Radar
+      * Changed `GeneralChemistryResist` from `0.25` to `0.625`.
   * Vehicle Weapons ([vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_weapons.txt))
     * Grenade Launcher
       * Changed `Damage Type` from `Explosive` to `GeneralChemistry`.
