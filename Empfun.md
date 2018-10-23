@@ -12,6 +12,7 @@
 * [`loadscenario`](https://github.com/Xiaminou/HardcoreEmpires/wiki/loadscenario)
 * [`settickets`](https://github.com/Xiaminou/HardcoreEmpires/wiki/settickets)
 * [`setresources`](https://github.com/Xiaminou/HardcoreEmpires/wiki/setresources)
+* [`editent`](https://github.com/Xiaminou/HardcoreEmpires/wiki/editent)
 
 **Variables**
 * [`ef_editblock`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ef_editblock)
