@@ -63,9 +63,9 @@ Changelog for Hardcore Empires' server.
       * Changed `Projectile Spread` from `0.025` to `0.021`.
       * Changed `MinimalDamage` from `10` to `13`.
     * Railgun
-      * Changed `Clip Size` from `35` to `0.50`.
+      * Changed `Clip Size` from `35` to `50`.
     * Overcharged Railgun
-      * Changed `Clip Size` from `35` to `0.50`.
+      * Changed `Clip Size` from `35` to `50`.
     * Nuclear Missile
       * Changed `Heat to Target` from `0` to `10.
 ***
