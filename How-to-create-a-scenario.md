@@ -1,6 +1,6 @@
 This tutorial aims to teach you how to create a scenario using [Empfun](https://github.com/Xiaminou/Empires-Server-Config/wiki/Empfun).
 
-First you will have to install **metamod**, **sourcemod**and **empfun**. The easiest way of doing that is to download this archive and extract it to your **empires folder** usually located at `C:\Program Files (x86)\Steam\steamapps\common\Empires\empires`.  
+First you will have to install **metamod**, **sourcemod**and **empfun**. The easiest way of doing that is to download this archive and extract it to your **empires folder** usually located at  `C:\Program Files (x86)\Steam\steamapps\common\Empires\empires`.  
 To verify that it is installed properly right-click **Empires** in your steam library and click **Set Launch Options** and add `-console` properties  start Empires and create a listenserver using **Host Game**. Then **press escape** and enter `sm plugins list` and you should see:
 
 Now that you've installed all the necessary tools you can start editing the maps to your liking, change the map to the one you want to edit either using `map` or `changelevel` in the console.  
