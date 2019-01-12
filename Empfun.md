@@ -13,6 +13,12 @@
 * [`settickets`](https://github.com/Xiaminou/HardcoreEmpires/wiki/settickets)
 * [`setresources`](https://github.com/Xiaminou/HardcoreEmpires/wiki/setresources)
 * [`editent`](https://github.com/Xiaminou/HardcoreEmpires/wiki/editent)
+* [`scenariovar`](https://github.com/Xiaminou/HardcoreEmpires/wiki/scenariovar)
+* [`scenariovotelist`](https://github.com/Xiaminou/HardcoreEmpires/wiki/scenariovotelist)
+* [`scenariovote`](https://github.com/Xiaminou/HardcoreEmpires/wiki/scenariovote)
+* [`cloneent`](https://github.com/Xiaminou/HardcoreEmpires/wiki/cloneent)
+* [`shiftent`](https://github.com/Xiaminou/HardcoreEmpires/wiki/shiftent)
+* [`grabent`](https://github.com/Xiaminou/HardcoreEmpires/wiki/grabent)
 
 **Variables**
 * [`ef_editblock`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ef_editblock)
