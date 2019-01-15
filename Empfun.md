@@ -1,4 +1,4 @@
-**[Empfun](https://git.empiresmod.com/sourcemod/SquadControl)** is a [Empfun](https://www.sourcemod.net/) plugin by **Mikleo**, it adds various things for Empires.
+**[Empfun](https://git.empiresmod.com/sourcemod/SquadControl)** is a [Sourcemod](https://www.sourcemod.net/) plugin by **Mikleo**, it adds various things for Empires.
 
 ***
 
