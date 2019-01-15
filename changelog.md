@@ -1,14 +1,95 @@
 Changelog for Hardcore Empires' server.
+
+***
+**November 12th 2018:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Research ([research_items.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/research_items.txt))
+    * Upgraded_Chassis
+      * Changed `Cost` from `480` to `360`.
+      * Changed `Time` from `120` to `90`.
+    * Advanced_Chassis
+      * Changed `Cost` from `800` to `600`.
+      * Changed `Time` from `200` to `150`.
+    * Heavy_Tank_Chassis
+      * Changed `Cost` from `960` to `720`.
+      * Changed `Time` from `240` to `180`.
+
+***
+**November 12th 2018:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Vehicle Weapons ([vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_weapons.txt))
+    * Biological Machine Gun
+      * Changed `Player Bio Time` from `1` to `1.1`.
+      * Changed `Player Bio Interval` from `0.2` to `0.21`.
+      * Changed `Vehicle Bio Time` from `1` to `1.1`.
+      * Changed `Vehicle Bio Interval` from `0.2` to `0.21`.
+    * Virulent Cannon
+      * Changed `Vehicle Bio Time` from `4` to `4.25`.
+
+
+***
+**October 27th 2018:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Vehicle Armors ([vehicle_armor.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_armor.txt))
+    * Reflective
+      * Changed `Bioweapon Damage Modifier` from `0.85` to `0.75`.
+      * Changed `BioArtResist` from `0` to `0.1`.
+
+
+***
+**October 24th 2018:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Brenodi Empire APC ([vehicle_imp_apc.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_imp_apc.txt))
+    * Changed `Max Weight` from `809` to `834`.
+  * Northern Faction APC ([vehicle_nf_apc.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_nf_apc.txt))
+    * Changed `Max Weight` from `774` to `799`.
+
+***
+**October 17th 2018:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Vehicle Weapons ([vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_weapons.txt))
+    * 180mm Artillery Cannon
+      * Changed `Damage` from `265` to `100`.
+      * Changed `Heat` from `15` to `10`.
+      * Changed `Cycle Time` from `2.5` to `2`.
+      * Changed `Total Ammo Clips` from `4` to `3`.
+      * Changed `Reload Time` from `4.5` to `6`.
+      * Changed `Explosion Force` from `6000` to `3000`.
+    * 203mm Artillery Cannon
+      * Changed `Damage` from `375` to `175`.
+      * Changed `Heat` from `25` to `20`.
+      * Changed `Cycle Time` from `4.75` to `3`.
+      * Changed `Explosion Force` from `7500` to `4000`.
+    * High-Explosive Artillery Cannon
+      * Changed `Heat` from `15` to `25`.
+
+***
+**October 13th 2018:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Brenodi Empire's Shotgun ([weapon_emp_imp_shotgun.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/2.15/empires/custom/hardcore%20empires/scripts/weapon_emp_imp_shotgun.txt))
+    * Changed `Damage` from `17` to `15`.
+    * Changed `Fallofend` from `3250` to `3000`.
+    * Changed `MinimalDamage` from `11` to `9`.
+  * Northern Faction's Shotgun ([weapon_emp_nf_shotgun.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/2.15/empires/custom/hardcore%20empires/scripts/weapon_emp_nf_shotgun.txt))
+    * Changed `Damage` from `17` to `15`.
+    * Changed `Fallofend` from `3250` to `3000`.
+    * Changed `MinimalDamage` from `11` to `9`.
+  * Northern Faction's Shotgun ([weapon_emp_nf_shot_pistol.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/2.15/empires/custom/hardcore%20empires/scripts/weapon_emp_nf_shot_pistol.txt))
+    * Changed `Damage` from `16` to `14`.
+    * Changed `Fallofend` from `3000` to `2500`.
+    * Changed `MinimalDamage` from `9` to `7`.
+
+
 ***
 **October 12th 2018:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
   * Infantry Resistances ([infantry_resists.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/infantry_resists.txt))
     * Scout
-      * Changed `GeneralChemistryResist	` from `0` to `0.1`.
+      * Changed `GeneralChemistryResist` from `0` to `0.1`.
     * Grenadier
-      * Changed `GeneralChemistryResist	` from `0.3` to `0.4`.
+      * Changed `GeneralChemistryResist` from `0.3` to `0.4`.
     * Engineer
-      * Changed `GeneralChemistryResist	` from `0` to `0.1`.
+      * Changed `GeneralChemistryResist` from `0` to `0.1`.
   * Buildings ([buildings.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/buildings.txt))
     * Buildings
       * Changed `GeneralChemistryResist` from `0.85` to `0.81`.
