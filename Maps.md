@@ -71,6 +71,58 @@ This is a list of all maps on Hardcore Empires:
 
 **changelog:**
 
+**September 17th 2018:**
+* [emp_coast](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_coast)
+  * Capture Point: Bunker
+    * Changed `TimeToNeutral` from `8` to `10`.
+    * Changed `TimeToCap` from `8` to `15`.
+    * Changed `PlayerRequiredNF` from `1` to `2`.
+    * Changed `PlayerRequiredImp` from `1` to `2`.
+* [emp_forest](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_forest)
+  * Capture Point: Pumping Station
+    * Changed `TimeToCap` from `10` to `15`.
+    * Changed `PlayerRequiredNF` from `2` to `3`.
+    * Changed `PlayerRequiredImp` from `2` to `3`.
+* [emp_homeland](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_homeland)
+  * Capture Point: Capitol Building
+    * Changed `TimeToNeutral` from `10` to `5`.
+    * Changed `PlayerRequiredNF` from `2` to `1`.
+    * Changed `PlayerRequiredImp` from `2` to `1`.
+* [emp_silo](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_silo)
+  * Capture Point: City: Silo Control
+    * Changed `TimeToNeutral` from `5` to `10`.
+    * Changed `TimeToCap` from `30` to `20`.
+    * Changed `PlayerRequiredNF` from `2` to `3`.
+    * Changed `PlayerRequiredImp` from `2` to `3`.
+  * Capture Point: Tower: Garrison
+    * Changed `TimeToNeutral` from `5` to `10`.
+    * Changed `TimeToCap` from `30` to `15`.
+
+**August 12th 2018:**
+* [emp_isle](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_isle)
+  * Changed the middle resource node's `ResourceSecond` from `2` to `1`.
+    * Changes `Total ResourceSecond` from `15` to `14`.
+  * Changed `min_players` from `14` to `26`.
+  * Changed `max_players` from `32` to `52`.
+  * Changed `emp_sv_reinforcement_multiplier_nf` from `0.906` to `1.506`.
+    * Changes Northern Faction's tickets from `181` to `301`.
+  * Changed `emp_sv_reinforcement_multiplier_be` from `0.906` to `1.506`.
+    * Changes Brenodi Empire's tickets from `181` to `301`.
+  * Changed `emp_sv_refinery_multiplier` from `1` to `2`.
+    * Changes `Total ResourceSecond` from `14` to `28`.
+* [emp_fuel](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_fuel)
+  * Changed the middle capture point's `ResourceSecond` from `1` to `0`.
+  * Changed the middle capture point's `PlayerRequiredNF` from `2` to `3`.
+  * Changed the middle capture point's `PlayerRequiredImp` from `2` to `3`.
+    * Changes `Total ResourceSecond` from `25` to `24`.
+  * Changed the middle capture point's `MaximumReinforcement` from `150` to `100`.
+  * Changed `emp_sv_reinforcement_multiplier_nf` from `0.466` to `0.619`.
+    * Changes Northern Faction's tickets from `151` to `201`.
+  * Changed `emp_sv_reinforcement_multiplier_be` from `0.466` to `0.619`.
+    * Changes Brenodi Empire's tickets from `151` to `201`.
+* [emp_raiders](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_raiders)
+  * Changed `min_players` from `32` to `26`.
+
 
 **May 24th 2018:**
 * [emp_blah4](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_blah4)
