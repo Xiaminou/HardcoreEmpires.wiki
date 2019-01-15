@@ -14,7 +14,6 @@ For a detailed list of all the maps available on Hardcore Empires consult [this 
 ***
 
 This is a list of all maps on Hardcore Empires:
-* [as_nuclear](https://github.com/Xiaminou/HardcoreEmpires/wiki/as_nuclear)
 * [con_atomic](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_atomic)
 * [con_blast](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_blast)
 * [con_district402](https://github.com/Xiaminou/HardcoreEmpires/wiki/con_district402)
