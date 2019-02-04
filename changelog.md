@@ -1,6 +1,35 @@
 Changelog for Hardcore Empires' server.
 
 ***
+**January 14th 2019:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Weapons ([scripts](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts))
+    * All Weapons
+      * Changed `FalloffEnd` from `X` to `10000`.
+  * Vehicle Weapons ([vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/vehicle_weapons.txt))
+    * Bio Machine Gun
+      * Changed `Heat` from `1` to `2`.
+      * Changed `FalloffStart` from `0` to `5000`.
+      * Changed `FalloffEnd` from `8000` to `10000`.
+      * Changed `MinimalDamage` from `4` to `6`.
+    * Depleted Uranium Machine Gun
+      * Changed `Heat` from `0.5` to `0.4`.
+      * Changed `FalloffStart` from `0` to `5000`.
+      * Changed `FalloffEnd` from `6500` to `10000`.
+      * Changed `MinimalDamage` from `3` to `4`.
+    * Depleted Uranium Heavy Machine Gun
+      * Changed `FalloffStart` from `0` to `5000`.
+      * Changed `FalloffEnd` from `6500` to `10000`.
+      * Changed `MinimalDamage` from `5` to `7`.
+    * Plasma Machine Gun
+      * Changed `MinimalDamage` from `3` to `4`.
+    * Plasma Heavy Machine Gun
+      * Changed `MinimalDamage` from `4` to `5`.
+    * High Explosive Machine Gun
+      * Changed `MinimalDamage` from `10` to `9`.
+    * High Explosive Heavy Machine Gun
+      * Changed `MinimalDamage` from `13` to `11`.
+***
 **November 12th 2018:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
   * Research ([research_items.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/research_items.txt))
