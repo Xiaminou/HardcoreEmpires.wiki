@@ -4,5 +4,5 @@ Syntax: `/mvp "player"`
  * `"player"` can be partial or full name.
 
 Examples: 
- * `/mvp Mr.` will nominate **Mr. X.**'s as most valuable player.
+ * `/mvp Mr.` will nominate **Mr. X.** as most valuable player.
  * `/mvp` will display a list of all the players in your team to be nominated as most valuable player.
