@@ -25,6 +25,8 @@
 * [`resumedraft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/resumedraft)
 * [`drafttime`](https://github.com/Xiaminou/HardcoreEmpires/wiki/drafttime)
 * [`teambalance`](https://github.com/Xiaminou/HardcoreEmpires/wiki/teambalance)
+* [`reloaddraftmusic`](https://github.com/Xiaminou/HardcoreEmpires/wiki/reloaddraftmusic)
+
 
 ***
 
@@ -32,6 +34,7 @@
 **Client [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
 * `sm_rmi`
 * `sm_pick`
+* `sm_dmusic`
 
 ***
 **Changelog:**
