@@ -666,19 +666,19 @@ All scripts changes can be found [on this github](https://github.com/Xiaminou/Ha
 ***
 **May 18th 2017:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
-  * Brenodi Empire Heavy Machine Gun ([weapon_emp_imp_hmg.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/weapon_emp_imp_hmg.txt))
+  * Brenodi Empire Heavy Machine Gun ([weapon_emp_imp_hmg.txt](https://github.com/Xiaminou/HardcoreEmpires/tree/master/empires/custom/hardcore%20empires/scripts/scripts/weapon_emp_imp_hmg.txt))
     * Changed `Damage Head Modifier` from `2` to `2.2`.
-  * Brenodi Empire Machine Pistol ([weapon_emp_imp_machinepistol.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/weapon_emp_imp_machinepistol.txt))
+  * Brenodi Empire Machine Pistol ([weapon_emp_imp_machinepistol.txt](https://github.com/Xiaminou/HardcoreEmpires/tree/master/empires/custom/hardcore%20empires/scripts/weapon_emp_imp_machinepistol.txt))
     * Changed `Damage Head Modifier` from `2` to `1.9`.
-  * Brenodi Empire Pistol ([weapon_emp_imp_pistol1.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/weapon_emp_imp_pistol1.txt))
+  * Brenodi Empire Pistol ([weapon_emp_imp_pistol1.txt](https://github.com/Xiaminou/HardcoreEmpires/tree/master/empires/custom/hardcore%20empires/scripts/weapon_emp_imp_pistol1.txt))
     * Changed `Damage Head Modifier` from `1.3` to `1.9`.
-  * Brenodi Empire Pistol 2([weapon_emp_imp_pistol2.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/weapon_emp_imp_pistol2.txt))
+  * Brenodi Empire Pistol 2([weapon_emp_imp_pistol2.txt](https://github.com/Xiaminou/HardcoreEmpires/tree/master/empires/custom/hardcore%20empires/scripts/weapon_emp_imp_pistol2.txt))
     * Changed `Damage Head Modifier` from `1.5` to `2.1`.  
 [...]
 ***
 **May 16th 2017:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
-  * Research ([research_items.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/research_items.txt))
+  * Research ([research_items.txt](https://github.com/Xiaminou/HardcoreEmpires/tree/master/empires/custom/hardcore%20empires/scripts/research_items.txt))
     * Enhanced Grenadier Missiles
       * Changed `Time` from `45` to `1`.
       * Changed `Damage_Modifier` from `30` to `0`.
