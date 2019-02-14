@@ -44,7 +44,7 @@
 ***
 **Changelog:**
 
-Visit [Empstats's Gitlab Repository](https://git.empiresmod.com/sourcemod/Empstats) for a comprehensive list of changes.
+Visit [Empstats' Gitlab Repository](https://git.empiresmod.com/sourcemod/Empstats) for a comprehensive list of changes.
 
 **May 27th 2018:**
   * [Various bug fixes](https://git.empiresmod.com/sourcemod/EmpStats/commit/e6ede244250c5d913f8e4b325064c4cc4f5232f8). (**Mikleo**)
