@@ -691,6 +691,10 @@ Changelog for Hardcore Empires' server.
 ***
 
 **June 8th 2018:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Buildings ([weapon_emp_imp_rpg.txt](https://github.com/Xiaminou/master/empires/scripts/weapon_emp_imp_rpg.txt))
+    * Missile Launcher Turrets
+      * Changed `turret missile speed` from `2500` to `2300`.
 * [Sourcebans](https://github.com/Xiaminou/HardcoreEmpires/wiki/Sourcebans)
   * [Updated to 1.6.3](https://sbpp.github.io/blog/1.6.3_release/).
   * Added discord webhooks.
@@ -843,6 +847,11 @@ Changelog for Hardcore Empires' server.
 ***
 
 **May 15th 2018:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Brenodi Empires RPG ([weapon_emp_imp_rpg.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/weapon_emp_imp_rpg.txt))
+    * Changed `Velocity` from `1500` to `1800`.
+  * Nortern Faction RPG ([weapon_emp_nf_rpg.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/weapon_emp_nf_rpg.txt))
+    * Changed `Velocity` from `1500` to `1800`.
 * [emp_midbridge](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_midbridge)
   * Changed the northern resource node's `ResourcesSecond` from `2` to `1`.
     * Changes `Total ResourceSecond` from `32` to `30`.
@@ -911,7 +920,14 @@ Changelog for Hardcore Empires' server.
 * [emp_arid](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_arid)
   * Changed middle capture point's `ResourcesSecond` from `0` to `2`.
     * Changes `Total ResourceSecond` from `20` to `22`.
+
 ***
+**February 9th 2018:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Research ([research_items.txt](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts/research_items.txt))
+    * Implemented Research Cost, `Cost` = `Time` * 4.
+***
+
 **January 17th 2018:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
   * Vehicle Engines ([vehicle_engines.txt](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts/vehicle_engines.txt))
