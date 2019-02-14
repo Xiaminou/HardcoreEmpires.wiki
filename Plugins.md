@@ -8,6 +8,7 @@
 * [Basecommands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basecommands)
 * [Basetriggers](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basetriggers) (disabled)
 * [Basevotes](https://github.com/Xiaminou/HardcoreEmpires/wiki/Basevotes) (disabled)
+* [Connect Announce](https://github.com/Xiaminou/HardcoreEmpires/wiki/Connect-Announce)
 * [Chat Logger Redux](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Logger-Redux)
 * [Clientprefs](https://github.com/Xiaminou/HardcoreEmpires/wiki/Clientprefs)
 * [Draftpick](https://github.com/Xiaminou/Empires-Server-Config/wiki/Draftpick)
