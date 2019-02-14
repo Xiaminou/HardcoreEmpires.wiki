@@ -11,7 +11,7 @@ Changelog for Hardcore Empires' server.
         * Changed `Heat Output At Idle` from `1` to `2`.
       * Bio Diesel
         * Changed `Heat Output At Max` from `2` to `1`.
-    * Light Tanks and Infantry Fighting Vehicles
+    * Light Tanks and Armored Fighting Vehicles
       * 3 Phase Electric
         * Changed `Heat Output At Max` from `3` to `4`.
       * Fission Reactor
@@ -911,3 +911,100 @@ Changelog for Hardcore Empires' server.
 * [emp_arid](https://github.com/Xiaminou/HardcoreEmpires/wiki/emp_arid)
   * Changed middle capture point's `ResourcesSecond` from `0` to `2`.
     * Changes `Total ResourceSecond` from `20` to `22`.
+***
+**January 17th 2018:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Vehicle Engines ([vehicle_engines.txt](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts/vehicle_engines.txt))
+    * Artillery Tank
+      * Fission Reactor
+        * Changed `Max Reverse Speed` from `23` to `24`.
+***
+**January 11th 2018:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Infantry Weapons ([Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts))
+    * Changed `Damage Left Arm Modifier` from `0.7` to `0.9`.
+    * Changed `Damage Right Arm Modifier` from `0.7` to `0.9`.
+    * Changed `Damage Left Leg Modifier` from `0.7` to `0.8`.
+    * Changed `Damage Right Leg Modifier` from `0.7` to `0.8`.
+  * Buildings ([buildings.txt](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts/buildings.txt))
+    * Missile Launcher Turrets
+      * Changed `turret missile speed` from `1100` to `2500`.
+***
+**September 3rd 2017:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Infantry Weapons ([Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts))
+    * Changed `Damage Head Modifier` from `X` to `3`.
+  * Max Ammo ([max_ammo.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/max_ammo.txt))
+    * Scout
+      * Changed `AMMO_RIFLE` from `40` to `15`.
+      * Changed `AMMO_50CAL` from `40` to `15`.
+  * Brenodi Empire Armored Fighting Vehicle ([vehicle_imp_afv.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/vehicle_imp_afv.txt))
+    * Changed `Recycling Max CarcassHealth` from `120` to `100`.
+  * Brenodi Empire Armored Personnel Carrier ([vehicle_imp_apc.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/vehicle_imp_apc.txt))
+    * Changed `Recycling Max CarcassHealth` from `100` to `80`.
+  * Brenodi Empire Artillery Tank([vehicle_imp_arty_tank.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/vehicle_imp_arty_tank.txt))
+    * Changed `Recycling Max CarcassHealth` from `240` to `200`.
+    * Changed `Friendly Recycling Percentage` from `0.5` to `0.4`.
+    * Changed `Enemy Recycling Percentage` from `0.5` to `0.4`.
+  * Brenodi Empire Heavy Tank ([vehicle_imp_heavy_tank.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/vehicle_imp_heavy_tank.txt))
+    * Changed `Friendly Recycling Percentage` from `0.5` to `0.4`.
+    * Changed `Enemy Recycling Percentage` from `0.5` to `0.4`.
+  * Brenodi Empire Jeep ([vehicle_imp_jeep.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/vehicle_imp_jeep.txt))
+    * Changed `Recycling Max CarcassHealth` from `40` to `30`.
+    * Changed `Friendly Recycling Percentage` from `0.5` to `0.6`.
+    * Changed `Enemy Recycling Percentage` from `0.5` to `0.6`.
+  * Brenodi Empire Medium Tank ([vehicle_imp_med_tank.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/vehicle_imp_med_tank.txt))
+    * Changed `Recycling Max CarcassHealth` from `180` to `160`.
+  * Northern Faction Armored Fighting Vehicle ([vehicle_nf_light_tank.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/vehicle_nf_light_tank.txt))
+    * Changed `Recycling Max CarcassHealth` from `120` to `100`.
+  * Northern Faction Armored Personnel Carrier ([vehicle_nf_apc.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/vehicle_nf_apc.txt))
+    * Changed `Recycling Max CarcassHealth` from `100` to `80`.
+  * Northern Faction Artillery Tank([vehicle_nf_arty_tank.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/vehicle_nf_arty_tank.txt))
+    * Changed `Recycling Max CarcassHealth` from `240` to `200`.
+    * Changed `Friendly Recycling Percentage` from `0.5` to `0.4`.
+    * Changed `Enemy Recycling Percentage` from `0.5` to `0.4`.
+  * Northern Faction Heavy Tank ([vehicle_nf_heavy_tank.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/vehicle_nf_heavy_tank.txt))
+    * Changed `Friendly Recycling Percentage` from `0.5` to `0.4`.
+    * Changed `Enemy Recycling Percentage` from `0.5` to `0.4`.
+  * Northern Faction Jeep ([vehicle_nf_jeep.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/vehicle_nf_jeep.txt))
+    * Changed `Recycling Max CarcassHealth` from `40` to `30`.
+    * Changed `Friendly Recycling Percentage` from `0.5` to `0.6`.
+    * Changed `Enemy Recycling Percentage` from `0.5` to `0.6`.
+  * Northern Faction Medium Tank ([vehicle_nf_med_tank.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/vehicle_nf_med_tank.txt))
+    * Changed `Recycling Max CarcassHealth` from `180` to `160`.
+  * Vehicle Weapons ([vehicle_nf_med_tank.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/vehicle_nf_med_tank.txt))
+    * Guided Missile Launcher
+      * Changed `Recycling Max Total Ammo Clips` from `6` to `8`.
+    * TOW Guided Missile Launcher
+      * Changed `Recycling Max Total Ammo Clips` from `6` to `8`.
+
+***
+**May 18th 2017:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Brenodi Empire Heavy Machine Gun ([weapon_emp_imp_hmg.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/weapon_emp_imp_hmg.txt))
+    * Changed `Damage Head Modifier` from `2` to `2.2`.
+  * Brenodi Empire Machine Pistol ([weapon_emp_imp_machinepistol.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/weapon_emp_imp_machinepistol.txt))
+    * Changed `Damage Head Modifier` from `2` to `1.9`.
+  * Brenodi Empire Pistol ([weapon_emp_imp_pistol1.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/weapon_emp_imp_pistol1.txt))
+    * Changed `Damage Head Modifier` from `1.3` to `1.9`.
+  * Brenodi Empire Pistol 2([weapon_emp_imp_pistol2.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/weapon_emp_imp_pistol2.txt))
+    * Changed `Damage Head Modifier` from `1.5` to `2.1`.
+[...]
+***
+**May 16th 2017:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Research ([research_items.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/research_items.txt))
+    * Enhanced Grenadier Missiles
+      * Changed `Time` from `45` to `1`.
+      * Changed `Damage_Modifier` from `30` to `0`.
+    * APCR Grenadier Missiles
+      * Changed `Time` from `45` to `1`.
+      * Changed `Damage_Modifier` from `30` to `0`.
+
+
+***
+
+**Pre-Github**
+* Initial Version
+  * Variables
+    * Changed emp_sv_player_refinery_multiplier from `12` to `99999`.
