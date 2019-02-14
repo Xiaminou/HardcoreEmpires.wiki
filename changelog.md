@@ -1,8 +1,9 @@
 Changelog for Hardcore Empires' server.
 ***
+**February 2nd 2019:**
 * [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
   * [Added !mvp](https://git.empiresmod.com/sourcemod/EmpStats/commit/307afec576863f4d89e7dd0c80b86a786b9455dc). (**Mikleo**)
-    * Adds * [`mvp`](https://github.com/Xiaminou/HardcoreEmpires/wiki/mvp), a command to nominate another player as most valuable player.
+    * Adds [`mvp`](https://github.com/Xiaminou/HardcoreEmpires/wiki/mvp), a command to nominate another player as most valuable player.
 ***
 **January 14th 2019:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
