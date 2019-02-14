@@ -1,5 +1,71 @@
 Changelog for Hardcore Empires' server.
 ***
+**February 3rd 2019:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Vehicle Engines ([vehicle_engines.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/vehicle_engines.txt))
+    * Armored Personnel Carriers
+      * 3 Phase Electric
+        * Changed `Heat Output At Max` from `3` to `4`.
+      * Fission Reactor
+        * Changed `Heat Output At Max` from `0` to `-2`.
+        * Changed `Heat Output At Idle` from `1` to `2`.
+      * Bio Diesel
+        * Changed `Heat Output At Max` from `2` to `1`.
+    * Light Tanks and Infantry Fighting Vehicles
+      * 3 Phase Electric
+        * Changed `Heat Output At Max` from `3` to `4`.
+      * Fission Reactor
+        * Changed `Heat Output At Max` from `0` to `-2`.
+        * Changed `Heat Output At Idle` from `1` to `2`.
+      * Bio Diesel
+        * Changed `Heat Output At Max` from `2` to `1`.
+    * Medium Tanks
+      * 3 Phase Electric
+        * Changed `Heat Output At Max` from `3` to `4`.
+      * Fission Reactor
+        * Changed `Heat Output At Max` from `0` to `-2`.
+        * Changed `Heat Output At Idle` from `1` to `2`.
+      * Bio Diesel
+        * Changed `Heat Output At Max` from `2` to `1`.
+    * Heavy Tanks
+      * 3 Phase Electric
+        * Changed `Heat Output At Max` from `3` to `4`.
+      * Fission Reactor
+        * Changed `Heat Output At Max` from `0` to `-2`.
+        * Changed `Heat Output At Idle` from `1` to `2`.
+      * Bio Diesel
+        * Changed `Heat Output At Max` from `2` to `1`.
+  * Vehicle Weapons ([vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/vehicle_weapons.txt))
+    * Grenade Launcher
+      * Changed `Speed` from `800` to `900`.
+    * High Explosive Grenade Launcher
+      * Changed `Speed` from `900` to `1000`.
+      * Changed `Reload Time` from `7` to `6`.
+    * High Explosive Machine Gun
+      * Changed `Explosion Radius` from `200` to `100`.
+      * Changed `Explosion Force` from `100` to `50`.
+    * High Explosive Heavy Machine Gun
+      * Changed `Explosion Radius` from `200` to `100`.
+      * Changed `Explosion Force` from `100` to `50`.
+***
+**February 3rd 2019:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Vehicle Weapons ([vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/vehicle_weapons.txt))
+    * High Explosive Heavy Machine Gun
+      * Changed `Heat` from `3` to `2.5`.
+  * Northern Faction Armored Personnel Carrier ([vehicle_nf_apc.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/vehicle_nf_apc.txt))
+    * Changed `Max Weight` from `799` to `784`.
+  * Brenodi Empire Armored Personnel Carrier ([vehicle_imp_apc.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/vehicle_imp_apc.txt))
+    * Changed `Max Weight` from `834` to `819`.
+  * Brenodi Empire Assault Rifle ([weapon_emp_imp_rifle1.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/weapon_emp_imp_rifle1.txt))
+    * Changed `CycleTime` from `0.095` to `0.105`.
+  * Brenodi Empire Heavy Rifle ([weapon_emp_imp_rifle2.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/weapon_emp_imp_rifle2.txt))
+    * Changed `CycleTime` from `0.08` to `0.075`.
+  * Northern Faction Shot Pistol ([weapon_emp_nf_shot_pistol.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/weapon_emp_nf_shot_pistol.txt))
+    * Changed `Damage` from `14` to `15`.
+    * Changed `Bullets` from `9` to `7`.
+    * Changed `MinimalDamage` from `5` to `6`.
+***
 **February 2nd 2019:**
 * [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats)
   * [Added !mvp](https://git.empiresmod.com/sourcemod/EmpStats/commit/307afec576863f4d89e7dd0c80b86a786b9455dc). (**Mikleo**)
