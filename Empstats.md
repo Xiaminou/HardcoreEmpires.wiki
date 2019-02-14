@@ -33,6 +33,14 @@
 * [`predict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/predict)
 * [`mvp`](https://github.com/Xiaminou/HardcoreEmpires/wiki/mvp)
 
+
+**Variables**
+* [`es_teambalance`](https://github.com/Xiaminou/HardcoreEmpires/wiki/es_teambalance)
+* [`es_teambalance_mmrmargin`](https://github.com/Xiaminou/HardcoreEmpires/wiki/es_teambalance_mmrmargin)
+* [`es_teambalance_nocomm`](https://github.com/Xiaminou/HardcoreEmpires/wiki/es_teambalance_nocomm)
+* [`es_teambalance_playerratio`](https://github.com/Xiaminou/HardcoreEmpires/wiki/es_teambalance_playerratio)
+* [`es_teambalance_blockunevenswitch`](https://github.com/Xiaminou/HardcoreEmpires/wiki/es_teambalance_blockunevenswitch)
+
 ***
 **Changelog:**
 
