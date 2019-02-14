@@ -11,6 +11,7 @@
 * Up Votes
 * Last Update
 * Last Server
+* Most Valuable Player
 
 **Ratings:**
 * Rating
