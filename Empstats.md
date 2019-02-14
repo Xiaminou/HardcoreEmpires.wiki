@@ -30,6 +30,7 @@
 * [`comminfo`](https://github.com/Xiaminou/HardcoreEmpires/wiki/comminfo)
 * [`upvotecomm`](https://github.com/Xiaminou/HardcoreEmpires/wiki/upvotecomm)
 * [`predict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/predict)
+* [`mvp`](https://github.com/Xiaminou/HardcoreEmpires/wiki/mvp)
 
 ***
 **Changelog:**
