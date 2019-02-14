@@ -22,5 +22,13 @@
 
 **Variables**
 * [`ef_editblock`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ef_editblock)
+* [`ef_baseswap`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ef_baseswap)
+* [`ef_scenario_vote_delay`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ef_scenario_vote_delay)
+* [`ef_scenario_vote_duration`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ef_scenario_vote_duration)
+* [`ef_scenario_vote_min_timeleft`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ef_scenario_vote_min_timeleft)
+* [`ef_scenario_vote_display_author`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ef_scenario_vote_display_author)
+* [`ef_scenario_vote_display_description`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ef_scenario_vote_display_description)
+* [`ef_scenario_vote_display_name`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ef_scenario_vote_display_name)
+* [`ef_scenario_reload_map_config`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ef_scenario_reload_map_config)
 
 ***
