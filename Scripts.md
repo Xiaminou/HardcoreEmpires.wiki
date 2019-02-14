@@ -673,7 +673,7 @@ All scripts changes can be found [on this github](https://github.com/Xiaminou/Ha
   * Brenodi Empire Pistol ([weapon_emp_imp_pistol1.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/weapon_emp_imp_pistol1.txt))
     * Changed `Damage Head Modifier` from `1.3` to `1.9`.
   * Brenodi Empire Pistol 2([weapon_emp_imp_pistol2.txt](https://github.com/Xiaminou/HardcoreEmpires/master/empires/scripts/weapon_emp_imp_pistol2.txt))
-    * Changed `Damage Head Modifier` from `1.5` to `2.1`.
+    * Changed `Damage Head Modifier` from `1.5` to `2.1`.  
 [...]
 ***
 **May 16th 2017:**
