@@ -1050,6 +1050,13 @@ Changelog for Hardcore Empires' server.
 ***
 
 **Pre-Github**
-* Initial Version
-  * Variables
-    * Changed emp_sv_player_refinery_multiplier from `12` to `99999`.
+* Variables
+  * Changed emp_sv_player_refinery_multiplier from `12` to `99999`.
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Wages ([rankpoints.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/rankpoints.txt))
+    * heal
+      * Changed `wages` from `20` to `0`.
+    * heal
+      * Changed `wages` from `20` to `0`.
+    * heal
+      * Changed `wages` from `20` to `0`.
