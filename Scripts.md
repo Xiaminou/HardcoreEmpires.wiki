@@ -3,9 +3,20 @@ Hardore Empires modifies a few of these value to better fit its gameplay.
 All scripts changes can be found [on this github](https://github.com/Xiaminou/HardcoreEmpires/tree/master/empires/scripts).
 
 ***
+**February 20th 2019:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Vehicle Armors ([vehicle_armor.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/vehicle_armor.txt))
+    * Plain Armor
+      * Changed `Cost` from `5` to `6`.
+      * Changed `Health` from `40` to `50`.
+  * Vehicle Engines ([vehicle_engines.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/vehicle_engines.txt))
+    * Jeep
+      * Standard
+        * Changed `Horsepower Health Modifier` from `0.25` to `0.40`.
+***
 **February 17th 2019:**
-* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts))
-  * Infantry Weapons ([Scripts](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts)
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Infantry Weapons ([Scripts](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts))
     * Implemented Empty's new Particle Effects.
   * SMG2 ([weapon_emp_imp_smg2.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/weapon_emp_imp_smg2.txt)) ([weapon_emp_nf_smg2.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/weapon_emp_nf_smg2.txt))
     * Changed `JumpingSpreadIncrement` from `0.1` to `0.01`.
