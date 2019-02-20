@@ -4,7 +4,7 @@ All scripts changes can be found [on this github](https://github.com/Xiaminou/Ha
 
 ***
 **February 17th 2019:**
-* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts))
   * Infantry Weapons ([Scripts](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts)
     * Implemented Empty's new Particle Effects.
   * SMG2 ([weapon_emp_imp_smg2.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/weapon_emp_imp_smg2.txt)) ([weapon_emp_nf_smg2.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/weapon_emp_nf_smg2.txt))
