@@ -714,4 +714,44 @@ All scripts changes can be found [on this github](https://github.com/Xiaminou/Ha
       * Changed `Time` from `45` to `1`.
       * Changed `Damage_Modifier` from `30` to `0`.
 
+***
 
+**Pre-Github**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Wages ([rankpoints.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/rankpoints.txt))
+    * heal
+      * Changed `wages` from `20` to `0`.
+    * repair
+      * Changed `wages` from `20` to `0`.
+    * recycle
+      * Changed `wages` from `20` to `0`.
+    * enemykilled
+      * Changed `wages` from `20` to `0`.
+    * buildingdestroyed
+      * Changed `wages` from `20` to `0`.
+    * spottedbuildingdestroyed
+      * Changed `wages` from `20` to `0`.
+    * sabotage
+      * Changed `wages` from `20` to `0`.
+    * defuse
+      * Changed `wages` from `20` to `0`.
+    * capturingflag
+      * Changed `wages` from `20` to `0`.
+    * criticalassist
+      * Changed `wages` from `20` to `0`.
+    * simpleassist
+      * Changed `wages` from `20` to `0`.
+    * tankdestroyed
+      * Changed `wages` from `20` to `0`.
+    * infantrydestroyedtank
+      * Changed `wages` from `20` to `0`.
+    * spottedtankdestroyed
+      * Changed `wages` from `20` to `0`.
+    * commanderbonus
+      * Changed `wages` from `20` to `0`.
+    * squadleaderbonus
+      * Changed `wages` from `20` to `0`.
+    * squadbonus
+      * Changed `wages` from `20` to `0`.
+    * revive
+      * Changed `wages` from `20` to `0`.
