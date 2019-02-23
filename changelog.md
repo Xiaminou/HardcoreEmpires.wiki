@@ -2,7 +2,7 @@ Changelog for Hardcore Empires' server.
 
 
 ***
-**February 23th 2019:**
+**February 23rd 2019:**
 * Increased reinforcement multiplier from `12` to `14` to compensate for revive nerf.
   * Increases reinforcements by `16.67%`.
 
