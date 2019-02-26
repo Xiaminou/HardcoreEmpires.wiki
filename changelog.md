@@ -1,7 +1,7 @@
 Changelog for Hardcore Empires' server.
 
 ***
-**February 20th 2019:**
+**February 26th 2019:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
   * Surface Properties ([surfaceproperties_empires.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/surfaceproperties_empires.txt))
     * Snow
