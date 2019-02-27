@@ -1,7 +1,49 @@
 Scripts are what determine certain attributes of Empires such as weapons damage, projectile speed, engine cooling, building health etc...  
 Hardore Empires modifies a few of these value to better fit its gameplay.  
 All scripts changes can be found [on this github](https://github.com/Xiaminou/HardcoreEmpires/tree/master/empires/scripts).
-
+***
+**February 27th 2019:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Vehicle Weapons ([vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/vehicle_weapons.txt))
+    * Bio Machine Gun
+      * Changed `Explosion Radius` from `0` to `20`.
+      * Changed `Explosion Force` from `0` to `10`.
+    * Depleted Uranium Machine Gun
+      * Changed `Cycle Time` from `0.1` to `0.121`.
+      * Changed `Explosion Radius` from `50` to `10`.
+      * Changed `Explosion Force` from `30` to `10`.
+    * Depleted Uranium Heavy Machine Gun
+      * Changed `Damage` from `8` to `7`.
+      * Changed `Heat` from `0.5` to `0.7`.
+      * Changed `Cycle Time` from `0.1` to `0.121`.
+      * Changed `Explosion Radius` from `50` to `10`.
+      * Changed `Explosion Force` from `30` to `10`.
+      * Changed `MinimalDamage` from `7` to `6`.
+    * Plasma Machine Gun
+      * Changed `Damage` from `5` to `10`.
+      * Changed `Heat` from `1` to `1.8`.
+      * Changed `Explosion Radius` from `10` to `50`.
+      * Changed `Explosion Force` from `10` to `30`.
+      * Changed `MinimalDamage` from `4` to `8`.
+    * Plasma Heavy Machine Gun
+      * Changed `Damage` from `6` to `12`.
+      * Changed `Heat` from `1.4` to `2`.
+      * Changed `Heat to Target` from `2.3` to `3`.
+      * Changed `Explosion Radius` from `10` to `50`.
+      * Changed `Explosion Force` from `10` to `30`.
+      * Changed `MinimalDamage` from `5` to `10`.
+    * High-Explosive Machine Gun
+      * Changed `Damage` from `10` to `8`.
+      * Changed `MinimalDamage` from `9` to `7`.
+    * High-Explosive Heavy Machine Gun
+      * Changed `Damage` from `13` to `11`.
+      * Changed `MinimalDamage` from `11` to `10`.
+***
+**February 26th 2019:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Surface Properties ([surfaceproperties_empires.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/surfaceproperties_empires.txt))
+    * Snow
+      * Changed `friction` from `0.8` to `0.75`.
 ***
 **February 20th 2019:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
