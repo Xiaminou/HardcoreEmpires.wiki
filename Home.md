@@ -8,8 +8,8 @@ Tickets have also been reduced on most map and standardized so that teams who us
 
 **Hardcore Empires Major Features:**
  * [Research Cost](https://github.com/Xiaminou/HardcoreEmpires/wiki/Research)
- * Remove Player Refinery Multiplier
- * Remove RPG Upgrades
+ * Removed Player Refinery Multiplier
+ * Removed RPG Upgrades
  * Rebalanced Wages
  * Rebalanced Vehicle Armors
  * Rebalanced Vehicle Weapons
