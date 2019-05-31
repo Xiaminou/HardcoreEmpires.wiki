@@ -10,7 +10,6 @@
 * [`rsl`](https://github.com/Xiaminou/HardcoreEmpires/wiki/rsl)
 * [`channel`](https://github.com/Xiaminou/HardcoreEmpires/wiki/channel)
 * [`commander`](https://github.com/Xiaminou/HardcoreEmpires/wiki/commander)
-* ~~[`freelook`](https://github.com/Xiaminou/HardcoreEmpires/wiki/freelook)~~
 * [`speclisten`](https://github.com/Xiaminou/HardcoreEmpires/wiki/speclisten)
 * [`restrictions`](https://github.com/Xiaminou/HardcoreEmpires/wiki/restrictions)
 * [`commcommands`](https://github.com/Xiaminou/HardcoreEmpires/wiki/commcommands)
@@ -28,6 +27,7 @@
 * [`move`](https://github.com/Xiaminou/HardcoreEmpires/wiki/move)
 * [`attack`](https://github.com/Xiaminou/HardcoreEmpires/wiki/attack)
 * [`abort`](https://github.com/Xiaminou/HardcoreEmpires/wiki/abort)
+* [Commander Orders](https://github.com/Xiaminou/HardcoreEmpires/wiki/Commander-Orders)
 
 
 **Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
@@ -52,8 +52,8 @@
 * [Squad Leader Vote Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Squad-Leader-Vote-Menu)
 * [Main Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Main-Menu)
 
-**Other:**
-* [Commander Orders](https://github.com/Xiaminou/HardcoreEmpires/wiki/Commander-Orders)
+**Other Features:**
+* [`freelook`](https://github.com/Xiaminou/HardcoreEmpires/wiki/freelook)
 
 ***
 
