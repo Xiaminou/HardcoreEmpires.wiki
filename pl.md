@@ -9,6 +9,7 @@
 * To reset all privilege and restriction levels use [`rr`](https://github.com/Xiaminou/HardcoreEmpires/wiki/rr).
 ***
 **Syntax:** 
+* `/p "player" "privilege level"`  
 * `/pl "player" "privilege level"`  
   * `"player"` can be partial or full name.  
   * `"privilege level"` is any number.
