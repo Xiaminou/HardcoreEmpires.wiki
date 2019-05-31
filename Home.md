@@ -4,7 +4,19 @@ Resource Nodes have been standardized across all the maps to best fit the player
 It also features many other balance changes which I felt were necessary to fit the new economy, removed Upgraded Grenadier RPG researches being one of the most important.
 
 Tickets have also been reduced on most map and standardized so that teams who use too many tickets are punished, you can no longer rush 50 tickets worth of jeeps into the enemy without it having an impact on your team.
+***
 
+**Hardcore Empires Major Features:**
+ * [Research Cost](https://github.com/Xiaminou/HardcoreEmpires/wiki/Research)
+ * Remove Player Refinery Multiplier
+ * Remove RPG Upgrades
+ * Rebalanced Wages
+ * Rebalanced Vehicle Armors
+ * Rebalanced Vehicle Weapons
+ * Rebalanced Vehicle Engines
+ * Increased Headshot Multiplier
+ * Increased Missiles Speeds (including RPG)
+ * 
 ***
 
 * [List of Admin Commands](https://github.com/Xiaminou/Empires-Server-Config/wiki/List-of-Admin-Commands)
