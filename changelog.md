@@ -1001,7 +1001,7 @@ Changelog for Hardcore Empires' server.
 **February 9th 2018:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
   * Research ([research_items.txt](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts/research_items.txt))
-    * Implemented Research Cost, `Cost` = `Time` * 4.
+    * Implemented Research Cost (`Cost` = `Time` * 4)
 ***
 
 **January 17th 2018:**
