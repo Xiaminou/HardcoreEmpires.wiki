@@ -10,7 +10,7 @@ Tickets have also been reduced on most map and standardized so that teams who us
  * [Research Cost](https://github.com/Xiaminou/HardcoreEmpires/wiki/Research)
  * Removed Player Refinery Multiplier
  * Removed RPG Upgrades
- * Rebalanced Wages
+ * [Rebalanced Wages](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/rankpoints.txt)
  * Rebalanced Vehicle Armors
  * Rebalanced Vehicle Weapons
  * Rebalanced Vehicle Engines
