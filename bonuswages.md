@@ -5,4 +5,4 @@ Syntax: `/bonuswages "player" "amount"`
 * `"amount"` is any number.
 
 Examples:  
-* `/bonuswages Mr. 5` will convert **5** of your team's resource into **5** wages for **Mr. X.**.
+* `/bonuswages Xiam 5` will convert **5** of your team's resource into **5** wages for **Xiam**.
