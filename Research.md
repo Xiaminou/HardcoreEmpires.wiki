@@ -27,4 +27,4 @@ This will not affect other servers, you will be able to research on any other se
 **February 9th 2018:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
   * Research ([research_items.txt](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts/research_items.txt))
-    * Implemented Research Cost, `Cost` = `Time` * 4.
+    * Implemented Research Cost (`Cost` = `Time` * 4)
