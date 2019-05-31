@@ -12,7 +12,7 @@ This will not affect other servers, you will be able to research on any other se
 
 **November 12th 2018:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
-  * Research ([research_items.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/scripts/research_items.txt))
+  * Research ([research_items.txt](https://github.com/Xiaminou/HardcoreEmpires/tree/master/empires/custom/hardcore%20empires/scripts/research_items.txt))
     * Upgraded_Chassis
       * Changed `Cost` from `480` to `360`.
       * Changed `Time` from `120` to `90`.
@@ -26,5 +26,5 @@ This will not affect other servers, you will be able to research on any other se
 ***
 **February 9th 2018:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
-  * Research ([research_items.txt](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts/research_items.txt))
+  * Research ([research_items.txt](https://github.com/Xiaminou/HardcoreEmpires/tree/master/empires/custom/hardcore%20empires/scripts/research_items.txt))
     * Implemented Research Cost (`Cost` = `Time` * 4)
