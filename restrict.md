@@ -1,4 +1,4 @@
-`!restrict`, `/restrict` or `/r` is a chat command added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol), it allows commanders to restrict chassis to be use alongside [`pl`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pl).
+`restrict` is a chat command added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol), it allows commanders to restrict chassis to be use alongside [`pl`](https://github.com/Xiaminou/HardcoreEmpires/wiki/pl).
 ***
 **Notes:**
 * As long as you are the acting Commander you will ignore chassis restrictions. You can leave the Command Vehicle to build a vehicle as long as no one else enters the Command Vehicle.
@@ -9,6 +9,7 @@
 * To reset all privilege and restriction levels use [`rr`](https://github.com/Xiaminou/HardcoreEmpires/wiki/rr).
 ***
 **Syntax:** 
+* `/r "chassis" "privilege level"`  
 * `/restrict "chassis" "privilege level"`  
   * `"chassis"` is the name of a chassis.
     * `APC` for the [Armored Personnel Carrier](https://wiki.empiresmod.com/APC).
