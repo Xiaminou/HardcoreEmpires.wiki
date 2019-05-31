@@ -11,9 +11,9 @@ Tickets have also been reduced on most map and standardized so that teams who us
  * Removed Player Refinery Multiplier
  * Removed RPG Upgrades
  * [Rebalanced Wages](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/rankpoints.txt)
- * Rebalanced Vehicle Armors
- * Rebalanced Vehicle Weapons
- * Rebalanced Vehicle Engines
+ * [Rebalanced Vehicle Armors](https://docs.google.com/spreadsheets/d/1fr77nwxdK9RXSSw7Mt5NMhVOlhpRQnMe5CUwRksQWL0/edit#gid=391129536)
+ * [Rebalanced Vehicle Weapons](https://docs.google.com/spreadsheets/d/1wVEtULIRCuO0JGd7pzsSi35HkYzqSAdLsPluDgoj6Ew/edit#gid=1214923808)
+ * [Rebalanced Vehicle Engines](https://docs.google.com/spreadsheets/d/1k7J-QHVbIiWgk87uUGgN_wGug1xJWMbvekZihUVJ0GM/edit#gid=803134972)
  * Increased Headshot Multiplier
  * Increased Missiles Speeds (including RPG)
 ***
