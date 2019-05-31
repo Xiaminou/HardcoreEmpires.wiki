@@ -27,7 +27,6 @@
 * [`move`](https://github.com/Xiaminou/HardcoreEmpires/wiki/move)
 * [`attack`](https://github.com/Xiaminou/HardcoreEmpires/wiki/attack)
 * [`abort`](https://github.com/Xiaminou/HardcoreEmpires/wiki/abort)
-* [Commander Orders](https://github.com/Xiaminou/HardcoreEmpires/wiki/Commander-Orders)
 
 
 **Admin [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
@@ -53,7 +52,8 @@
 * [Main Menu](https://github.com/Xiaminou/HardcoreEmpires/wiki/Main-Menu)
 
 **Other Features:**
-* [`freelook`](https://github.com/Xiaminou/HardcoreEmpires/wiki/freelook)
+* [Commander Orders](https://github.com/Xiaminou/HardcoreEmpires/wiki/Commander-Orders)
+* [Freelook](https://github.com/Xiaminou/HardcoreEmpires/wiki/freelook)
 
 ***
 
