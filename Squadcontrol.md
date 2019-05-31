@@ -18,7 +18,7 @@
 * [`bonuswages`](https://github.com/Xiaminou/HardcoreEmpires/wiki/bonuswages)
 * [`mapinfo`](https://github.com/Xiaminou/HardcoreEmpires/wiki/mapinfo)
 
-**Commander Only [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
+**Commander [Chat Commands](https://github.com/Xiaminou/HardcoreEmpires/wiki/Chat-Commands):**
 * [`setspawn`](https://github.com/Xiaminou/HardcoreEmpires/wiki/setspawn)
 * [`rr`](https://github.com/Xiaminou/HardcoreEmpires/wiki/rr)
 * [`restrict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/restrict)
