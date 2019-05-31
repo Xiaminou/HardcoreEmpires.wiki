@@ -21,6 +21,6 @@
 ***
 **Examples:**  
 * `/pl Mr. 5` will give **Mr. X.** a privilege level of **5**.  
-* `/pl Mr. 0` will prevent **Mr. X.** from building any vehicle (by default).
+* `/p Mr. 0` will prevent **Mr. X.** from building any vehicle (by default).
 * `/pl Oktay` will display **Oktay**'s privilege level.
 * `/pl` will display **your** privilege level.
