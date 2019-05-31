@@ -16,7 +16,6 @@ Tickets have also been reduced on most map and standardized so that teams who us
  * Rebalanced Vehicle Engines
  * Increased Headshot Multiplier
  * Increased Missiles Speeds (including RPG)
- * 
 ***
 
 * [List of Admin Commands](https://github.com/Xiaminou/Empires-Server-Config/wiki/List-of-Admin-Commands)
