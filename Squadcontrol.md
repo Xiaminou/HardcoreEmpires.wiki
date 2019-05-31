@@ -10,7 +10,7 @@
 * [`rsl`](https://github.com/Xiaminou/HardcoreEmpires/wiki/rsl)
 * [`channel`](https://github.com/Xiaminou/HardcoreEmpires/wiki/channel)
 * [`commander`](https://github.com/Xiaminou/HardcoreEmpires/wiki/commander)
-* [`freelook`](https://github.com/Xiaminou/HardcoreEmpires/wiki/freelook)
+* ~~[`freelook`](https://github.com/Xiaminou/HardcoreEmpires/wiki/freelook)~~
 * [`speclisten`](https://github.com/Xiaminou/HardcoreEmpires/wiki/speclisten)
 * [`restrictions`](https://github.com/Xiaminou/HardcoreEmpires/wiki/restrictions)
 * [`commcommands`](https://github.com/Xiaminou/HardcoreEmpires/wiki/commcommands)
