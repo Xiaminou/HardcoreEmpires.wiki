@@ -1,3 +1,3 @@
 `freelook` is a feature added by [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol), it allows players in teams to have a free-look view similar to spectators during the commander vote.
 
-`freelook` is now always enabled when [Squadcontrol](https://github.com/Xiaminou/Empires-Server-Config/wiki/Squadcontrol) is installed.
+`freelook` is now automatically enabled when you're in a team during commander vote.
