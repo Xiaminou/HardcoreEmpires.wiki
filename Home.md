@@ -24,3 +24,6 @@ Tickets have also been reduced on most map and standardized so that teams who us
 ***
 
 * [changelog](https://github.com/Xiaminou/HardcoreEmpires/wiki/changelog)
+
+
+<iframe src="https://steamdb.info/embed/?appid=17740" height="389px" width="100%" scrolling="no" frameborder="0"></iframe>
