@@ -1,6 +1,8 @@
 [EmpStats](https://git.empiresmod.com/sourcemod/EmpStats) is a [SourceMod](https://www.sourcemod.net/) plugin by **Mikleo**, it tracks various statistics.
 
 **It records the following informations:**
+
+**Players:**
 * SteamID
 * Name
 * First Played
