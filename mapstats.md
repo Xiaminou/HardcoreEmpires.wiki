@@ -2,7 +2,7 @@
 
 Syntax: 
 * `/mapstats` 
-* `!mapstats  
+* `!mapstats`  
 
 Examples: 
  * `/mapstats` will display the current map's statistics.
