@@ -1,4 +1,4 @@
-`!empstats` or `/empstats` is a chat command added by [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats), it displays statistics. 
+`!empstats` or `/empstats` is a chat command added by [Empstats](https://github.com/Xiaminou/HardcoreEmpires/wiki/Empstats), it displays player statistics. 
 
 Syntax: `/empstats "player"`  
  * `"player"` can be partial or full name.
