@@ -6,4 +6,3 @@ Syntax:
 
 Examples: 
  * `/mapstats` will display the current map's statistics.
- * `/empstats` will display **your own** statistics.
