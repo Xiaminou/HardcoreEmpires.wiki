@@ -32,6 +32,8 @@
 * [`upvotecomm`](https://github.com/Xiaminou/HardcoreEmpires/wiki/upvotecomm)
 * [`predict`](https://github.com/Xiaminou/HardcoreEmpires/wiki/predict)
 * [`mvp`](https://github.com/Xiaminou/HardcoreEmpires/wiki/mvp)
+* [`ratemap`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ratemap)
+* [`mapstats`](https://github.com/Xiaminou/HardcoreEmpires/wiki/mapstats)
 
 
 **Variables**
