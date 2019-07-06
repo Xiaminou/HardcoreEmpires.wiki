@@ -19,6 +19,19 @@
 * Ranked Rating
 * Ranked Commander Rating
 
+**Maps:**
+* Northern Faction Wins
+* Brenodi Empire Wins
+* Games Played
+* Time Played
+* Rating
+* First Played
+* Last Played
+* Times Started
+* Times Ended
+* Retention
+* Last Server
+
 ***
 
 
