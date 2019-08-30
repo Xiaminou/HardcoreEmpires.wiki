@@ -53,6 +53,7 @@
 
 **Other Features:**
 * [Commander Orders](https://github.com/Xiaminou/HardcoreEmpires/wiki/Commander-Orders)
+* [Commander Alert](https://github.com/Xiaminou/HardcoreEmpires/wiki/Commander-Alert)
 * [Freelook](https://github.com/Xiaminou/HardcoreEmpires/wiki/freelook)
 
 ***
