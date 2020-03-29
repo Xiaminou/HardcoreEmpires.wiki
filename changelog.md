@@ -1,6 +1,6 @@
 Changelog for Hardcore Empires' server.
 ***
-**March 26th 2019:**
+**March 26th 2020:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
   * Vehicle Weapons ([vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/vehicle_weapons.txt))
     * Biological Cannon
@@ -12,26 +12,26 @@ Changelog for Hardcore Empires' server.
     * Virulent Missile
       * Changed `Explosion Radius` from `300` to `350`.
 ***
-**March 26th 2019:**
+**March 26th 2020:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
   * Chassis ([Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts))
     * Halved the amount of resources harvested from recycling vehicle carcasses.
 ***
-**March 22th 2019:**
+**March 22th 2020:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
   * Research ([research_items.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/esearch_items.txt))
     * Upgraded_Turrets_Lvl_3
       * Changed `Cost` from `600` to `360`.
       * Changed `150` from `150` to `90`.
 ***
-**March 22th 2019:**
+**March 22th 2020:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
   * Buildings ([buildings.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/buildings.txt))
     * Walls
       * Changed `InfantrySeismicResist` from `0.7` to `0.5`.
         * Increases damage dealt by Seismic Grenades to Walls from `6` to `10`.
 ***
-**March 8th 2019:**
+**March 8th 2020:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
   * Vehicle Armor ([vehicle_armor.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/vehicle_armor.txt))
     * Command Vehicle
