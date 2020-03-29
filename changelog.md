@@ -1,5 +1,14 @@
 Changelog for Hardcore Empires' server.
 ***
+**June 9th 2019:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Vehicle Armor ([vehicle_armor.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/vehicle_armor.txt))
+    * Command Vehicle
+      * Changed `Damage Modifier` from `1` to `0.75`.
+  * Vehicle Engines ([vehicle_engines.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/vehicle_engines.txt))
+    * Command Vehicle
+      * Changed `Max Speed` from `35` to `25`.
+***
 **February 16th 2020:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
   * Vehicle Weapons ([buildings.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/buildings.txt))
