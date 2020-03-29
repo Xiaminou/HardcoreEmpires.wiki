@@ -1,5 +1,36 @@
 Changelog for Hardcore Empires' server.
 ***
+**February 16th 2020:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Vehicle Weapons ([buildings.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/buildings.txt))
+    * ML Turrets
+      * Changed `turret turn speed` from `350` to `400`
+***
+**February 12th 2020:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Vehicle Weapons ([vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/vehicle_weapons.txt))
+    * Biological Cannon
+      * Changed `Projectile Spread` from `0.1` to `1`
+    * Virulent Cannon
+      * Changed `Projectile Spread` from `0.1` to `1`
+  * Vehicle Handling ([Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts))
+    * Added `maxAngularVelocity` to all the chassis to reduce the likelihood of vehicles flipping out of control.
+***
+**June 9th 2019:**
+* [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
+  * Vehicle Armor ([vehicle_armor.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/vehicle_armor.txt))
+    * Capacitive Armor
+      * Changed `Damage To Heat Absorbed` from `0.03` to `0.05`.
+      * Changed `Speed To Damage Modifier` from `0.0001` to `0.00002`.
+  * Brenodi Empire Armored Personnel Carrier Chassis ([vehicle_imp_apc.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/masterempires/custom/hardcore%20empires/scripts/vehicle_imp_apc.txt))
+    * Changed `Cost` from `80` to `240`.
+  * Northern Faction Armored Personnel Carrier Chassis ([vehicle_nf_apc.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/masterempires/custom/hardcore%20empires/scripts/vehicle_nf_apc.txt))
+    * Changed `Cost` from `80` to `200`.
+  * Brenodi Empire Jeep Chassis ([vehicle_imp_jeep.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/masterempires/custom/hardcore%20empires/scripts/vehicle_imp_jeep.txt))
+    * Changed `Cost` from `20" to `40`.
+  * Northern Faction Jeep Chassis ([vehicle_nf_jeep.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/masterempires/custom/hardcore%20empires/scripts/vehicle_nf_jeep.txt))
+    * Changed `Cost` from `25` to `50`.
+***
 **February 27th 2019:**
 * [Scripts](https://github.com/Xiaminou/HardcoreEmpires/wiki/Scripts)
   * Vehicle Weapons ([vehicle_weapons.txt](https://github.com/Xiaminou/HardcoreEmpires/blob/master/empires/custom/hardcore%20empires/scripts/vehicle_weapons.txt))
