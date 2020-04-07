@@ -21,6 +21,7 @@
 * [`grabent`](https://github.com/Xiaminou/HardcoreEmpires/wiki/grabent)
 * [`snapangles`](https://github.com/Xiaminou/HardcoreEmpires/wiki/snapangles)
 * [`gridsize`](https://github.com/Xiaminou/HardcoreEmpires/wiki/gridsize)
+* [`savepreset`](https://github.com/Xiaminou/HardcoreEmpires/wiki/savepreset)
 
 **Variables**
 * [`ef_editblock`](https://github.com/Xiaminou/HardcoreEmpires/wiki/ef_editblock)
