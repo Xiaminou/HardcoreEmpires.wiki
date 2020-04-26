@@ -19,7 +19,7 @@
 * [`cloneent`](https://github.com/Xiaminou/HardcoreEmpires/wiki/cloneent)
 * [`shiftent`](https://github.com/Xiaminou/HardcoreEmpires/wiki/shiftent)
 * [`grabent`](https://github.com/Xiaminou/HardcoreEmpires/wiki/grabent)
-* [`snapangle`](https://github.com/Xiaminou/HardcoreEmpires/wiki/snapangles)
+* [`snapangle`](https://github.com/Xiaminou/HardcoreEmpires/wiki/snapangle)
 * [`gridsize`](https://github.com/Xiaminou/HardcoreEmpires/wiki/gridsize)
 * [`savepreset`](https://github.com/Xiaminou/HardcoreEmpires/wiki/savepreset)
 
