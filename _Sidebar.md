@@ -1,3 +1,5 @@
+* [How to install the scripts on your client](https://github.com/Xiaminou/HardcoreEmpires/wiki/How-to-install-the-scripts)
+***
 * [List of Admin Commands](https://github.com/Xiaminou/Empires-Server-Config/wiki/List-of-Admin-Commands)
 * [List of Client Commands](https://github.com/Xiaminou/Empires-Server-Config/wiki/List-of-Client-Commands)
 ***
