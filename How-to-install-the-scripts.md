@@ -1,4 +1,4 @@
-Client Installation (scripts):
+**Client Installation (scripts):**
 
 1. Download [this repository](https://github.com/Xiaminou/HardcoreEmpires/archive/master.zip).
 2. Extract the custom folder (in the empires folder) in your empires folder.
@@ -7,7 +7,7 @@ Client Installation (scripts):
 
 ***
 
-Reasons to Install the Scripts:
+**Reasons to Install the Scripts:**
 
 * Correct Cost for all the vehicles
 * Correct Weight for all the vehicles
