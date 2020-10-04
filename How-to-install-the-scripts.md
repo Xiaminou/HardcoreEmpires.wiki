@@ -14,3 +14,4 @@ Reasons to Install the Scripts:
 * APC Increased Weight
 * Jeep Armor
 * Research Cost
+* Commander Building Placement Adjustments
