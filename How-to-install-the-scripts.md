@@ -5,6 +5,7 @@
 3. To uninstall delete the Hardcore Empires folder that's in your empires/custom folder.
 
 ![](https://i.imgur.com/119629d.jpg?1)
+![](https://i.imgur.com/YlpxfRm.png)
 
 
 ***
