@@ -1,3 +1,7 @@
+* [Mapcycle](https://docs.google.com/spreadsheets/d/1-sbanVK8hyhrwoRQU59XP6JsDpTIxRvHsB7lQufiW_8/edit#gid=1072128516)
+
+***
+
 * [Infantry Weapons](https://docs.google.com/spreadsheets/d/155v8sLPleqFFc1ITaFMfbuvsZIR4MkrtvUhwTj4VCMM/edit#gid=1344964074)
 * [Infantry Resists](https://docs.google.com/spreadsheets/d/1LYBURAhvUnzd3snEVBJCSrRha_PMNchGphV8ZGjp6Dw/edit#gid=950170097)
 * [Vehicle Chassis](https://docs.google.com/spreadsheets/d/11z93h-vmqcub35giQed-4btvXZNnaUZJkK6NVBPr5Yk/edit#gid=2128282162)
